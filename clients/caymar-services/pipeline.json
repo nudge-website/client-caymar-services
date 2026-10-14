@@ -1,0 +1,45 @@
+{
+  "client": "Caymar Services",
+  "slug": "caymar-services",
+  "created": "2026-10-14",
+  "current": "start",
+  "stages": {
+    "start": {
+      "status": "pending",
+      "completed": null
+    },
+    "sample": {
+      "status": "pending",
+      "completed": null
+    },
+    "copy": {
+      "status": "pending",
+      "completed": null
+    },
+    "build": {
+      "status": "pending",
+      "completed": null
+    },
+    "lint": {
+      "status": "pending",
+      "completed": null
+    },
+    "verify": {
+      "status": "pending",
+      "completed": null
+    },
+    "modifications": {
+      "status": "pending",
+      "completed": null
+    },
+    "deploy": {
+      "status": "pending",
+      "completed": null
+    },
+    "deliver": {
+      "status": "pending",
+      "completed": null
+    }
+  },
+  "updated": "2026-10-14T16:05:08"
+}
