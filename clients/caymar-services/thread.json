@@ -1,0 +1,30 @@
+{
+  "_comment": [
+    "The studio board's thread for this client: what was said, every typed",
+    "question an operator was asked, what they answered and when, and every",
+    "stage run with how it ended and what it cost.",
+    "",
+    "Written by the board (server/thread.mjs) whenever it commits, so it is",
+    "a snapshot rather than a running log. The live copy is on the host at",
+    "server/data/<slug>/thread.json; a host with none reads this one back.",
+    "Run transcripts are not here: they stay on the host.",
+    "",
+    "Nothing reads this file to decide anything. The pipeline's state is",
+    "pipeline.json, the checkpoints are dashboard.json, and the artifacts",
+    "are themselves."
+  ],
+  "slug": "caymar-services",
+  "created": "2026-10-14T10:35:11Z",
+  "paused": false,
+  "messages": [
+    {
+      "id": "d83e646688c8",
+      "at": "2026-10-14T10:35:11Z",
+      "from": "system",
+      "text": "Created by kushal. Repository nudge-website/client-caymar-services. Inputs saved: intake/client.md.",
+      "kind": "note"
+    }
+  ],
+  "asks": [],
+  "runs": []
+}
