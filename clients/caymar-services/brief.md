@@ -56,9 +56,35 @@ approved: false          # set true only when the operator has reviewed this bri
 # Carried over from the scope the audit and recommendations report already showed
 # the client. There is no statement of work: the report is where they read what
 # we are and are not doing, and this is where the build stages read it back.
-in_scope: []             # what this engagement delivers
-out_of_scope: []         # what it explicitly does not, so nobody assumes it. studio-deliver repeats it
-dependencies: []         # what we need FROM the client before we can build, from the report's 3.1
+in_scope:                # what this engagement delivers
+  - "A roofing-first site on caymarservices.com, a new front end built from scratch: home, a page per roofing service and per county, financing, about, contact, the legal pages, and Spanish if confirmed"
+  - "The request form keeps every field and hands each lead to Julio's system and the inbox, so every lead still reaches the call centre"
+  - "Analytics, Search Console and the Meta pixel in the client's name"
+  - "The site goes live and the same website check is run again"
+  - "After launch, design changes, content updates and the dated posts are ours, with access to the repository and the hosting; if the client prefers, Julio makes them from the handover"
+  - "The front end repository handed to Julio at launch, with the form's hand-off to his system written down"
+out_of_scope:            # what it explicitly does not, so nobody assumes it. studio-deliver repeats it
+  - "The ads"
+  - "The Google Business Profile verification, which is the client's"
+  - "Julio's CRM and lead management: the form hands each lead to his system and nothing after that point is ours"
+  - "Email campaigns"
+  - "The solar marketing on caymarsolutionservices.com"
+  - "Photography"
+dependencies:            # what we need FROM the client before we can build, from the report's section 8
+  - "Project photography: real roofs, the crew, James, finished jobs"
+  - "Confirmation of the three photographs the current site calls Real Caymar work"
+  - "The Florida CCC roofing licence number"
+  - "The Smart Home PRO logo and approved wording"
+  - "Julio on a call about where form submissions go, then DNS access through him. If the call slips, the form is built against the fallback in R-04"
+  - "The answers to the six questions in section 10 of the report"
+  - "Meta Business Manager partner access, and the Google account that owns GA4 and Search Console"
+  - "Access to the website repository and the hosting through Julio, or the client's word that he makes the changes after launch from the handover"
+  - "Every review they have, and the customer list for review requests"
+  - "The go-ahead to create the Google Business Profile for Caymar Roofing"
+  - "The mailing tool for the checklist, or the go-ahead to set one up"
+  - "Priority cities and neighbourhoods, roof types, manufacturer certifications, insurance carrier and the warranty wording"
+  - "A Spanish reader on their team for week 3, if Spanish stays in scope"
+  - "Approval of any line about experience or track record before it is used"
 assumptions: []          # what we have taken as true and still need confirmed
 risks: []                # anything that could change cost or timeline
 # What the built site has to do, beyond being pages. The deploy stage reads this

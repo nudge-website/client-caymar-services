@@ -41,17 +41,17 @@ Headline:: One tap gets a homeowner to your request form, but nothing on the pag
 
 **Your goal:** Build Caymar Roofing from scratch into a business that wins insurance and retail replacement jobs across seven Central Florida counties, "roofing first, then solar and the other divisions over time", with a website that feeds every lead to your call centre. (Your onboarding call, and the questionnaire you returned.)
 
-**In short:** Your site is fast and the form works in one tap. What it does not do is give a homeowner a reason to pick you: not one review, not one photograph that is provably your roof, nobody behind the company, and nothing measuring whether a visit came from an ad. We rebuild it roofing-first in the same navy and gold, one action on every page, analytics and your Meta pixel counting from the first hour, live four weeks after your photographs and the lead-routing decision reach us.
+**In short:** Your site is fast and the form works in one tap. What it does not do is give a homeowner a reason to pick you: not one review, not one photograph that is provably your roof, nobody behind the company, and nothing measuring whether a visit came from an ad. We build a new front end from scratch, roofing-first in the same navy and gold, one action on every page, analytics and your Meta pixel counting from the first hour, live four weeks after your photographs reach us; the form hands every lead to Julio's system, and what happens to a lead after that stays his.
 
 > {amber} **Scope**
->  In: a roofing-first site on caymarservices.com: home, a page per roofing service and per county, financing, about, contact, the legal pages, and Spanish if you confirm it. The request form keeps every field and every lead still reaches your call centre. Analytics, Search Console and the Meta pixel in your name. The site goes live and the same check is run again.
->  Not included: the ads, the Business Profile verification (yours), Julio's CRM, email campaigns, the solar marketing on your other site, and photography. Section 9 says which categories a website cannot move alone.
+>  In: a roofing-first site on caymarservices.com, a new front end built from scratch: home, a page per roofing service and per county, financing, about, contact, the legal pages, and Spanish if you confirm it. The request form keeps every field and every lead still reaches your call centre. Analytics, Search Console and the Meta pixel in your name. The site goes live and the same check is run again. After launch, design changes, content updates and the dated posts are ours, which needs access to the repository and the hosting (section 8); if you would rather Julio makes them, we hand him the repository and everything in it and nothing waits on us.
+>  Not included: the ads, the Business Profile verification (yours), Julio's CRM and lead management (the form hands each lead to his system and we do not touch what happens after), email campaigns, the solar marketing on your other site, and photography. Section 9 says which categories a website cannot move alone.
 
 :::stats
 C 59/100 | grade | ink
 9 | findings, 2 high priority | red
 7 | already working | teal
-13 | needed from you, 6 block us | amber
+14 | needed from you, 6 block us | amber
 4 | weeks to live | ink
 :::
 
@@ -145,13 +145,13 @@ Two more, which the check did not score: your request form already captures the 
 
 ## 6. Quick wins this week
 
-Changes we can make on what you have today, before the main work. Julio has the repository, so these are his; we supply the code and the wording.
+Changes we can make on what you have today, before the main work. Julio has the repository. With access to it we make these ourselves this week; without it, we send him the code and the wording and they are his to merge, and the rebuild does not wait on either.
 
 | Quick win | Fixes | Owner |
 |---|---|---|
 | Add the Google Analytics tag and the Meta pixel to every page, with a conversion event on the form's confirmation. Your form code already calls the pixel on success; it only needs the pixel to exist | F-01 | [TOGETHER] |
-| Darken the gold eyebrow labels, or set them on the navy, so they read in sunlight | F-08 | [YOU] |
-| Drop the second phone number line from the hero on phones, since the sticky bar already carries the roofing number | F-07 | [YOU] |
+| Darken the gold eyebrow labels, or set them on the navy, so they read in sunlight | F-08 | [TOGETHER] |
+| Drop the second phone number line from the hero on phones, since the sticky bar already carries the roofing number | F-07 | [TOGETHER] |
 | Put four real reviews under the hero as soon as you have four. Until the Google Business Profile exists, these can be quotes with a first name and a town | F-02 | [YOU] |
 
 The sitemap (F-04) and the language button (F-06) have already been fixed on the live site since the check; nothing to do this week beyond keeping them that way.
@@ -193,18 +193,18 @@ R-03 | Rebuild the site roofing-first: one action, one phone number per page, re
 Impact · Priority · Effort:: High · High · L
 The issue:: F-05, F-07, F-08, F-09, and the walkthrough in 4.1. A roofing visitor is shown a call centre and a solar panel before a roof, one action under nine labels, two phone numbers, pages of 180 to 230 words with no price, time, material or warranty, and nothing dated.
 What it impacts:: Booking & User Experience, the quarter of the score, with Design, Copy, SEO and Accessibility. It is what the ads land on.
-How it fixes the issue:: A roofing site in your navy and gold: the promise and the action on the first screen, proof before the form, a real page per service and county, a dated post after each named storm, tap targets sized for a thumb, readable labels, and the other divisions in one line near the bottom so they do not compete with your solar marketing.
-How we implement it:: 1. [NUDGE] Build the design as a working front end of the home page and the two pages that carry the promise, in week 1. 2. [YOU] Open it on your phone and tell us whether it is right. 3. [NUDGE] Write and build every remaining page, every number traced to you, the first storm post at launch. 4. [YOU] After each named storm, one message and one photograph; we post within a day. 5. [TOGETHER] Review the finished site on a preview address before it goes public.
-What we need from you:: Your project photography, the CCC licence number, confirmation of the three photographs the site calls yours, the Smart Home PRO logo and wording, and the six answers in section 10, by 22 October.
+How it fixes the issue:: A roofing site in your navy and gold, built from scratch as a new front end rather than patched onto the current one: the promise and the action on the first screen, proof before the form, a real page per service and county, a dated post after each named storm, tap targets sized for a thumb, readable labels, and the other divisions in one line near the bottom so they do not compete with your solar marketing. The front end is ours to build and, after launch, ours to change: design, content updates and posts. The CRM and lead management are Julio's and we do not touch them.
+How we implement it:: 1. [NUDGE] Build the design as a working front end of the home page and the two pages that carry the promise, in week 1. 2. [YOU] Open it on your phone and tell us whether it is right. 3. [NUDGE] Write and build every remaining page, every number traced to you, the first storm post at launch. 4. [YOU] After each named storm, one message and one photograph; we post within a day. 5. [TOGETHER] Review the finished site on a preview address before it goes public. 6. [NUDGE] Hand Julio the front end repository at launch, with the form's hand-off to his system written down, so the lead side is his from day one and the design side stays ours.
+What we need from you:: Your project photography, the CCC licence number, confirmation of the three photographs the site calls yours, the Smart Home PRO logo and wording, and the six answers in section 10, by 22 October. Access to the repository and the hosting for the changes after launch, or your word that Julio makes them from the handover.
 How we'll know it worked:: Done when every page carries the one action, every number traces to you and the site passes our pre-launch check at phone width. Measured by the share of visits that reach the form at the 30 day review.
 
 R-04 | Carry the lead chain and the 34 indexed addresses across the move intact
 Impact · Priority · Effort:: High · High · S
 The issue:: F-04, and the move itself. Your form posts to a server at GoDaddy and lands in Julio's database with its source; your email runs on Microsoft 365 behind the same DNS; Google has 34 addresses, English and Spanish paired. A move that forgets any of the three loses leads, email or rankings on launch day.
 What it impacts:: Booking and Tracking directly, SEO over the following weeks.
-How it fixes the issue:: The new form keeps every field and reaches Julio's database and the inbox by a route agreed before build; the mail records are copied before the address changes; every current address survives or redirects; the sitemap lists every page from day one.
-How we implement it:: 1. [TOGETHER] A call with Julio in week 1 to decide where submissions go. 2. [NUDGE] Build the form and the redirect map against it. 3. [YOU] Julio delegates DNS and points the domain on launch day, mail records untouched. 4. [NUDGE] Every address checked the same day, a test lead sent, the sitemap submitted.
-What we need from you:: Julio on a call in week 1, and DNS access through him by week 3.
+How it fixes the issue:: The new form keeps every field and hands each lead to Julio's system and the inbox by a route agreed before build; the mail records are copied before the address changes; every current address survives or redirects; the sitemap lists every page from day one. The line is drawn at the hand-off: the form and everything in front of it is ours, the endpoint, the database and the CRM are Julio's, and we do not touch his side. If the route is not agreed by the end of week 1, the build does not stop: the form posts to a destination we run that forwards to the inbox, and it is pointed at Julio's endpoint the day he names it.
+How we implement it:: 1. [TOGETHER] A call with Julio in week 1 to decide where submissions go. 2. [NUDGE] Build the form and the redirect map against it, or against the fallback above if the call has not happened. 3. [YOU] Julio delegates DNS and points the domain on launch day, mail records untouched. 4. [NUDGE] Every address checked the same day, a test lead sent, the sitemap submitted, the front end repository handed to Julio.
+What we need from you:: Julio on a call in week 1, and DNS access through him by week 3. The call does not hold the build; the DNS access holds the launch date.
 How we'll know it worked:: Done when a test lead reaches the database and the inbox and every old address answers. Measured by Search Console coverage at the 30 day review.
 
 R-05 | Add a lighter way in for the homeowner who is not ready: the storm-damage checklist for an email address
@@ -236,12 +236,13 @@ Yes | Project photography: real roofs, the crew, James, finished jobs | The home
 Yes | Confirmation of the three photographs the current site calls "Real Caymar work" | Whether any current image can be reused. R-03. By 22 October
 Yes | The Florida CCC roofing licence number | The roofing pages. The site shows only the general contractor number today. R-03. By 22 October
 Yes | The Smart Home PRO logo and approved wording | The financing page. R-03. By 22 October
-Yes | Julio on a call about where form submissions go, then DNS access through him | The form and the launch. R-04. Call in week 1, DNS by 5 November
+Yes | Julio on a call about where form submissions go, then DNS access through him | The form's hand-off to his system and the launch. R-04. Call in week 1, DNS by 5 November. If the call slips, the form is built against the fallback in R-04 and the build carries on
 Yes | The answers to the six questions in section 10, Spanish and the divisions first | The page list and the hero. R-03, R-06. By 22 October
 :::
 
 :::asks
 Soon | Meta Business Manager partner access, and the Google account that owns GA4 and Search Console | R-01. By 22 October, so tracking counts from the first hour of the new site
+Soon | Access to the website repository and the hosting, through Julio, or your word that he makes the changes after launch from the handover | The quick wins in section 6 this week, and every design change, content update and post after launch. R-03. By 29 October. Either answer works; what we want to avoid is a change waiting on whoever is away that week
 Soon | Every review you have, and the customer list for review requests | R-02. By 29 October
 Soon | The go-ahead to create the Google Business Profile for Caymar Roofing, with you as owner | R-02. By 29 October; you verify it when it is created
 Soon | The mailing tool for the checklist, or the go-ahead to set one up | R-05. By 29 October
@@ -262,7 +263,7 @@ Soon | Approval of any line about experience or track record before it is used, 
 | Website Design | Yes | No | Nothing. This is ours |
 | Speed & Performance | Yes | No | Nothing. Already fast, and kept |
 | Website Copy | Yes | A little | The facts only you hold: the licence, the warranty, materials, what drives the price |
-| Booking & User Experience | Yes | Yes | The decision with Julio on where submissions go |
+| Booking & User Experience | Yes | Yes | Julio's endpoint for the form to hand leads to. The form is ours; the CRM and what happens to a lead after it arrives are his |
 | SEO, Local & AI Search | Yes | A little | Priority cities for the county pages, and the Business Profile |
 | Reviews, Ratings & Trust | Partly | Yes | We can show reviews. We cannot make them exist. Asking every customer after sign-off is yours, and the highest return thing on this table |
 | Accessibility | Yes | No | Nothing. This is ours |
@@ -285,7 +286,7 @@ A line starting with `-` is something we will do, and names the recommendation i
 Week 1 | Your photographs, the licence number, the Smart Home PRO materials and the six answers reach us. The call with Julio. Analytics and the pixel go on the current site. We build the design as a working site.
 Week 2 | You open it on your phone and tell us whether it is right. We write every page from your questionnaire and the facts you confirm.
 Week 3 | We build the remaining pages, the Spanish pair if confirmed, the checklist box, the updates page. The redirect map and the form route are tested. You review the whole site on a preview address.
-Week 4 | We fix what you raise, Julio points the domain, every address is checked the same day, a test lead goes through, and the same check is run again.
+Week 4 | We fix what you raise, Julio points the domain, every address is checked the same day, a test lead goes through, the front end repository is handed to Julio, and the same check is run again.
 :::
 
 :::plan
@@ -293,11 +294,12 @@ Month 1: Launch
 - [NUDGE] The site live on caymarservices.com, roofing-first, one action, every finding answered with its proof. R-03, R-04
 - [TOGETHER] Analytics, Search Console and the Meta pixel live in your name, a test lead counted in all three places. R-01
 - [YOU] Photographs, the CCC licence, the Smart Home PRO materials and the six answers in week 1, the Business Profile verified when it is created. R-02, R-03
+- [NUDGE] The front end repository handed to Julio at launch, with the form's hand-off to his system written down. The CRM and lead management stay his. R-04
 - [NUDGE] The same website check run again on launch day and both numbers recorded.
 - [YOU] Start asking every customer for a review the day the job is signed off. R-02
 Month 2: Settle
 - [NUDGE] First read of the numbers: visits and requests by source, which service page gets read, how many Spanish visits. R-01
-- [NUDGE] Fix what thirty days of real homeowners turned up that four weeks of building could not.
+- [NUDGE] Fix what thirty days of real homeowners turned up that four weeks of building could not. Design changes, content updates and posts are ours from here, with the access from section 8; nothing on the lead side is touched. R-03
 - [TOGETHER] The checklist's follow-up email written and sent to the first sign-ups. R-05
 + The storm damage page as the ad landing page against the home page, on the same campaign.
 Month 3: Improve
@@ -321,7 +323,7 @@ Months 4 to 6: Grow
 1. The current site calls three photographs "Real Caymar work": an aerial of a metal roof with solar panels and a pool, a kitchen and a bathroom. Are all three Caymar jobs, and may we use them? The other seven images on the site are unattributed and read as stock, so we have planned on none of them.
 2. Does Spanish stay? A full Spanish site exists at /es/ today. If Spanish service is by phone only, we take the button and the "EN/ES" claim off and the site is half the size to keep current.
 3. How much of the other three divisions belongs on the roofing site? You asked that roofing marketing not compete with your solar marketing, which runs on caymarsolutionservices.com and @caymarsolar. We have planned one line near the bottom of the home page naming them, and nothing more.
-4. For Julio: should the new site's form keep posting to his database as it does today, by a route he keeps running, or should we build the form's destination and feed his database and the inbox from it? Either works; it has to be decided before the form is built.
+4. For Julio: should the new site's form keep posting to his database as it does today, by a route he keeps running, or should we build the form's destination and feed his database and the inbox from it? Either works, and either way the front end repository is his at launch and the CRM and lead management stay his. If it is not decided by the end of week 1, the form is built against the fallback in R-04 and pointed at his route when he names it.
 5. Who verified the Google Search Console property on caymarservices.com? There is a verification record on the domain. If it is you or Julio, we add Nudge as a user; if it is someone else, we set up a fresh one in your name.
 6. Is "Get a Free Roof Inspection" the action you want on every page? It is what your hero says today and what a storm-damage homeowner is asking for. The alternative is "Get a Free Estimate", which is what your header says.
 
