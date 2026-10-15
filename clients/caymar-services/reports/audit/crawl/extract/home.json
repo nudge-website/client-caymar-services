@@ -1,0 +1,561 @@
+{
+ "file": "home.html",
+ "bytes": 45310,
+ "title": "Caymar Inc. | Roofing, Construction, Solar &amp; Business Solutions",
+ "meta_description": "Caymar Inc. connects roofing, construction, solar and business support solutions under one trusted company.",
+ "canonical": [
+  "https://caymarservices.com/"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "en"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "en_US",
+  "og:locale:alternate": "es_US",
+  "og:title": "Caymar Inc. | Roofing, Construction, Solar &amp; Business Solutions",
+  "og:description": "Caymar Inc. connects roofing, construction, solar and business support solutions under one trusted company.",
+  "og:url": "https://caymarservices.com/",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Caymar Inc. | Roofing, Construction, Solar &amp; Business Solutions",
+  "twitter:description": "Caymar Inc. connects roofing, construction, solar and business support solutions under one trusted company.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "Roofing first. The right Caymar team for what comes next."
+ ],
+ "h2": [
+  "Need help with your roof?",
+  "Start with the service you need.",
+  "Fast inspections. Clear answers. Quality roofing work.",
+  "Different needs. One connected company.",
+  "Real Caymar work. Different project types.",
+  "Specialized services under one Caymar name.",
+  "Serving Central Florida communities.",
+  "Tell Caymar what you need.",
+  "One form. The right Caymar team."
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/#webpage",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc. | Roofing, Construction, Solar & Business Solutions",
+     "description": "Caymar Inc. connects roofing, construction, solar and business support solutions under one trusted company.",
+     "inLanguage": "en-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1",
+  "/assets/js/app.js?v=9"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2",
+  "/assets/css/leads.css?v=2"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "post",
+   "action": "/ajax/leads",
+   "id": "lead-form",
+   "class": "lead-preview lead-form lead-form-v2",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "_csrf",
+     "id": null,
+     "value": "d1ecb783135aac28c7d3b92644aa550dbf4549c067f5dd80f03bf1feff9a862d",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "language",
+     "id": null,
+     "value": "en",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_source",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_medium",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_campaign",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_content",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_term",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "gclid",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "fbclid",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "campaign_type",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "campaign_key",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "target_zip",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "landing_page",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "referrer",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "website_url",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "first_name",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "last_name",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "tel",
+     "name": "phone",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "email",
+     "name": "email",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "street_address",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "city",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "division",
+     "id": "lead-division",
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "postal_code",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "preferred_language",
+     "id": "preferred-language",
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "best_time_to_call",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "referral_source",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "roof_problem_type",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "number",
+     "name": "roof_age_years",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "storm_damage",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "insurance_claim_filed",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "textarea",
+     "type": null,
+     "name": "message",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": "consent",
+     "id": null,
+     "value": "1",
+     "required": true,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Website",
+    "First name *",
+    "Last name",
+    "Phone *",
+    "Email",
+    "Street address",
+    "City",
+    "Service division *\n                    \n                        Choose a service\n                        Caymar Roofing\n                        Caymar Services\n                        Caymar Solar\n                        Caymar Solution Services",
+    "ZIP / postal code",
+    "Preferred language\n                    \n                        Choose\n                        English\n                        Spanish",
+    "Best time to call\n                    \n                        Choose\n                        Morning\n                        Afternoon\n                        Evening\n                        Anytime",
+    "How did you hear about us?\n                \n                    Choose\n                    Google\n                    Facebook / Instagram\n                    Google Reviews\n                    Referral\n                    Other",
+    "Type of roofing need\n                        \n                            Choose\n                            Inspection\n                            Leak / repair\n                            Replacement\n                            Storm damage\n                            Other",
+    "Roof age (years)",
+    "Storm damage?\n                        \n                            Choose\n                            Yes\n                            No\n                            Not sure",
+    "Insurance claim already filed?\n                        \n                            Choose\n                            Yes\n                            No\n                            Not sure",
+    "Tell us about your project",
+    "I agree to be contacted by Caymar Inc. regarding my request by phone, text message, or email, including through automated technology where permitted. Consent is not a condition of purchase. Message and data rates may apply.\n                     See our Privacy Policy and Terms of Use."
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/",
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/css/leads.css?v=2",
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/client-projects/caymar-aerial-roof-solar.webp?v=client-20260922e",
+   "/financing",
+   "/privacy-policy",
+   "/roofing",
+   "/service-areas",
+   "/service-areas/flagler-county",
+   "/service-areas/lake-county",
+   "/service-areas/orange-county",
+   "/service-areas/osceola-county",
+   "/service-areas/polk-county",
+   "/service-areas/seminole-county",
+   "/service-areas/volusia-county",
+   "/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc",
+   "https://www.instagram.com/caymarroofing",
+   "https://www.instagram.com/caymarsolar"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   19
+  ],
+  [
+   "www.instagram.com",
+   6
+  ],
+  [
+   "schema.org",
+   2
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Caymar Inc. | Roofing, Construction, Solar & Business Solutions Building Today. A Stronger Tomorrow. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Home Roofing Services Solar Solution Services Financing About Contact \ud83c\udf10 ES Get a Free Estimate CAYMAR ROOFING \u2022 CAYMAR INC. Roofing first. The right Caymar team for what comes next. From roof inspections and storm damage support to construction, solar and business services, Caymar makes it easy to reach the right team. Get a Free Roof Inspection Call Caymar Roofing Caymar Inc. 407-300-2554 Caymar Roofing 407-272-9966 FL License CGC1533497 EN/ES Bilingual service 04 Specialized divisions START HERE Need help with your roof? Request an inspection or estimate and the Caymar team can follow up with the right next step. Request My Free Estimate Secure online request form Roof Replacement Storm & Damage Assessment Renovation & Construction Residential Solar Business Support ONE COMPANY. FOUR DIVISIONS. Start with the service you need. Caymar brings roofing, construction, solar and business support into one connected brand, while keeping each division focused on its own customers and services. 01 ROOFING PRIMARY DIVISION CAYMAR ROOFING Roofing built around fast action. Roof replacement, repair, inspections and storm-related roofing needs with a clear next step. Explore Roofing \u2192 02 CAYMAR SERVICES Renovate. Restore. Build. Remodeling, restoration, renovation and new-build construction for residential and property projects. Explore Servi",
+ "word_count": 966
+}

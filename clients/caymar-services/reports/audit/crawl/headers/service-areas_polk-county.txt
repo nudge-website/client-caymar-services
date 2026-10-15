@@ -1,0 +1,14 @@
+HTTP/2 200 
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: CaymarSession=40277f9e6f5df5b1c5767948a5fc7e73; path=/; secure; HttpOnly; SameSite=Lax
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: geolocation=(), microphone=(), camera=()
+vary: Accept-Encoding
+content-type: text/html; charset=UTF-8
+date: Thu, 15 Oct 2026 08:52:42 GMT
+server: Apache
+

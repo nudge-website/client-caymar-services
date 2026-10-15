@@ -1,0 +1,270 @@
+{
+ "file": "es_roofing_roof-repair.html",
+ "bytes": 17401,
+ "title": "Reparaci\u00f3n de techo en Florida Central | Caymar Roofing",
+ "meta_description": "Solicita una evaluaci\u00f3n de reparaci\u00f3n de techo con Caymar Roofing para filtraciones, da\u00f1os visibles y otras necesidades en Florida Central.",
+ "canonical": [
+  "https://caymarservices.com/es/roofing/roof-repair"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "es"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "es_US",
+  "og:locale:alternate": "en_US",
+  "og:title": "Reparaci\u00f3n de techo en Florida Central | Caymar Roofing",
+  "og:description": "Solicita una evaluaci\u00f3n de reparaci\u00f3n de techo con Caymar Roofing para filtraciones, da\u00f1os visibles y otras necesidades en Florida Central.",
+  "og:url": "https://caymarservices.com/es/roofing/roof-repair",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Reparaci\u00f3n de techo en Florida Central | Caymar Roofing",
+  "twitter:description": "Solicita una evaluaci\u00f3n de reparaci\u00f3n de techo con Caymar Roofing para filtraciones, da\u00f1os visibles y otras necesidades en Florida Central.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "Comienza por el problema del techo que puedes identificar."
+ ],
+ "h2": [
+  "Un proceso de techo directo y claro.",
+  "Conoce todos los servicios de Caymar Roofing.",
+  "\u00bfListo para hablar sobre tu techo?"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/es/roofing/roof-repair#webpage",
+     "url": "https://caymarservices.com/es/roofing/roof-repair",
+     "name": "Reparaci\u00f3n de techo en Florida Central | Caymar Roofing",
+     "description": "Solicita una evaluaci\u00f3n de reparaci\u00f3n de techo con Caymar Roofing para filtraciones, da\u00f1os visibles y otras necesidades en Florida Central.",
+     "inLanguage": "es-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "REPARACI\u00d3N DE TECHO",
+   "serviceType": "REPARACI\u00d3N DE TECHO",
+   "url": "https://caymarservices.com/es/roofing/roof-repair",
+   "inLanguage": "es-US",
+   "provider": {
+    "@id": "https://caymarservices.com/#organization"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None",
+  "Service"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2",
+  "/assets/css/roofing-pages.css?v=1"
+ ],
+ "iframes": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/css/roofing-pages.css?v=1",
+   "/assets/images/brand/caymar-logo.webp",
+   "/es/",
+   "/es/financing",
+   "/es/privacy-policy",
+   "/es/roofing",
+   "/es/roofing/roof-inspections",
+   "/es/roofing/roof-repair",
+   "/es/roofing/roof-replacement",
+   "/es/roofing/storm-damage",
+   "/es/service-areas",
+   "/es/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   21
+  ],
+  [
+   "www.instagram.com",
+   4
+  ],
+  [
+   "schema.org",
+   3
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Reparaci\u00f3n de techo en Florida Central | Caymar Roofing Construyendo hoy. Un ma\u00f1ana m\u00e1s s\u00f3lido. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Inicio Techos Servicios Solar Soluciones empresariales Financiamiento Nosotros Contacto \ud83c\udf10 EN Solicita una cotizaci\u00f3n gratis REPARACI\u00d3N DE TECHO Comienza por el problema del techo que puedes identificar. Las filtraciones, materiales da\u00f1ados y otras necesidades del techo son m\u00e1s f\u00e1ciles de atender cuando se eval\u00faa la propiedad y se define claramente el alcance. Solicitar una evaluaci\u00f3n Llamar a Caymar Roofing CAYMAR ROOFING REPARACI\u00d3N DE TECHO 407-272-9966 QU\u00c9 ESPERAR Un proceso de techo directo y claro. El objetivo es entender la propiedad, identificar la necesidad del techo y hacer que el siguiente paso sea f\u00e1cil de comprender. 1 Revisi\u00f3n de filtraciones y da\u00f1os 2 Evaluaci\u00f3n del estado del techo 3 Revisi\u00f3n del alcance de la reparaci\u00f3n 4 Recomendaciones para el siguiente paso SERVICIOS RELACIONADOS Conoce todos los servicios de Caymar Roofing. Si no est\u00e1s seguro de cu\u00e1l servicio corresponde, comienza con una solicitud de inspecci\u00f3n y el equipo de Caymar puede ayudarte a definir el siguiente paso. Reemplazo de techo Reparaci\u00f3n de techo Inspecciones de techo Da\u00f1os por tormenta CAYMAR ROOFING \u00bfListo para hablar sobre tu techo? Solicitar una inspecci\u00f3n Llamar ahora Caymar Inc.: 407-300-2554 Caymar Roofing: 407-272-9966 contact@caymarservices.com 1290 Tropic Park, Sanford, FL 32773 FL License CGC1533497 Divisiones Techos Caymar Services Sol",
+ "word_count": 249
+}

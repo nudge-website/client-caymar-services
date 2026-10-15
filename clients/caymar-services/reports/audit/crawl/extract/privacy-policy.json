@@ -1,0 +1,230 @@
+{
+ "file": "privacy-policy.html",
+ "bytes": 21674,
+ "title": "Privacy Policy | Caymar Inc.",
+ "meta_description": "Learn how Caymar Inc. handles information submitted through CaymarServices.com.",
+ "canonical": [
+  "https://caymarservices.com/privacy-policy"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "en"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "en_US",
+  "og:locale:alternate": "es_US",
+  "og:title": "Privacy Policy | Caymar Inc.",
+  "og:description": "Learn how Caymar Inc. handles information submitted through CaymarServices.com.",
+  "og:url": "https://caymarservices.com/privacy-policy",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Privacy Policy | Caymar Inc.",
+  "twitter:description": "Learn how Caymar Inc. handles information submitted through CaymarServices.com.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "Privacy Policy"
+ ],
+ "h2": [
+  "Information you submit",
+  "How Caymar uses the information",
+  "Financing inquiries",
+  "Communications",
+  "Website and campaign information",
+  "Cookies, analytics and advertising technologies",
+  "Data retention and security",
+  "Your choices",
+  "Service providers and lenders",
+  "Terms of Use",
+  "Contact"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/privacy-policy#webpage",
+     "url": "https://caymarservices.com/privacy-policy",
+     "name": "Privacy Policy | Caymar Inc.",
+     "description": "Learn how Caymar Inc. handles information submitted through CaymarServices.com.",
+     "inLanguage": "en-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2"
+ ],
+ "iframes": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/",
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/images/brand/caymar-logo.webp",
+   "/financing",
+   "/privacy-policy",
+   "/roofing",
+   "/service-areas",
+   "/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   19
+  ],
+  [
+   "www.instagram.com",
+   4
+  ],
+  [
+   "schema.org",
+   2
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Privacy Policy | Caymar Inc. Building Today. A Stronger Tomorrow. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Home Roofing Services Solar Solution Services Financing About Contact \ud83c\udf10 ES Get a Free Estimate PRIVACY Privacy Policy Last updated: September 2026 This notice explains how Caymar Inc. handles information submitted through CaymarServices.com, including estimate requests and financing-interest inquiries. Information you submit Depending on the form, we may collect your name, phone number, email address, property city, ZIP code, project type, project details, estimated project amount, preferred language, preferred callback time, consent choice, and campaign or referral information. How Caymar uses the information Caymar uses submitted information to respond to requests, contact prospective customers, route inquiries to the appropriate team, understand marketing sources, schedule follow-up, and support the requested service. Financing inquiries The financing form on this website is only an expression of interest. Caymar does not request Social Security numbers, dates of birth, income, bank information, or payment-card information through that form. If financing is appropriate, a separate credit application may later be completed through a lender's secure portal. Financing is subject to credit approval. Communications If you provide consent, Caymar may contact you regarding your request by phone, text message, or email. Message and data rates may apply. Consent is not ",
+ "word_count": 524
+}

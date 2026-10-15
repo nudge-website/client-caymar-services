@@ -1,0 +1,270 @@
+{
+ "file": "roofing.html",
+ "bytes": 17693,
+ "title": "Caymar Roofing | Roof Replacement, Repair &amp; Inspections",
+ "meta_description": "Caymar Roofing provides roof replacement, repair, inspections and storm-damage roof evaluations across Central Florida.",
+ "canonical": [
+  "https://caymarservices.com/roofing"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "en"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "en_US",
+  "og:locale:alternate": "es_US",
+  "og:title": "Caymar Roofing | Roof Replacement, Repair &amp; Inspections",
+  "og:description": "Caymar Roofing provides roof replacement, repair, inspections and storm-damage roof evaluations across Central Florida.",
+  "og:url": "https://caymarservices.com/roofing",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Caymar Roofing | Roof Replacement, Repair &amp; Inspections",
+  "twitter:description": "Caymar Roofing provides roof replacement, repair, inspections and storm-damage roof evaluations across Central Florida.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "Roofing services with a clear next step."
+ ],
+ "h2": [
+  "Start with the service you need.",
+  "Roofing across seven Florida counties.",
+  "Tell Caymar Roofing what is happening."
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/roofing#webpage",
+     "url": "https://caymarservices.com/roofing",
+     "name": "Caymar Roofing | Roof Replacement, Repair & Inspections",
+     "description": "Caymar Roofing provides roof replacement, repair, inspections and storm-damage roof evaluations across Central Florida.",
+     "inLanguage": "en-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Caymar Roofing",
+   "serviceType": "Roofing services",
+   "url": "https://caymarservices.com/roofing",
+   "inLanguage": "en-US",
+   "provider": {
+    "@id": "https://caymarservices.com/#organization"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None",
+  "Service"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2",
+  "/assets/css/roofing-pages.css?v=1"
+ ],
+ "iframes": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/",
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/css/roofing-pages.css?v=1",
+   "/assets/images/brand/caymar-logo.webp",
+   "/financing",
+   "/privacy-policy",
+   "/roofing",
+   "/roofing/roof-inspections",
+   "/roofing/roof-repair",
+   "/roofing/roof-replacement",
+   "/roofing/storm-damage",
+   "/service-areas",
+   "/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   21
+  ],
+  [
+   "www.instagram.com",
+   4
+  ],
+  [
+   "schema.org",
+   3
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Caymar Roofing | Roof Replacement, Repair & Inspections Building Today. A Stronger Tomorrow. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Home Roofing Services Solar Solution Services Financing About Contact \ud83c\udf10 ES Get a Free Estimate CAYMAR ROOFING Roofing services with a clear next step. From inspections and repairs to replacement and storm-related roof evaluations, Caymar Roofing helps property owners understand what the roof needs and what to do next. Request a Roofing Inspection Call Caymar Roofing 407-272-9966 ROOFING SERVICES Inspect. Repair. Replace. Choose the roofing need that best matches your property. ROOFING SERVICES Start with the service you need. Each service has its own page so customers can quickly find the right information and next step. 01 Roof Replacement Evaluate replacement needs and define the project path. 02 Roof Repair Review leaks, visible damage and other roof concerns. 03 Roof Inspections Start with a property and roof-condition review. 04 Storm Damage Evaluate visible roof changes after severe weather. SERVICE AREA Roofing across seven Florida counties. Caymar Roofing serves Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. View Service Areas READY FOR THE NEXT STEP? Tell Caymar Roofing what is happening. Start My Roofing Request Call Roofing Caymar Inc.: 407-300-2554 Caymar Roofing: 407-272-9966 contact@caymarservices.com 1290 Tropic Park, Sanford, FL 32773 FL License CGC1533497 Divisions Roofing Caymar Services Solar Solu",
+ "word_count": 242
+}

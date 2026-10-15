@@ -1,0 +1,463 @@
+{
+ "file": "financing.html",
+ "bytes": 31389,
+ "title": "Financing Options | Caymar Inc.",
+ "meta_description": "Explore financing options for eligible Caymar roofing, solar, remodeling and construction projects. Financing is subject to credit approval.",
+ "canonical": [
+  "https://caymarservices.com/financing"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "en"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "en_US",
+  "og:locale:alternate": "es_US",
+  "og:title": "Financing Options | Caymar Inc.",
+  "og:description": "Explore financing options for eligible Caymar roofing, solar, remodeling and construction projects. Financing is subject to credit approval.",
+  "og:url": "https://caymarservices.com/financing",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Financing Options | Caymar Inc.",
+  "twitter:description": "Explore financing options for eligible Caymar roofing, solar, remodeling and construction projects. Financing is subject to credit approval.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "Make the project possible with payment options."
+ ],
+ "h2": [
+  "This is not a credit application.",
+  "A simple first step before any credit application.",
+  "Financing conversations for the work Caymar already does.",
+  "Tell us what you're planning.",
+  "Talk with Caymar about your project."
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/financing#webpage",
+     "url": "https://caymarservices.com/financing",
+     "name": "Financing Options | Caymar Inc.",
+     "description": "Explore financing options for eligible Caymar roofing, solar, remodeling and construction projects. Financing is subject to credit approval.",
+     "inLanguage": "en-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1",
+  "/assets/js/financing.js?v=4"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2",
+  "/assets/css/leads.css?v=2",
+  "/assets/css/financing.css?v=2"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "post",
+   "action": "/ajax/financing-leads",
+   "id": "financing-form",
+   "class": "lead-preview lead-form lead-form-v2 financing-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "_csrf",
+     "id": null,
+     "value": "267dd6c87975ab62cb859bde63f9c781faf4a3e88d37cdc44af45e2fd3cf91e3",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "language",
+     "id": null,
+     "value": "en",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_source",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_medium",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_campaign",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_content",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_term",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "gclid",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "fbclid",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "landing_page",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "referrer",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "website_url",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "first_name",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "last_name",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "tel",
+     "name": "phone",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "email",
+     "name": "email",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "city",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "postal_code",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "division",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "number",
+     "name": "estimated_project_amount",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "preferred_language",
+     "id": "preferred-language",
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "best_time_to_call",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": "consent",
+     "id": null,
+     "value": "1",
+     "required": true,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Website",
+    "First name *",
+    "Last name",
+    "Phone *",
+    "Email *",
+    "Property city *",
+    "ZIP code *",
+    "Type of work *\n                    \n                        Choose\n                        Roofing\n                        Solar\n                        Remodeling / Construction",
+    "Estimated project amount (USD) *",
+    "Preferred language *\n                    \n                        Choose\n                        English\n                        Spanish",
+    "Best time to call *\n                    \n                        Choose\n                        Morning\n                        Afternoon\n                        Evening\n                        Anytime",
+    "I agree to be contacted by Caymar Inc. by phone, text message, or email regarding my financing inquiry. Consent is not a condition of purchase. Message and data rates may apply. Financing is subject to credit approval.\n                     See our Privacy Policy and Terms of Use."
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/",
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/financing.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/css/leads.css?v=2",
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/hero/hero-roofing.webp?v=20261013b",
+   "/financing",
+   "/privacy-policy",
+   "/roofing",
+   "/service-areas",
+   "/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   19
+  ],
+  [
+   "www.instagram.com",
+   4
+  ],
+  [
+   "schema.org",
+   2
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Financing Options | Caymar Inc. Building Today. A Stronger Tomorrow. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Home Roofing Services Solar Solution Services Financing About Contact \ud83c\udf10 ES Get a Free Estimate FINANCING OPTIONS Make the project possible with payment options. Financing may be available for eligible Caymar roofing, solar, remodeling and construction projects, subject to credit approval. Explore Financing Options Request a Free Estimate 01 Roofing 02 Solar 03 Remodeling 04 Construction IMPORTANT This is not a credit application. This page only lets you tell Caymar that you are interested in financing. If appropriate, the actual credit application is completed later through the lender's secure portal. Start here. Caymar reviews the project with you first. Roofing projects Solar projects Remodeling projects Construction projects HOW IT WORKS A simple first step before any credit application. Caymar keeps the first step simple: tell us about the project, speak with our team, review the available next step, and only then move to a lender's secure portal if appropriate. 01 Tell us about your project Share the basic project and contact information below. 02 We call you A Caymar team member contacts you in your preferred language. 03 We review the options We discuss the project and the next available financing step. 04 Secure lender portal If appropriate, Caymar sends you to the lender's secure portal to complete the actual credit application. PROJECT TYPES Financing",
+ "word_count": 524
+}

@@ -1,0 +1,154 @@
+=== TARGET ===
+url=https://www.caymarservices.com host=www.caymarservices.com bare=caymarservices.com date=2026-10-15T08:52:02Z
+
+=== HOMEPAGE ===
+200	https://www.caymarservices.com/	45433	text/html; charset=UTF-8
+--- response headers ---
+HTTP/2 200 
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: CaymarSession=83dad80cf59aa3f68098bfb9f646bf51; path=/; secure; HttpOnly; SameSite=Lax
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: geolocation=(), microphone=(), camera=()
+vary: Accept-Encoding
+content-type: text/html; charset=UTF-8
+date: Thu, 15 Oct 2026 08:52:02 GMT
+server: Apache
+
+
+=== DNS ===
+[caymarservices.com A] 208.109.212.229 
+[caymarservices.com AAAA] 
+[caymarservices.com CNAME] 
+[caymarservices.com NS] ns58.domaincontrol.com. ns57.domaincontrol.com. 
+[caymarservices.com MX] 0 caymarservices-com.mail.protection.outlook.com. 
+[caymarservices.com TXT] "google-site-verification=-KxDUl9smmDird_p0OQxKBfypixA21xa8NqYkzck9yo" "NETORGFT21139751.onmicrosoft.com" "v=spf1 include:secureserver.net -all" 
+[www.caymarservices.com A] caymarservices.com. 208.109.212.229 
+[www.caymarservices.com CNAME] caymarservices.com. 
+[_dmarc.caymarservices.com TXT] "v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;" 
+
+=== HOST / SCHEME VARIANTS (code -> redirect) ===
+200		http://caymarservices.com/
+200		http://www.caymarservices.com/
+200		https://caymarservices.com/
+200		https://www.caymarservices.com/
+
+=== robots.txt ===
+User-agent: *
+Allow: /
+
+Sitemap: https://caymarservices.com/sitemap.xml
+
+=== SITEMAPS ===
+urls.txt lines: 34
+
+=== STATUS OF SITEMAP URLS (code  redirect  bytes  content-type  url) ===
+200		45433	text/html; charset=UTF-8	https://caymarservices.com/
+200		46767	text/html; charset=UTF-8	https://caymarservices.com/es/
+200		17728	text/html; charset=UTF-8	https://caymarservices.com/roofing
+200		18228	text/html; charset=UTF-8	https://caymarservices.com/es/roofing
+200		17155	text/html; charset=UTF-8	https://caymarservices.com/roofing/roof-replacement
+200		17596	text/html; charset=UTF-8	https://caymarservices.com/es/roofing/roof-replacement
+200		16964	text/html; charset=UTF-8	https://caymarservices.com/roofing/roof-repair
+200		17486	text/html; charset=UTF-8	https://caymarservices.com/es/roofing/roof-repair
+200		17139	text/html; charset=UTF-8	https://caymarservices.com/roofing/roof-inspections
+200		17585	text/html; charset=UTF-8	https://caymarservices.com/es/roofing/roof-inspections
+200		17287	text/html; charset=UTF-8	https://caymarservices.com/roofing/storm-damage
+200		17966	text/html; charset=UTF-8	https://caymarservices.com/es/roofing/storm-damage
+200		16795	text/html; charset=UTF-8	https://caymarservices.com/service-areas
+200		17262	text/html; charset=UTF-8	https://caymarservices.com/es/service-areas
+200		14862	text/html; charset=UTF-8	https://caymarservices.com/service-areas/orange-county
+200		15159	text/html; charset=UTF-8	https://caymarservices.com/es/service-areas/orange-county
+200		14930	text/html; charset=UTF-8	https://caymarservices.com/service-areas/seminole-county
+200		15227	text/html; charset=UTF-8	https://caymarservices.com/es/service-areas/seminole-county
+200		14896	text/html; charset=UTF-8	https://caymarservices.com/service-areas/osceola-county
+200		15193	text/html; charset=UTF-8	https://caymarservices.com/es/service-areas/osceola-county
+200		14896	text/html; charset=UTF-8	https://caymarservices.com/service-areas/volusia-county
+200		15193	text/html; charset=UTF-8	https://caymarservices.com/es/service-areas/volusia-county
+200		14794	text/html; charset=UTF-8	https://caymarservices.com/service-areas/lake-county
+200		15091	text/html; charset=UTF-8	https://caymarservices.com/es/service-areas/lake-county
+200		14794	text/html; charset=UTF-8	https://caymarservices.com/service-areas/polk-county
+200		15091	text/html; charset=UTF-8	https://caymarservices.com/es/service-areas/polk-county
+200		14896	text/html; charset=UTF-8	https://caymarservices.com/service-areas/flagler-county
+200		15193	text/html; charset=UTF-8	https://caymarservices.com/es/service-areas/flagler-county
+200		31467	text/html; charset=UTF-8	https://caymarservices.com/financing
+200		32389	text/html; charset=UTF-8	https://caymarservices.com/es/financing
+200		21752	text/html; charset=UTF-8	https://caymarservices.com/privacy-policy
+200		22475	text/html; charset=UTF-8	https://caymarservices.com/es/privacy-policy
+200		20369	text/html; charset=UTF-8	https://caymarservices.com/terms-of-use
+200		21031	text/html; charset=UTF-8	https://caymarservices.com/es/terms-of-use
+pages downloaded: 34
+
+=== 404 BEHAVIOUR ===
+404	19785	text/html; charset=UTF-8
+HTTP/2 404 
+cache-control: no-store, no-cache, must-revalidate
+server: Apache
+
+=== PROBE PATHS (non-invasive GET/HEAD; existence only) ===
+404	text/html; charset=UTF-8	19721		/.well-known/security.txt
+404	text/html; charset=UTF-8	19625		/security.txt
+404	text/html; charset=UTF-8	19609		/humans.txt
+404	text/html; charset=UTF-8	19633		/manifest.json
+404	text/html; charset=UTF-8	19657		/site.webmanifest
+404	text/html; charset=UTF-8	19561		/feed
+404	text/html; charset=UTF-8	19585		/rss.xml
+404	text/html; charset=UTF-8	19561		/blog
+404	text/html; charset=UTF-8	19577		/search
+404	text/html; charset=UTF-8	19569		/login
+404	text/html; charset=UTF-8	19577		/signin
+404	text/html; charset=UTF-8	19585		/account
+404	text/html; charset=UTF-8	19609		/my-account
+404	text/html; charset=UTF-8	19561		/cart
+404	text/html; charset=UTF-8	19593		/checkout
+404	text/html; charset=UTF-8	19625		/wp-login.php
+404	text/html; charset=UTF-8	19593		/wp-json/
+404	text/html; charset=UTF-8	19609		/xmlrpc.php
+404	text/html; charset=UTF-8	19617		/wp-content/
+404	text/html; charset=UTF-8	19609		/user/login
+404	text/html; charset=UTF-8	19561		/node
+404	text/html; charset=UTF-8	19569		/admin
+404	text/html; charset=UTF-8	19641		/administrator/
+404	text/html; charset=UTF-8	19553		/api
+404	text/html; charset=UTF-8	19561		/api/
+404	text/html; charset=UTF-8	19585		/graphql
+404	text/html; charset=UTF-8	19633		/_next/static/
+404	text/html; charset=UTF-8	19577		/_nuxt/
+404	text/html; charset=UTF-8	19633		/__webpack_hmr
+200	application/xml	16030		/sitemap.xml
+404	text/html; charset=UTF-8	19665		/sitemap_index.xml
+404	text/html; charset=UTF-8	19601		/index.php
+404	text/html; charset=UTF-8	19609		/index.html
+404	text/html; charset=UTF-8	19561		/home
+404	text/html; charset=UTF-8	19729		/runtime-service-worker.js
+404	text/html; charset=UTF-8	19801		/_dm/s/rt/widgets/dmform.submit.jsp
+404	text/html; charset=UTF-8	19561		/.env
+404	text/html; charset=UTF-8	19601		/.git/HEAD
+404	text/html; charset=UTF-8	19625		/package.json
+404	text/html; charset=UTF-8	19633		/composer.json
+404	text/html; charset=UTF-8	19617		/config.json
+
+=== SECURITY HEADERS (homepage) ===
+strict-transport-security: (absent)
+content-security-policy: (absent)
+x-frame-options: x-frame-options: SAMEORIGIN 
+x-content-type-options: x-content-type-options: nosniff 
+referrer-policy: referrer-policy: strict-origin-when-cross-origin 
+permissions-policy: permissions-policy: geolocation=(), microphone=(), camera=() 
+x-xss-protection: (absent)
+set-cookie: set-cookie: CaymarSession=b7069c1eb38f8935462652ce2c0aceec; path=/; secure; HttpOnly; SameSite=Lax 
+server: server: Apache 
+x-powered-by: (absent)
+
+=== ORIGIN vs EDGE (cache-busted homepage headers) ===
+HTTP/2 200 
+cache-control: no-store, no-cache, must-revalidate
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+content-type: text/html; charset=UTF-8
+server: Apache
+
+done. summary: clients/caymar-services/reports/audit/crawl/summary.txt

@@ -1,0 +1,25 @@
+{
+ "url": "https://www.caymarservices.com/es/",
+ "waitMs": 5000,
+ "requests": 15,
+ "hosts": [
+  "www.caymarservices.com (15)"
+ ],
+ "failed_requests": [],
+ "http_errors": [],
+ "exceptions": [],
+ "console": [],
+ "cookies": [
+  "CaymarSession (www.caymarservices.com, secure, httpOnly; Lax)"
+ ],
+ "final_url": "https://www.caymarservices.com/es/",
+ "page_height_px": 8000,
+ "dom_bytes": 46070,
+ "signals": {
+  "gtag_js_loaded": false,
+  "gtm_loaded": false,
+  "ga_collect_hits": 0,
+  "meta_pixel": false,
+  "service_worker_registered": false
+ }
+}

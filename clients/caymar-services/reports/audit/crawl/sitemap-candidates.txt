@@ -1,0 +1,4 @@
+https://caymarservices.com/sitemap.xml
+https://www.caymarservices.com/sitemap-index.xml
+https://www.caymarservices.com/sitemap.xml
+https://www.caymarservices.com/sitemap_index.xml

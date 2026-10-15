@@ -1,0 +1,25 @@
+{
+ "url": "https://www.caymarservices.com/financing",
+ "waitMs": 5000,
+ "requests": 17,
+ "hosts": [
+  "www.caymarservices.com (17)"
+ ],
+ "failed_requests": [],
+ "http_errors": [],
+ "exceptions": [],
+ "console": [],
+ "cookies": [
+  "CaymarSession (www.caymarservices.com, secure, httpOnly; Lax)"
+ ],
+ "final_url": "https://www.caymarservices.com/financing",
+ "page_height_px": 4418,
+ "dom_bytes": 30627,
+ "signals": {
+  "gtag_js_loaded": false,
+  "gtm_loaded": false,
+  "ga_collect_hits": 0,
+  "meta_pixel": false,
+  "service_worker_registered": false
+ }
+}

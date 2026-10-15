@@ -1,0 +1,270 @@
+{
+ "file": "roofing_storm-damage.html",
+ "bytes": 17250,
+ "title": "Storm Damage Roof Evaluation | Caymar Roofing",
+ "meta_description": "Caymar Roofing can evaluate visible roof conditions after wind, hail or storm events and explain the roofing next steps.",
+ "canonical": [
+  "https://caymarservices.com/roofing/storm-damage"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "en"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "en_US",
+  "og:locale:alternate": "es_US",
+  "og:title": "Storm Damage Roof Evaluation | Caymar Roofing",
+  "og:description": "Caymar Roofing can evaluate visible roof conditions after wind, hail or storm events and explain the roofing next steps.",
+  "og:url": "https://caymarservices.com/roofing/storm-damage",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Storm Damage Roof Evaluation | Caymar Roofing",
+  "twitter:description": "Caymar Roofing can evaluate visible roof conditions after wind, hail or storm events and explain the roofing next steps.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "After a storm, start with the roof."
+ ],
+ "h2": [
+  "A straightforward roofing process.",
+  "Explore the full Caymar Roofing path.",
+  "Ready to talk about your roof?"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/roofing/storm-damage#webpage",
+     "url": "https://caymarservices.com/roofing/storm-damage",
+     "name": "Storm Damage Roof Evaluation | Caymar Roofing",
+     "description": "Caymar Roofing can evaluate visible roof conditions after wind, hail or storm events and explain the roofing next steps.",
+     "inLanguage": "en-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "STORM DAMAGE",
+   "serviceType": "STORM DAMAGE",
+   "url": "https://caymarservices.com/roofing/storm-damage",
+   "inLanguage": "en-US",
+   "provider": {
+    "@id": "https://caymarservices.com/#organization"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None",
+  "Service"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2",
+  "/assets/css/roofing-pages.css?v=1"
+ ],
+ "iframes": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/",
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/css/roofing-pages.css?v=1",
+   "/assets/images/brand/caymar-logo.webp",
+   "/financing",
+   "/privacy-policy",
+   "/roofing",
+   "/roofing/roof-inspections",
+   "/roofing/roof-repair",
+   "/roofing/roof-replacement",
+   "/roofing/storm-damage",
+   "/service-areas",
+   "/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   21
+  ],
+  [
+   "www.instagram.com",
+   4
+  ],
+  [
+   "schema.org",
+   3
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Storm Damage Roof Evaluation | Caymar Roofing Building Today. A Stronger Tomorrow. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Home Roofing Services Solar Solution Services Financing About Contact \ud83c\udf10 ES Get a Free Estimate STORM DAMAGE After a storm, start with the roof. If you notice missing or lifted shingles, leaks, impact marks or other visible changes after severe weather, Caymar Roofing can evaluate the roof and discuss the roofing work that may be appropriate. Request an Evaluation Call Caymar Roofing CAYMAR ROOFING STORM DAMAGE 407-272-9966 WHAT TO EXPECT A straightforward roofing process. The goal is to understand the property, identify the roofing need and make the next step easy to understand. 1 Visible storm-related condition review 2 Roof and property evaluation 3 Documentation of roofing concerns 4 Roofing next-step discussion RELATED ROOFING SERVICES Explore the full Caymar Roofing path. If you are not sure which service fits, start with an inspection request and the Caymar team can help route the next step. Roof Replacement Roof Repair Roof Inspections Storm Damage CAYMAR ROOFING Ready to talk about your roof? Request an Inspection Call Now Caymar Inc.: 407-300-2554 Caymar Roofing: 407-272-9966 contact@caymarservices.com 1290 Tropic Park, Sanford, FL 32773 FL License CGC1533497 Divisions Roofing Caymar Services Solar Solution Services Financing Company About Us Contact Service Areas Privacy Policy Terms of Use \u00a9 2026 Caymar Inc. All rights reserved. Call No",
+ "word_count": 229
+}

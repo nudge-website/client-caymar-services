@@ -1,0 +1,463 @@
+{
+ "file": "es_financing.html",
+ "bytes": 32216,
+ "title": "Opciones de financiamiento | Caymar Inc.",
+ "meta_description": "Conoce opciones de financiamiento para proyectos elegibles de techo, energ\u00eda solar, remodelaci\u00f3n y construcci\u00f3n de Caymar. El financiamiento est\u00e1 sujeto a aprobaci\u00f3n de cr\u00e9dito.",
+ "canonical": [
+  "https://caymarservices.com/es/financing"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "es"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "es_US",
+  "og:locale:alternate": "en_US",
+  "og:title": "Opciones de financiamiento | Caymar Inc.",
+  "og:description": "Conoce opciones de financiamiento para proyectos elegibles de techo, energ\u00eda solar, remodelaci\u00f3n y construcci\u00f3n de Caymar. El financiamiento est\u00e1 sujeto a aprobaci\u00f3n de cr\u00e9dito.",
+  "og:url": "https://caymarservices.com/es/financing",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Opciones de financiamiento | Caymar Inc.",
+  "twitter:description": "Conoce opciones de financiamiento para proyectos elegibles de techo, energ\u00eda solar, remodelaci\u00f3n y construcci\u00f3n de Caymar. El financiamiento est\u00e1 sujeto a aprobaci\u00f3n de cr\u00e9dito.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "Haz posible tu proyecto con opciones de financiamiento."
+ ],
+ "h2": [
+  "Esto no es una solicitud de cr\u00e9dito.",
+  "Un primer paso sencillo antes de cualquier solicitud de cr\u00e9dito.",
+  "Opciones de financiamiento para los proyectos que Caymar ya realiza.",
+  "Cu\u00e9ntanos qu\u00e9 est\u00e1s planeando.",
+  "Habla con Caymar sobre tu proyecto."
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/es/financing#webpage",
+     "url": "https://caymarservices.com/es/financing",
+     "name": "Opciones de financiamiento | Caymar Inc.",
+     "description": "Conoce opciones de financiamiento para proyectos elegibles de techo, energ\u00eda solar, remodelaci\u00f3n y construcci\u00f3n de Caymar. El financiamiento est\u00e1 sujeto a aprobaci\u00f3n de cr\u00e9dito.",
+     "inLanguage": "es-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1",
+  "/assets/js/financing.js?v=4"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2",
+  "/assets/css/leads.css?v=2",
+  "/assets/css/financing.css?v=2"
+ ],
+ "iframes": [],
+ "forms": [
+  {
+   "method": "post",
+   "action": "/ajax/financing-leads",
+   "id": "financing-form",
+   "class": "lead-preview lead-form lead-form-v2 financing-form",
+   "inputs": [
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "_csrf",
+     "id": null,
+     "value": "708584f3203cfc00f9bc31f4f37598d7b90b4f104416102669aa757e7a03f147",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "language",
+     "id": null,
+     "value": "es",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_source",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_medium",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_campaign",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_content",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "utm_term",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "gclid",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "fbclid",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "landing_page",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "hidden",
+     "name": "referrer",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "website_url",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "first_name",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "last_name",
+     "id": null,
+     "value": "",
+     "required": false,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "tel",
+     "name": "phone",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "email",
+     "name": "email",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "city",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "text",
+     "name": "postal_code",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "division",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "number",
+     "name": "estimated_project_amount",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "preferred_language",
+     "id": "preferred-language",
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "select",
+     "type": null,
+     "name": "best_time_to_call",
+     "id": null,
+     "value": "",
+     "required": true,
+     "placeholder": null
+    },
+    {
+     "tag": "input",
+     "type": "checkbox",
+     "name": "consent",
+     "id": null,
+     "value": "1",
+     "required": true,
+     "placeholder": null
+    }
+   ],
+   "labels": [
+    "Sitio web",
+    "Nombre *",
+    "Apellido",
+    "Tel\u00e9fono *",
+    "Correo electr\u00f3nico *",
+    "Ciudad de la propiedad *",
+    "C\u00f3digo ZIP *",
+    "Tipo de trabajo *\n                    \n                        Elegir\n                        Techos\n                        Solar\n                        Remodelaci\u00f3n / Construcci\u00f3n",
+    "Monto estimado del proyecto (USD) *",
+    "Idioma preferido *\n                    \n                        Elegir\n                        Ingl\u00e9s\n                        Espa\u00f1ol",
+    "Mejor hora para llamar *\n                    \n                        Elegir\n                        Ma\u00f1ana\n                        Tarde\n                        Noche\n                        Cualquier hora",
+    "Autorizo a Caymar Inc. a contactarme por tel\u00e9fono, mensaje de texto o correo electr\u00f3nico sobre mi consulta de financiamiento. El consentimiento no es una condici\u00f3n de compra. Pueden aplicarse tarifas de mensajes y datos. El financiamiento est\u00e1 sujeto a aprobaci\u00f3n de cr\u00e9dito.\n                      Consulta nuestra  Pol\u00edtica de Privacidad  y nuestros  T\u00e9rminos de Uso."
+   ],
+   "captcha": false,
+   "file_upload": false,
+   "success_text": []
+  }
+ ],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/financing.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/css/leads.css?v=2",
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/hero/hero-roofing.webp?v=20261013b",
+   "/es/",
+   "/es/financing",
+   "/es/privacy-policy",
+   "/es/roofing",
+   "/es/service-areas",
+   "/es/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   19
+  ],
+  [
+   "www.instagram.com",
+   4
+  ],
+  [
+   "schema.org",
+   2
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Opciones de financiamiento | Caymar Inc. Construyendo hoy. Un ma\u00f1ana m\u00e1s s\u00f3lido. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Inicio Techos Servicios Solar Soluciones empresariales Financiamiento Nosotros Contacto \ud83c\udf10 EN Solicita una cotizaci\u00f3n gratis OPCIONES DE FINANCIAMIENTO Haz posible tu proyecto con opciones de financiamiento. Puede haber financiamiento disponible para proyectos elegibles de techado, energ\u00eda solar, remodelaci\u00f3n y construcci\u00f3n de Caymar, sujeto a aprobaci\u00f3n de cr\u00e9dito. Ver opciones de financiamiento Solicitar cotizaci\u00f3n gratis 01 Techos 02 Solar 03 Remodelaci\u00f3n 04 Construcci\u00f3n IMPORTANTE Esto no es una solicitud de cr\u00e9dito. Esta p\u00e1gina solo permite informarle a Caymar que te interesa el financiamiento. Si corresponde, la solicitud de cr\u00e9dito real se completa despu\u00e9s en el portal seguro del prestamista. Comienza aqu\u00ed. Caymar revisa primero el proyecto contigo. Proyectos de techo Proyectos solares Proyectos de remodelaci\u00f3n Proyectos de construcci\u00f3n C\u00d3MO FUNCIONA Un primer paso sencillo antes de cualquier solicitud de cr\u00e9dito. Caymar mantiene simple el primer paso: cu\u00e9ntanos sobre el proyecto, habla con nuestro equipo, revisa el siguiente paso disponible y solo despu\u00e9s pasa al portal seguro de un prestamista si corresponde. 01 Cu\u00e9ntanos sobre tu proyecto Comparte a continuaci\u00f3n la informaci\u00f3n b\u00e1sica de tu proyecto y contacto. 02 Te llamamos Un miembro del equipo de Caymar te contacta en tu idioma preferido. 03 Revisamos las opciones Conversamos sobre el pr",
+ "word_count": 566
+}

@@ -1,0 +1,1092 @@
+{
+ "pages": {
+  "_404.html": {
+   "title": "Page Not Found | Caymar Inc.",
+   "bytes": 19755,
+   "h1": [
+    "Page not found."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 170
+  },
+  "es_.html": {
+   "title": "Caymar Inc. | Techos, Construcci\u00f3n, Solar y Soluciones Empresariales",
+   "bytes": 46476,
+   "h1": [
+    "Primero, el techo. Luego, el equipo correcto de Caymar para el siguiente paso."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 1,
+   "words": 1085
+  },
+  "es_financing.html": {
+   "title": "Opciones de financiamiento | Caymar Inc.",
+   "bytes": 32216,
+   "h1": [
+    "Haz posible tu proyecto con opciones de financiamiento."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 1,
+   "words": 566
+  },
+  "es_privacy-policy.html": {
+   "title": "Pol\u00edtica de Privacidad | Caymar Inc.",
+   "bytes": 22308,
+   "h1": [
+    "Pol\u00edtica de Privacidad"
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 579
+  },
+  "es_roofing.html": {
+   "title": "Caymar Roofing | Reemplazo, reparaci\u00f3n e inspecciones de techo",
+   "bytes": 18150,
+   "h1": [
+    "Servicios de techo con un siguiente paso claro."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 290
+  },
+  "es_roofing_roof-inspections.html": {
+   "title": "Inspecciones de techo en Florida Central | Caymar Roofing",
+   "bytes": 17527,
+   "h1": [
+    "Conoce el estado del techo antes de decidir el siguiente paso."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 248
+  },
+  "es_roofing_roof-repair.html": {
+   "title": "Reparaci\u00f3n de techo en Florida Central | Caymar Roofing",
+   "bytes": 17401,
+   "h1": [
+    "Comienza por el problema del techo que puedes identificar."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 249
+  },
+  "es_roofing_roof-replacement.html": {
+   "title": "Reemplazo de techo en Florida Central | Caymar Roofing",
+   "bytes": 17539,
+   "h1": [
+    "Una ruta clara para reemplazar tu techo."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 250
+  },
+  "es_roofing_storm-damage.html": {
+   "title": "Evaluaci\u00f3n de da\u00f1os de tormenta en el techo | Caymar Roofing",
+   "bytes": 17879,
+   "h1": [
+    "Despu\u00e9s de una tormenta, comienza por el techo."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 267
+  },
+  "es_service-areas.html": {
+   "title": "\u00c1reas de servicio de Caymar | Condados de Florida Central",
+   "bytes": 17215,
+   "h1": [
+    "Atendiendo siete condados de Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 269
+  },
+  "es_service-areas_flagler-county.html": {
+   "title": "Servicios de techo en Flagler County, FL | Caymar Roofing",
+   "bytes": 15138,
+   "h1": [
+    "Servicios de techo en Flagler County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 199
+  },
+  "es_service-areas_lake-county.html": {
+   "title": "Servicios de techo en Lake County, FL | Caymar Roofing",
+   "bytes": 15036,
+   "h1": [
+    "Servicios de techo en Lake County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 199
+  },
+  "es_service-areas_orange-county.html": {
+   "title": "Servicios de techo en Orange County, FL | Caymar Roofing",
+   "bytes": 15104,
+   "h1": [
+    "Servicios de techo en Orange County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 199
+  },
+  "es_service-areas_osceola-county.html": {
+   "title": "Servicios de techo en Osceola County, FL | Caymar Roofing",
+   "bytes": 15138,
+   "h1": [
+    "Servicios de techo en Osceola County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 199
+  },
+  "es_service-areas_polk-county.html": {
+   "title": "Servicios de techo en Polk County, FL | Caymar Roofing",
+   "bytes": 15036,
+   "h1": [
+    "Servicios de techo en Polk County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 199
+  },
+  "es_service-areas_seminole-county.html": {
+   "title": "Servicios de techo en Seminole County, FL | Caymar Roofing",
+   "bytes": 15172,
+   "h1": [
+    "Servicios de techo en Seminole County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 199
+  },
+  "es_service-areas_volusia-county.html": {
+   "title": "Servicios de techo en Volusia County, FL | Caymar Roofing",
+   "bytes": 15138,
+   "h1": [
+    "Servicios de techo en Volusia County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 199
+  },
+  "es_terms-of-use.html": {
+   "title": "T\u00e9rminos de Uso | Caymar Inc.",
+   "bytes": 20884,
+   "h1": [
+    "T\u00e9rminos de Uso"
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 544
+  },
+  "financing.html": {
+   "title": "Financing Options | Caymar Inc.",
+   "bytes": 31389,
+   "h1": [
+    "Make the project possible with payment options."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 1,
+   "words": 524
+  },
+  "home.html": {
+   "title": "Caymar Inc. | Roofing, Construction, Solar &amp; Business Solutions",
+   "bytes": 45310,
+   "h1": [
+    "Roofing first. The right Caymar team for what comes next."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 1,
+   "words": 966
+  },
+  "privacy-policy.html": {
+   "title": "Privacy Policy | Caymar Inc.",
+   "bytes": 21674,
+   "h1": [
+    "Privacy Policy"
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 524
+  },
+  "roofing.html": {
+   "title": "Caymar Roofing | Roof Replacement, Repair &amp; Inspections",
+   "bytes": 17693,
+   "h1": [
+    "Roofing services with a clear next step."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 242
+  },
+  "roofing_roof-inspections.html": {
+   "title": "Roof Inspections in Central Florida | Caymar Roofing",
+   "bytes": 17111,
+   "h1": [
+    "Understand the roof before deciding what comes next."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 223
+  },
+  "roofing_roof-repair.html": {
+   "title": "Roof Repair in Central Florida | Caymar Roofing",
+   "bytes": 16928,
+   "h1": [
+    "Start with the roof issue you can see."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 217
+  },
+  "roofing_roof-replacement.html": {
+   "title": "Roof Replacement in Central Florida | Caymar Roofing",
+   "bytes": 17129,
+   "h1": [
+    "A clear path to replacing your roof."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 222
+  },
+  "roofing_storm-damage.html": {
+   "title": "Storm Damage Roof Evaluation | Caymar Roofing",
+   "bytes": 17250,
+   "h1": [
+    "After a storm, start with the roof."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 229
+  },
+  "service-areas.html": {
+   "title": "Caymar Service Areas | Central Florida Counties",
+   "bytes": 16773,
+   "h1": [
+    "Serving seven Florida counties."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 213
+  },
+  "service-areas_flagler-county.html": {
+   "title": "Roofing in Flagler County, FL | Caymar Roofing",
+   "bytes": 14871,
+   "h1": [
+    "Roofing services in Flagler County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 182
+  },
+  "service-areas_lake-county.html": {
+   "title": "Roofing in Lake County, FL | Caymar Roofing",
+   "bytes": 14769,
+   "h1": [
+    "Roofing services in Lake County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 182
+  },
+  "service-areas_orange-county.html": {
+   "title": "Roofing in Orange County, FL | Caymar Roofing",
+   "bytes": 14837,
+   "h1": [
+    "Roofing services in Orange County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 182
+  },
+  "service-areas_osceola-county.html": {
+   "title": "Roofing in Osceola County, FL | Caymar Roofing",
+   "bytes": 14871,
+   "h1": [
+    "Roofing services in Osceola County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 182
+  },
+  "service-areas_polk-county.html": {
+   "title": "Roofing in Polk County, FL | Caymar Roofing",
+   "bytes": 14769,
+   "h1": [
+    "Roofing services in Polk County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 182
+  },
+  "service-areas_seminole-county.html": {
+   "title": "Roofing in Seminole County, FL | Caymar Roofing",
+   "bytes": 14905,
+   "h1": [
+    "Roofing services in Seminole County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 182
+  },
+  "service-areas_volusia-county.html": {
+   "title": "Roofing in Volusia County, FL | Caymar Roofing",
+   "bytes": 14871,
+   "h1": [
+    "Roofing services in Volusia County, Florida."
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 182
+  },
+  "terms-of-use.html": {
+   "title": "Terms of Use | Caymar Inc.",
+   "bytes": 20298,
+   "h1": [
+    "Terms of Use"
+   ],
+   "generator": [],
+   "tech": [],
+   "forms": 0,
+   "words": 480
+  }
+ },
+ "tech": [],
+ "integrations": [
+  {
+   "service": "Instagram",
+   "purpose": "social",
+   "pages": 35
+  }
+ ],
+ "tracking_ids": {},
+ "external_domains": [
+  [
+   "caymarservices.com",
+   35
+  ],
+  [
+   "www.instagram.com",
+   35
+  ],
+  [
+   "schema.org",
+   35
+  ]
+ ],
+ "forms": [
+  {
+   "page": "es_.html",
+   "method": "post",
+   "action": "/ajax/leads",
+   "captcha": false,
+   "file_upload": false,
+   "fields": [
+    [
+     "website_url",
+     "text"
+    ],
+    [
+     "first_name",
+     "text"
+    ],
+    [
+     "last_name",
+     "text"
+    ],
+    [
+     "phone",
+     "tel"
+    ],
+    [
+     "email",
+     "email"
+    ],
+    [
+     "street_address",
+     "text"
+    ],
+    [
+     "city",
+     "text"
+    ],
+    [
+     "division",
+     null
+    ],
+    [
+     "postal_code",
+     "text"
+    ],
+    [
+     "preferred_language",
+     null
+    ],
+    [
+     "best_time_to_call",
+     null
+    ],
+    [
+     "referral_source",
+     null
+    ],
+    [
+     "roof_problem_type",
+     null
+    ],
+    [
+     "roof_age_years",
+     "number"
+    ],
+    [
+     "storm_damage",
+     null
+    ],
+    [
+     "insurance_claim_filed",
+     null
+    ],
+    [
+     "message",
+     null
+    ],
+    [
+     "consent",
+     "checkbox"
+    ]
+   ],
+   "hidden": [
+    [
+     "_csrf",
+     "0c846c9e565c79e1496dfb4ada002f7927342546"
+    ],
+    [
+     "language",
+     "es"
+    ],
+    [
+     "utm_source",
+     ""
+    ],
+    [
+     "utm_medium",
+     ""
+    ],
+    [
+     "utm_campaign",
+     ""
+    ],
+    [
+     "utm_content",
+     ""
+    ],
+    [
+     "utm_term",
+     ""
+    ],
+    [
+     "gclid",
+     ""
+    ],
+    [
+     "fbclid",
+     ""
+    ],
+    [
+     "campaign_type",
+     ""
+    ],
+    [
+     "campaign_key",
+     ""
+    ],
+    [
+     "target_zip",
+     ""
+    ],
+    [
+     "landing_page",
+     ""
+    ],
+    [
+     "referrer",
+     ""
+    ]
+   ]
+  },
+  {
+   "page": "es_financing.html",
+   "method": "post",
+   "action": "/ajax/financing-leads",
+   "captcha": false,
+   "file_upload": false,
+   "fields": [
+    [
+     "website_url",
+     "text"
+    ],
+    [
+     "first_name",
+     "text"
+    ],
+    [
+     "last_name",
+     "text"
+    ],
+    [
+     "phone",
+     "tel"
+    ],
+    [
+     "email",
+     "email"
+    ],
+    [
+     "city",
+     "text"
+    ],
+    [
+     "postal_code",
+     "text"
+    ],
+    [
+     "division",
+     null
+    ],
+    [
+     "estimated_project_amount",
+     "number"
+    ],
+    [
+     "preferred_language",
+     null
+    ],
+    [
+     "best_time_to_call",
+     null
+    ],
+    [
+     "consent",
+     "checkbox"
+    ]
+   ],
+   "hidden": [
+    [
+     "_csrf",
+     "708584f3203cfc00f9bc31f4f37598d7b90b4f10"
+    ],
+    [
+     "language",
+     "es"
+    ],
+    [
+     "utm_source",
+     ""
+    ],
+    [
+     "utm_medium",
+     ""
+    ],
+    [
+     "utm_campaign",
+     ""
+    ],
+    [
+     "utm_content",
+     ""
+    ],
+    [
+     "utm_term",
+     ""
+    ],
+    [
+     "gclid",
+     ""
+    ],
+    [
+     "fbclid",
+     ""
+    ],
+    [
+     "landing_page",
+     ""
+    ],
+    [
+     "referrer",
+     ""
+    ]
+   ]
+  },
+  {
+   "page": "financing.html",
+   "method": "post",
+   "action": "/ajax/financing-leads",
+   "captcha": false,
+   "file_upload": false,
+   "fields": [
+    [
+     "website_url",
+     "text"
+    ],
+    [
+     "first_name",
+     "text"
+    ],
+    [
+     "last_name",
+     "text"
+    ],
+    [
+     "phone",
+     "tel"
+    ],
+    [
+     "email",
+     "email"
+    ],
+    [
+     "city",
+     "text"
+    ],
+    [
+     "postal_code",
+     "text"
+    ],
+    [
+     "division",
+     null
+    ],
+    [
+     "estimated_project_amount",
+     "number"
+    ],
+    [
+     "preferred_language",
+     null
+    ],
+    [
+     "best_time_to_call",
+     null
+    ],
+    [
+     "consent",
+     "checkbox"
+    ]
+   ],
+   "hidden": [
+    [
+     "_csrf",
+     "267dd6c87975ab62cb859bde63f9c781faf4a3e8"
+    ],
+    [
+     "language",
+     "en"
+    ],
+    [
+     "utm_source",
+     ""
+    ],
+    [
+     "utm_medium",
+     ""
+    ],
+    [
+     "utm_campaign",
+     ""
+    ],
+    [
+     "utm_content",
+     ""
+    ],
+    [
+     "utm_term",
+     ""
+    ],
+    [
+     "gclid",
+     ""
+    ],
+    [
+     "fbclid",
+     ""
+    ],
+    [
+     "landing_page",
+     ""
+    ],
+    [
+     "referrer",
+     ""
+    ]
+   ]
+  },
+  {
+   "page": "home.html",
+   "method": "post",
+   "action": "/ajax/leads",
+   "captcha": false,
+   "file_upload": false,
+   "fields": [
+    [
+     "website_url",
+     "text"
+    ],
+    [
+     "first_name",
+     "text"
+    ],
+    [
+     "last_name",
+     "text"
+    ],
+    [
+     "phone",
+     "tel"
+    ],
+    [
+     "email",
+     "email"
+    ],
+    [
+     "street_address",
+     "text"
+    ],
+    [
+     "city",
+     "text"
+    ],
+    [
+     "division",
+     null
+    ],
+    [
+     "postal_code",
+     "text"
+    ],
+    [
+     "preferred_language",
+     null
+    ],
+    [
+     "best_time_to_call",
+     null
+    ],
+    [
+     "referral_source",
+     null
+    ],
+    [
+     "roof_problem_type",
+     null
+    ],
+    [
+     "roof_age_years",
+     "number"
+    ],
+    [
+     "storm_damage",
+     null
+    ],
+    [
+     "insurance_claim_filed",
+     null
+    ],
+    [
+     "message",
+     null
+    ],
+    [
+     "consent",
+     "checkbox"
+    ]
+   ],
+   "hidden": [
+    [
+     "_csrf",
+     "d1ecb783135aac28c7d3b92644aa550dbf4549c0"
+    ],
+    [
+     "language",
+     "en"
+    ],
+    [
+     "utm_source",
+     ""
+    ],
+    [
+     "utm_medium",
+     ""
+    ],
+    [
+     "utm_campaign",
+     ""
+    ],
+    [
+     "utm_content",
+     ""
+    ],
+    [
+     "utm_term",
+     ""
+    ],
+    [
+     "gclid",
+     ""
+    ],
+    [
+     "fbclid",
+     ""
+    ],
+    [
+     "campaign_type",
+     ""
+    ],
+    [
+     "campaign_key",
+     ""
+    ],
+    [
+     "target_zip",
+     ""
+    ],
+    [
+     "landing_page",
+     ""
+    ],
+    [
+     "referrer",
+     ""
+    ]
+   ]
+  }
+ ],
+ "iframes": {},
+ "jsonld_types": {
+  "['Organization', 'LocalBusiness']": 36,
+  "None": 36,
+  "Service": 26
+ },
+ "generators": {},
+ "canonical_missing": [],
+ "noindex": [
+  "_404.html"
+ ],
+ "placeholders": {},
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "tel": [
+  "tel:+14072729966",
+  "tel:+14073002554"
+ ],
+ "dup_titles": {},
+ "internal_links": [
+  [
+   "/assets/css/app.css?v=12",
+   35
+  ],
+  [
+   "/assets/css/customer-round1.css?v=2",
+   35
+  ],
+  [
+   "/assets/css/i18n.css?v=1",
+   35
+  ],
+  [
+   "/assets/images/brand/caymar-logo.webp",
+   35
+  ],
+  [
+   "/assets/css/roofing-pages.css?v=1",
+   26
+  ],
+  [
+   "/",
+   18
+  ],
+  [
+   "/financing",
+   18
+  ],
+  [
+   "/privacy-policy",
+   18
+  ],
+  [
+   "/roofing",
+   18
+  ],
+  [
+   "/service-areas",
+   18
+  ],
+  [
+   "/terms-of-use",
+   18
+  ],
+  [
+   "/es/",
+   17
+  ],
+  [
+   "/es/financing",
+   17
+  ],
+  [
+   "/es/privacy-policy",
+   17
+  ],
+  [
+   "/es/roofing",
+   17
+  ],
+  [
+   "/es/service-areas",
+   17
+  ],
+  [
+   "/es/terms-of-use",
+   17
+  ],
+  [
+   "/es/roofing/roof-inspections",
+   5
+  ],
+  [
+   "/es/roofing/roof-repair",
+   5
+  ],
+  [
+   "/es/roofing/roof-replacement",
+   5
+  ],
+  [
+   "/es/roofing/storm-damage",
+   5
+  ],
+  [
+   "/roofing/roof-inspections",
+   5
+  ],
+  [
+   "/roofing/roof-repair",
+   5
+  ],
+  [
+   "/roofing/roof-replacement",
+   5
+  ],
+  [
+   "/roofing/storm-damage",
+   5
+  ],
+  [
+   "/assets/css/leads.css?v=2",
+   4
+  ],
+  [
+   "/assets/images/client-projects/caymar-aerial-roof-solar.webp?v=client-20260922e",
+   2
+  ],
+  [
+   "/es/service-areas/flagler-county",
+   2
+  ],
+  [
+   "/es/service-areas/lake-county",
+   2
+  ],
+  [
+   "/es/service-areas/orange-county",
+   2
+  ],
+  [
+   "/es/service-areas/osceola-county",
+   2
+  ],
+  [
+   "/es/service-areas/polk-county",
+   2
+  ],
+  [
+   "/es/service-areas/seminole-county",
+   2
+  ],
+  [
+   "/es/service-areas/volusia-county",
+   2
+  ],
+  [
+   "/assets/css/financing.css?v=2",
+   2
+  ],
+  [
+   "/assets/images/hero/hero-roofing.webp?v=20261013b",
+   2
+  ],
+  [
+   "/service-areas/flagler-county",
+   2
+  ],
+  [
+   "/service-areas/lake-county",
+   2
+  ],
+  [
+   "/service-areas/orange-county",
+   2
+  ],
+  [
+   "/service-areas/osceola-county",
+   2
+  ],
+  [
+   "/service-areas/polk-county",
+   2
+  ],
+  [
+   "/service-areas/seminole-county",
+   2
+  ],
+  [
+   "/service-areas/volusia-county",
+   2
+  ]
+ ]
+}

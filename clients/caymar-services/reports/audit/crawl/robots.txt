@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caymarservices.com/sitemap.xml

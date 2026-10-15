@@ -1,0 +1,661 @@
+{
+  "slug": "caymar-services",
+  "assets": [
+    {
+      "id": "001",
+      "file": "source/assets/001.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/client-projects/caymar-aerial-roof-solar.webp?v=client-20260922e",
+      "sha256": "28312742946561d48592d54a8f103425dcff1a6364ba8bbda604c0b95d7a775d",
+      "bytes": 64526,
+      "format": "webp",
+      "w": 1100,
+      "h": 688,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "solar panels",
+          "confidence": 0.98
+        },
+        {
+          "tag": "aerial view",
+          "confidence": 0.95
+        },
+        {
+          "tag": "residential house",
+          "confidence": 0.95
+        },
+        {
+          "tag": "swimming pool",
+          "confidence": 0.92
+        },
+        {
+          "tag": "metal roof",
+          "confidence": 0.9
+        },
+        {
+          "tag": "solar installation",
+          "confidence": 0.9
+        },
+        {
+          "tag": "backyard",
+          "confidence": 0.88
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.85
+        },
+        {
+          "tag": "project",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "An aerial view of a modern two story home featuring solar panels on its white metal roof and a backyard swimming pool.",
+      "alt_hint": "Aerial view of a residential house with solar panels installed on a metal roof.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:57:32.123Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "002",
+      "file": "source/assets/002.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/solution-services/solution-services-card.webp",
+      "sha256": "41f3b434324a8e652ed2d9c34077e558d2f34f8cc14826af9016644e8da38f28",
+      "bytes": 70322,
+      "format": "webp",
+      "w": 1200,
+      "h": 800,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "call center",
+          "confidence": 0.95
+        },
+        {
+          "tag": "office",
+          "confidence": 0.95
+        },
+        {
+          "tag": "headsets",
+          "confidence": 0.9
+        },
+        {
+          "tag": "cubicles",
+          "confidence": 0.9
+        },
+        {
+          "tag": "customer service",
+          "confidence": 0.85
+        },
+        {
+          "tag": "team",
+          "confidence": 0.85
+        },
+        {
+          "tag": "support",
+          "confidence": 0.8
+        },
+        {
+          "tag": "monitors",
+          "confidence": 0.8
+        },
+        {
+          "tag": "process",
+          "confidence": 0.75
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "Call center representatives wearing headsets work at desktop computers inside white office cubicles.",
+      "alt_hint": "Call center representatives wearing headsets working at desktop computers in cubicles.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:57:41.493Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "003",
+      "file": "source/assets/003.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/client-projects/caymar-bathroom-remodel.webp?v=client-20260922b",
+      "sha256": "7b0a20cff53f4ada70b2fb2de51b04de8e74ea70646c2ff30b9b35bf15cfac74",
+      "bytes": 14984,
+      "format": "webp",
+      "w": 900,
+      "h": 579,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "bathroom",
+          "confidence": 0.98
+        },
+        {
+          "tag": "walk in shower",
+          "confidence": 0.95
+        },
+        {
+          "tag": "bathtub",
+          "confidence": 0.95
+        },
+        {
+          "tag": "glass enclosure",
+          "confidence": 0.9
+        },
+        {
+          "tag": "freestanding tub",
+          "confidence": 0.9
+        },
+        {
+          "tag": "remodel",
+          "confidence": 0.85
+        },
+        {
+          "tag": "modern interior",
+          "confidence": 0.85
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.8
+        },
+        {
+          "tag": "black fixtures",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A modern bathroom features a glass enclosed walk in shower with black trim and a white freestanding bathtub next to a window looking outside.",
+      "alt_hint": "Modern bathroom with glass walk in shower and freestanding bathtub",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:57:46.789Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "004",
+      "file": "source/assets/004.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/solution-services/solution-services-feature.webp",
+      "sha256": "c44084533812f81bded3f57aa6d1414218babda42a316639db1f5d0f5a7d9bd9",
+      "bytes": 83020,
+      "format": "webp",
+      "w": 1400,
+      "h": 1000,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "customer service",
+          "confidence": 0.95
+        },
+        {
+          "tag": "headset",
+          "confidence": 0.95
+        },
+        {
+          "tag": "laptop",
+          "confidence": 0.9
+        },
+        {
+          "tag": "office",
+          "confidence": 0.85
+        },
+        {
+          "tag": "call center",
+          "confidence": 0.85
+        },
+        {
+          "tag": "support",
+          "confidence": 0.8
+        },
+        {
+          "tag": "team",
+          "confidence": 0.75
+        },
+        {
+          "tag": "contact",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A woman with glasses and a headset speaks while using a laptop beside a colleague in an office setting.",
+      "alt_hint": "Customer support representative wearing a headset and working on a laptop computer",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:57:55.623Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "005",
+      "file": "source/assets/005.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/hero/hero-roofing.webp?v=20261013b",
+      "sha256": "c6fd193facb2fd7a74e884faf1cae76d747d9d92a5f7a3a3668e610890ea9815",
+      "bytes": 311594,
+      "format": "webp",
+      "w": 1600,
+      "h": 900,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "mansion",
+          "confidence": 0.95
+        },
+        {
+          "tag": "palm trees",
+          "confidence": 0.95
+        },
+        {
+          "tag": "house exterior",
+          "confidence": 0.95
+        },
+        {
+          "tag": "fountain",
+          "confidence": 0.9
+        },
+        {
+          "tag": "estate",
+          "confidence": 0.9
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.9
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.85
+        },
+        {
+          "tag": "landscaping",
+          "confidence": 0.85
+        },
+        {
+          "tag": "location",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "bright"
+      },
+      "description": "A large tan luxury estate fronted by green lawn, tall palm trees, and a white tiered water fountain.",
+      "alt_hint": "Luxury estate with palm trees, green lawn, and a white tiered fountain.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:58:03.386Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "006",
+      "file": "source/assets/006.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/projects/project-roofing.webp",
+      "sha256": "e53041335796bd94ec7c80ea50bf800a0feabf69525b2c0d33a59103ed54c1f4",
+      "bytes": 193152,
+      "format": "webp",
+      "w": 1200,
+      "h": 900,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "roofing",
+          "confidence": 0.95
+        },
+        {
+          "tag": "scaffolding",
+          "confidence": 0.95
+        },
+        {
+          "tag": "construction",
+          "confidence": 0.9
+        },
+        {
+          "tag": "renovation",
+          "confidence": 0.9
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.9
+        },
+        {
+          "tag": "house",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.85
+        },
+        {
+          "tag": "exterior",
+          "confidence": 0.85
+        },
+        {
+          "tag": "workers",
+          "confidence": 0.8
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "Construction workers perform roof repair and exterior renovation on a two story house using scaffolding.",
+      "alt_hint": "Construction workers performing roof replacement on a residential house using scaffolding.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:58:11.659Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "007",
+      "file": "source/assets/007.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/projects/project-solar.webp",
+      "sha256": "5cb717bf59545a2e549f2dea639af7c6459ad39e5ab0e5463ef93cb4d123dc00",
+      "bytes": 65002,
+      "format": "webp",
+      "w": 1200,
+      "h": 900,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "modern house",
+          "confidence": 0.95
+        },
+        {
+          "tag": "solar panels",
+          "confidence": 0.95
+        },
+        {
+          "tag": "architecture",
+          "confidence": 0.9
+        },
+        {
+          "tag": "exterior",
+          "confidence": 0.9
+        },
+        {
+          "tag": "clear sky",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.85
+        },
+        {
+          "tag": "daytime",
+          "confidence": 0.85
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.8
+        },
+        {
+          "tag": "residential",
+          "confidence": 0.8
+        },
+        {
+          "tag": "background",
+          "confidence": 0.75
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A modern beige two story house with wooden shutters and solar panels installed on the flat roof against a clear blue sky.",
+      "alt_hint": "Modern house with solar panels on roof under a blue sky",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:58:18.876Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "008",
+      "file": "source/assets/008.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/projects/project-remodeling.webp",
+      "sha256": "80b55d4c6c2fd9dea9e296c381d835e8c13fe17c25087d41c1931b516a820506",
+      "bytes": 122904,
+      "format": "webp",
+      "w": 1200,
+      "h": 900,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "kitchen",
+          "confidence": 0.98
+        },
+        {
+          "tag": "marble island",
+          "confidence": 0.95
+        },
+        {
+          "tag": "interior",
+          "confidence": 0.95
+        },
+        {
+          "tag": "cabinets",
+          "confidence": 0.92
+        },
+        {
+          "tag": "room",
+          "confidence": 0.9
+        },
+        {
+          "tag": "dining area",
+          "confidence": 0.88
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.82
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A spacious kitchen featuring a large marbled island countertop, wooden cabinetry, stainless steel appliances, and an adjacent dining area.",
+      "alt_hint": "Spacious kitchen with a large marble island countertop, wood cabinets, and dining nook.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:58:26.770Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "009",
+      "file": "source/assets/009.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/projects/project-construction.webp",
+      "sha256": "5ce983a316b69b937cd2c51cb4dfc1828e42b768d23ab14960bf52eaff928cf2",
+      "bytes": 141326,
+      "format": "webp",
+      "w": 1200,
+      "h": 900,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "construction",
+          "confidence": 0.95
+        },
+        {
+          "tag": "workers",
+          "confidence": 0.9
+        },
+        {
+          "tag": "hard hat",
+          "confidence": 0.9
+        },
+        {
+          "tag": "outdoor",
+          "confidence": 0.9
+        },
+        {
+          "tag": "wheelbarrow",
+          "confidence": 0.85
+        },
+        {
+          "tag": "renovation",
+          "confidence": 0.85
+        },
+        {
+          "tag": "process",
+          "confidence": 0.85
+        },
+        {
+          "tag": "wooden house",
+          "confidence": 0.8
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.8
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.7
+        }
+      ],
+      "attrs": {
+        "has_people": true,
+        "has_faces": true,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "Construction workers wearing hard hats perform outdoor building renovations and push a wheelbarrow near a wooden house patio.",
+      "alt_hint": "Construction workers in yellow hard hats working outside a wooden building.",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:58:35.743Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    },
+    {
+      "id": "010",
+      "file": "source/assets/010.webp",
+      "kind": "image",
+      "origin": "harvest",
+      "source": "https://www.caymarservices.com/assets/images/services/services-feature.webp",
+      "sha256": "587b32cb12aa6f044b5ad0936fc8f6d153c8e4a53cc4046936d5e76d547ba17e",
+      "bytes": 151130,
+      "format": "webp",
+      "w": 1400,
+      "h": 1000,
+      "orientation": "landscape",
+      "tags": [
+        {
+          "tag": "kitchen",
+          "confidence": 0.98
+        },
+        {
+          "tag": "marble island",
+          "confidence": 0.95
+        },
+        {
+          "tag": "wooden cabinets",
+          "confidence": 0.92
+        },
+        {
+          "tag": "room",
+          "confidence": 0.92
+        },
+        {
+          "tag": "gallery",
+          "confidence": 0.9
+        },
+        {
+          "tag": "pendant light",
+          "confidence": 0.88
+        },
+        {
+          "tag": "interior",
+          "confidence": 0.88
+        },
+        {
+          "tag": "dining area",
+          "confidence": 0.85
+        },
+        {
+          "tag": "hero",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": false,
+        "lighting": "bright"
+      },
+      "description": "A bright open kitchen featuring a large marbled island, wooden cabinetry, modern pendant lights, and an adjacent dining nook near large windows.",
+      "alt_hint": "Open concept kitchen with a large marble island and wooden cabinets",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-10-15T08:58:45.174Z",
+      "placeholder": false,
+      "added": "2026-10-15",
+      "notes": ""
+    }
+  ]
+}

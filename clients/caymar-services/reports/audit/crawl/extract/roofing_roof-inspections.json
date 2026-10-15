@@ -1,0 +1,270 @@
+{
+ "file": "roofing_roof-inspections.html",
+ "bytes": 17111,
+ "title": "Roof Inspections in Central Florida | Caymar Roofing",
+ "meta_description": "Schedule a roof inspection with Caymar Roofing to review visible conditions and discuss the appropriate next step.",
+ "canonical": [
+  "https://caymarservices.com/roofing/roof-inspections"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "en"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "en_US",
+  "og:locale:alternate": "es_US",
+  "og:title": "Roof Inspections in Central Florida | Caymar Roofing",
+  "og:description": "Schedule a roof inspection with Caymar Roofing to review visible conditions and discuss the appropriate next step.",
+  "og:url": "https://caymarservices.com/roofing/roof-inspections",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Roof Inspections in Central Florida | Caymar Roofing",
+  "twitter:description": "Schedule a roof inspection with Caymar Roofing to review visible conditions and discuss the appropriate next step.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "Understand the roof before deciding what comes next."
+ ],
+ "h2": [
+  "A straightforward roofing process.",
+  "Explore the full Caymar Roofing path.",
+  "Ready to talk about your roof?"
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/roofing/roof-inspections#webpage",
+     "url": "https://caymarservices.com/roofing/roof-inspections",
+     "name": "Roof Inspections in Central Florida | Caymar Roofing",
+     "description": "Schedule a roof inspection with Caymar Roofing to review visible conditions and discuss the appropriate next step.",
+     "inLanguage": "en-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "ROOF INSPECTIONS",
+   "serviceType": "ROOF INSPECTIONS",
+   "url": "https://caymarservices.com/roofing/roof-inspections",
+   "inLanguage": "en-US",
+   "provider": {
+    "@id": "https://caymarservices.com/#organization"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None",
+  "Service"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2",
+  "/assets/css/roofing-pages.css?v=1"
+ ],
+ "iframes": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/",
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/css/roofing-pages.css?v=1",
+   "/assets/images/brand/caymar-logo.webp",
+   "/financing",
+   "/privacy-policy",
+   "/roofing",
+   "/roofing/roof-inspections",
+   "/roofing/roof-repair",
+   "/roofing/roof-replacement",
+   "/roofing/storm-damage",
+   "/service-areas",
+   "/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   21
+  ],
+  [
+   "www.instagram.com",
+   4
+  ],
+  [
+   "schema.org",
+   3
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Roof Inspections in Central Florida | Caymar Roofing Building Today. A Stronger Tomorrow. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Home Roofing Services Solar Solution Services Financing About Contact \ud83c\udf10 ES Get a Free Estimate ROOF INSPECTIONS Understand the roof before deciding what comes next. A roof inspection gives the Caymar Roofing team a starting point to review visible conditions and discuss whether repair, replacement or another next step should be considered. Request an Evaluation Call Caymar Roofing CAYMAR ROOFING ROOF INSPECTIONS 407-272-9966 WHAT TO EXPECT A straightforward roofing process. The goal is to understand the property, identify the roofing need and make the next step easy to understand. 1 Visible-condition review 2 Roofing concern discussion 3 Repair or replacement evaluation 4 Clear follow-up path RELATED ROOFING SERVICES Explore the full Caymar Roofing path. If you are not sure which service fits, start with an inspection request and the Caymar team can help route the next step. Roof Replacement Roof Repair Roof Inspections Storm Damage CAYMAR ROOFING Ready to talk about your roof? Request an Inspection Call Now Caymar Inc.: 407-300-2554 Caymar Roofing: 407-272-9966 contact@caymarservices.com 1290 Tropic Park, Sanford, FL 32773 FL License CGC1533497 Divisions Roofing Caymar Services Solar Solution Services Financing Company About Us Contact Service Areas Privacy Policy Terms of Use \u00a9 2026 Caymar Inc. All rights reserved. Call Now Free Inspectio",
+ "word_count": 223
+}

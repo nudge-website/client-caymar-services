@@ -1,0 +1,138 @@
+# The onboarding form for Caymar Services, from templates/intake-form.yaml.
+#
+# Four questions, the same four for every client. What is per client here is
+# the four cards in question 1 (the sites the operator and the client named on
+# the call, captured 2026-10-15), the help text in question 2 and the
+# placeholders in question 4, all written from the call summary, the
+# questionnaire and the stage 0 audit. Question 3 is identical for everyone.
+#
+#   node scripts/intake.mjs render caymar-services     clients/caymar-services/intake-form.md
+#   node scripts/intake.mjs publish caymar-services    the row the web form serves from
+
+form_version: 1
+title: "Getting your site started"
+subtitle: "A few questions about how you want the site to look and feel. Your progress saves as you go, so you can stop and come back on any device."
+intro: |
+  We have already read every page of your current site and we have your call
+  notes and your questionnaire answers, so we are not asking you to explain your
+  business. This is the one set of answers we cannot work out for ourselves,
+  because it is preference rather than evidence.
+
+  Only the starred question has to be answered. Where we have to assume something,
+  we will tell you what we assumed.
+closing: |
+  That is everything. We will come back to you with a finished version of your
+  site, real and working, that you can open on your phone. You tell us whether
+  the design is right, and the rest of the site is built out from it. There is
+  nothing to sign: the scope, what we need from you and the timeline are all in
+  the audit and recommendations report you already have.
+required: [reference]
+
+parts:
+  - key: direction
+    number: 1
+    title: "The direction"
+    blurb: "The one set of answers we cannot work out from your site or your call, because it is preference rather than evidence."
+
+    questions:
+      - key: reference
+        number: 1
+        type: cards
+        required: true
+        title: "Which of these feels closest to what you want?"
+        options:
+          - key: a
+            label: "Janney Roofing"
+            tag: "Bold"
+            url: "https://janneyroofing.com/"
+            image: "references/site-references/shots/trades-contractor/janney-roofing@1440-fold.png"
+            page: "references/site-references/shots/trades-contractor/janney-roofing@1440-full.jpg"
+            mobile: "references/site-references/shots/trades-contractor/janney-roofing@390-full.jpg"
+          - key: b
+            label: "Schick Roofing"
+            tag: "Local"
+            url: "https://schickroofing.com/"
+            image: "references/site-references/shots/trades-contractor/schick-roofing@1440-fold.png"
+            page: "references/site-references/shots/trades-contractor/schick-roofing@1440-full.jpg"
+            mobile: "references/site-references/shots/trades-contractor/schick-roofing@390-full.jpg"
+          - key: c
+            label: "Certified Roofing Solutions"
+            tag: "Proof"
+            url: "https://certifiedroofingsolutionsllc.com/"
+            image: "references/site-references/shots/trades-contractor/certified-roofing-solutions@1440-fold.png"
+            page: "references/site-references/shots/trades-contractor/certified-roofing-solutions@1440-full.jpg"
+            mobile: "references/site-references/shots/trades-contractor/certified-roofing-solutions@390-full.jpg"
+          - key: d
+            label: "Storm Guard"
+            tag: "Reassuring"
+            url: "https://www.stormguardrc.com/"
+            image: "references/site-references/shots/trades-contractor/storm-guard@1440-fold.png"
+            page: "references/site-references/shots/trades-contractor/storm-guard@1440-full.jpg"
+            mobile: "references/site-references/shots/trades-contractor/storm-guard@390-full.jpg"
+        own_option:
+          label: "None of these. The site I like is:"
+          url_placeholder: "https://..."
+          why_label: "and what I like about it is"
+        why:
+          label: "In your own words, what do you like about the one you picked?"
+          help: "Not \"it looks professional\", but the actual thing: the drone photographs of finished roofs, the big review number in the first screen, how the storm and insurance side is explained, how much sits on one screen."
+
+      - key: customers
+        number: 2
+        type: text
+        title: "Describe your typical customers in one sentence"
+        help: |
+          Who actually calls. Not who you wish would: who does. You told us Central
+          Florida homeowners, mostly after storm damage with an insurance claim in
+          play, plus retail and financed replacements, and full replacements rather
+          than repairs. One sentence in your own words is worth more to us than a
+          list.
+        placeholder: "The homeowners who actually call you, in your own words"
+
+      - key: character
+        number: 3
+        type: pairs
+        title: "Pick the one that fits your brand better in each pair"
+        help: |
+          Neither is wrong and neither is better. Go with your gut: the drawing is
+          there so you are choosing something you can see rather than a word we
+          both have to agree on. Skip any pair that does not feel like a choice.
+        pairs:
+          - key: price
+            left:  { key: premium,    label: "Premium" }
+            right: { key: affordable, label: "Affordable" }
+          - key: energy
+            left:  { key: calm,       label: "Calm" }
+            right: { key: energetic,  label: "Energetic" }
+          - key: density
+            left:  { key: minimal,    label: "Minimal" }
+            right: { key: rich,       label: "Rich" }
+          - key: tone
+            left:  { key: serious,    label: "Serious" }
+            right: { key: playful,    label: "Playful" }
+          - key: era
+            left:  { key: classic,    label: "Classic" }
+            right: { key: trendy,     label: "Trendy" }
+
+      - key: constraints
+        number: 4
+        type: fields
+        title: "Anything that must be on the site, or must be avoided?"
+        help: |
+          In your own words, and a sentence in each box is plenty. Either one
+          can be left blank.
+
+          The second box is the one that earns this question. In your questionnaire
+          you said the site must never mention your previous company, and that is
+          exactly the kind of answer we need more of. Nobody volunteers these, so
+          they tend to surface at the preview, after it has been built.
+        fields:
+          - key: must_have
+            label: "Anything that must be on the site"
+            kind: textarea
+            placeholder: "The Smart Home PRO financing option, Spanish on every page, the storm damage path, your roofing licence number, the seven counties"
+          - key: must_avoid
+            label: "Anything that must be avoided"
+            kind: textarea
+            placeholder: "Any mention of your previous company, financing rates or payment amounts, stock or AI-looking photography, anything that competes with your solar marketing"
+        pages_note: "If there is a page on your current site you want gone, or one your customers rely on and would miss, this is the place to say so."

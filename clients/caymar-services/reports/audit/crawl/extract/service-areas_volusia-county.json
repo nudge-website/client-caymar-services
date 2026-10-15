@@ -1,0 +1,240 @@
+{
+ "file": "service-areas_volusia-county.html",
+ "bytes": 14871,
+ "title": "Roofing in Volusia County, FL | Caymar Roofing",
+ "meta_description": "Caymar Roofing serves homeowners and property owners in Volusia County, Florida with roof replacement, repair, inspections and storm-damage evaluations.",
+ "canonical": [
+  "https://caymarservices.com/service-areas/volusia-county"
+ ],
+ "meta_robots": [
+  "index,follow"
+ ],
+ "generator": [],
+ "lang": [
+  "en"
+ ],
+ "hreflang": [
+  "en",
+  "es",
+  "x-default"
+ ],
+ "og": {
+  "og:type": "website",
+  "og:site_name": "Caymar Inc.",
+  "og:locale": "en_US",
+  "og:locale:alternate": "es_US",
+  "og:title": "Roofing in Volusia County, FL | Caymar Roofing",
+  "og:description": "Caymar Roofing serves homeowners and property owners in Volusia County, Florida with roof replacement, repair, inspections and storm-damage evaluations.",
+  "og:url": "https://caymarservices.com/service-areas/volusia-county",
+  "og:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "twitter": {
+  "twitter:card": "summary_large_image",
+  "twitter:title": "Roofing in Volusia County, FL | Caymar Roofing",
+  "twitter:description": "Caymar Roofing serves homeowners and property owners in Volusia County, Florida with roof replacement, repair, inspections and storm-damage evaluations.",
+  "twitter:image": "https://caymarservices.com/assets/images/brand/caymar-logo.webp"
+ },
+ "h1": [
+  "Roofing services in Volusia County, Florida."
+ ],
+ "h2": [
+  "Local roofing support with a direct path to the right service."
+ ],
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Organization",
+    "LocalBusiness"
+   ],
+   "@id": "https://caymarservices.com/#organization",
+   "name": "Caymar Inc.",
+   "url": "https://caymarservices.com/",
+   "logo": "https://caymarservices.com/assets/images/brand/caymar-logo.webp",
+   "email": "contact@caymarservices.com",
+   "telephone": "+14073002554",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1290 Tropic Park",
+    "addressLocality": "Sanford",
+    "addressRegion": "FL",
+    "postalCode": "32773",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Orange County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Osceola County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Lake County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Polk County, Florida"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Flagler County, Florida"
+    }
+   ],
+   "sameAs": [
+    "https://www.instagram.com/caymar.inc",
+    "https://www.instagram.com/caymarroofing",
+    "https://www.instagram.com/caymarsolar"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14073002554",
+     "contactType": "customer service"
+    },
+    {
+     "@type": "ContactPoint",
+     "telephone": "+14072729966",
+     "contactType": "roofing"
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://caymarservices.com/#website",
+     "url": "https://caymarservices.com/",
+     "name": "Caymar Inc.",
+     "publisher": {
+      "@id": "https://caymarservices.com/#organization"
+     },
+     "inLanguage": [
+      "en-US",
+      "es-US"
+     ]
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://caymarservices.com/service-areas/volusia-county#webpage",
+     "url": "https://caymarservices.com/service-areas/volusia-county",
+     "name": "Roofing in Volusia County, FL | Caymar Roofing",
+     "description": "Caymar Roofing serves homeowners and property owners in Volusia County, Florida with roof replacement, repair, inspections and storm-damage evaluations.",
+     "inLanguage": "en-US",
+     "isPartOf": {
+      "@id": "https://caymarservices.com/#website"
+     },
+     "about": {
+      "@id": "https://caymarservices.com/#organization"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Caymar Roofing in Volusia County",
+   "serviceType": "Roofing services",
+   "url": "https://caymarservices.com/service-areas/volusia-county",
+   "inLanguage": "en-US",
+   "provider": {
+    "@id": "https://caymarservices.com/#organization"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Volusia County, Florida"
+    }
+   ]
+  }
+ ],
+ "jsonld_types": [
+  "['Organization', 'LocalBusiness']",
+  "None",
+  "Service"
+ ],
+ "scripts": [
+  "/assets/js/site.js?v=1"
+ ],
+ "stylesheets": [
+  "/assets/css/app.css?v=12",
+  "/assets/css/i18n.css?v=1",
+  "/assets/css/customer-round1.css?v=2",
+  "/assets/css/roofing-pages.css?v=1"
+ ],
+ "iframes": [],
+ "forms": [],
+ "images": {
+  "count": 2,
+  "missing_alt": 0,
+  "lazy": 1,
+  "sample": [
+   "/assets/images/brand/caymar-logo.webp",
+   "/assets/images/brand/caymar-logo.webp"
+  ]
+ },
+ "links": {
+  "internal": [
+   "/",
+   "/assets/css/app.css?v=12",
+   "/assets/css/customer-round1.css?v=2",
+   "/assets/css/i18n.css?v=1",
+   "/assets/css/roofing-pages.css?v=1",
+   "/assets/images/brand/caymar-logo.webp",
+   "/financing",
+   "/privacy-policy",
+   "/roofing",
+   "/service-areas",
+   "/terms-of-use"
+  ],
+  "external": [
+   "https://www.instagram.com/caymar.inc"
+  ],
+  "tel": [
+   "tel:+14072729966",
+   "tel:+14073002554"
+  ],
+  "mailto": [
+   "mailto:contact@caymarservices.com"
+  ]
+ },
+ "emails": [
+  "contact@caymarservices.com"
+ ],
+ "external_domains": [
+  [
+   "caymarservices.com",
+   21
+  ],
+  [
+   "www.instagram.com",
+   4
+  ],
+  [
+   "schema.org",
+   3
+  ]
+ ],
+ "tech": [],
+ "integrations": [
+  [
+   "Instagram",
+   "social"
+  ]
+ ],
+ "tracking_ids": {},
+ "placeholders": [],
+ "text_preview": "Roofing in Volusia County, FL | Caymar Roofing Building Today. A Stronger Tomorrow. Caymar Inc. 407-300-2554 Roofing 407-272-9966 \u2630 Home Roofing Services Solar Solution Services Financing About Contact \ud83c\udf10 ES Get a Free Estimate CAYMAR ROOFING SERVICE AREA Roofing services in Volusia County, Florida. Caymar Roofing serves homeowners and property owners in Volusia County with roof replacement, repair, inspections and storm-related roof evaluations. Request Roofing Service Call Caymar Roofing SERVICE AREA Volusia County Florida CAYMAR ROOFING Local roofing support with a direct path to the right service. If your property is in Volusia County, start by telling us what you are seeing. Caymar Roofing can review the request and help determine the appropriate roofing next step. 01 Roof Replacement 02 Roof Repair 03 Roof Inspections 04 Storm Damage Evaluation Explore Roofing Services View All Service Areas Caymar Inc.: 407-300-2554 Caymar Roofing: 407-272-9966 contact@caymarservices.com 1290 Tropic Park, Sanford, FL 32773 FL License CGC1533497 Divisions Roofing Caymar Services Solar Solution Services Financing Company About Us Contact Service Areas Privacy Policy Terms of Use \u00a9 2026 Caymar Inc. All rights reserved. Call Now Free Inspection",
+ "word_count": 182
+}
