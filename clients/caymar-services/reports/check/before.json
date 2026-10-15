@@ -1,0 +1,291 @@
+{
+  "slug": "caymar-services",
+  "stage": "before",
+  "platform": "nudge",
+  "report_url": "http://184.72.215.18/r/565847f8c5c03076a225/",
+  "site": "caymarservices.com",
+  "grade": "C",
+  "points": 59,
+  "headline": "One tap gets a homeowner to your request form, but nothing on the page proves you're any good, and nothing tells you if an ad ever worked.",
+  "checked": "October 1, 2026",
+  "checked_on": "2026-10-01",
+  "captured": "2026-10-15T08:50:29.904Z",
+  "categories": [
+    {
+      "id": "design",
+      "name": "Website Design",
+      "question": "Does this look like a business worth paying for, on the phone people actually hold?",
+      "weight": 13,
+      "score": 55,
+      "costing": 2,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "performance",
+      "name": "Speed & Performance",
+      "question": "How long does someone wait before they see anything?",
+      "weight": 11,
+      "score": 90,
+      "costing": 0,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "copy",
+      "name": "Website Copy",
+      "question": "Does the writing talk about them, or about you?",
+      "weight": 7,
+      "score": 75,
+      "costing": 0,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "booking",
+      "name": "Booking & User Experience",
+      "question": "Can someone on a phone book you right now, in under 10 seconds?",
+      "weight": 25,
+      "score": 85,
+      "costing": 0,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "seo",
+      "name": "SEO, Local & AI Search",
+      "question": "Can Google and ChatGPT tell what you do and where you are?",
+      "weight": 15,
+      "score": 50,
+      "costing": 2,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "trust",
+      "name": "Reviews, Ratings & Trust",
+      "question": "Does anyone else vouch for you where a customer can see it?",
+      "weight": 11,
+      "score": 40,
+      "costing": 1,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "question": "Can everyone use this site, including on a small screen?",
+      "weight": 4,
+      "score": 50,
+      "costing": 2,
+      "working": 1,
+      "unchecked": 0
+    },
+    {
+      "id": "retention",
+      "name": "Repeat Customers & Follow-up",
+      "question": "What happens to the people who aren't ready to book today?",
+      "weight": 5,
+      "score": 15,
+      "costing": 1,
+      "working": 0,
+      "unchecked": 0
+    },
+    {
+      "id": "tracking",
+      "name": "Tracking & Analytics",
+      "question": "If you spent $500 on ads tomorrow, could you tell if it worked?",
+      "weight": 9,
+      "score": 10,
+      "costing": 1,
+      "working": 0,
+      "unchecked": 0
+    }
+  ],
+  "technical": {
+    "checks": 6,
+    "seconds": 14.1,
+    "requests": 17,
+    "errors": 2,
+    "lcp_ms": 480
+  },
+  "findings": [
+    {
+      "category": "design",
+      "status": "costing",
+      "headline": "The 'ES' button in the header doesn't switch the page to Spanish. Clicking it does nothing.",
+      "evidence": "Clicked the language button on a fresh page load: the headline, body text and button label all stayed in English and the page address didn't change. The script that would handle the translation (i18n.js) returns a 404 from the server instead of loading, which also throws a console error on every visit.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "The hero text advertises 'EN/ES Bilingual service' right under the headline, and a Spanish-speaking homeowner who taps the button to check gets nothing back. For storm-damage work in Florida, that's a real slice of the people searching for help.",
+      "not_checked_because": null,
+      "fixed_looks_like": "An afternoon for whoever manages the site: point the language switch at a working script, or remove the button if Spanish service is handled over the phone instead."
+    },
+    {
+      "category": "design",
+      "status": "costing",
+      "headline": "On a phone, the Call Now / Free Estimate bar pinned to the bottom of the screen sits on top of the second phone number line in the hero, so that specific line can't be tapped.",
+      "evidence": "On a 390-pixel-wide phone screen, tapping the centre of the 'Caymar Roofing 407-272-9966' text (positioned 773 pixels down) hits the fixed bottom bar instead of the phone link underneath it.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "It isn't a dead end, since the same number is one tap away on the bar itself, but it's the kind of small detail a cautious visitor notices and then wonders what else on the page doesn't quite work.",
+      "not_checked_because": null,
+      "fixed_looks_like": "Start the sticky bar a little lower on the screen, or drop that second repeated phone line from the hero since the bar already covers the same number."
+    },
+    {
+      "category": "design",
+      "status": "working",
+      "headline": "The navy-and-gold branding, logo and typography stay consistent across every section, and the mobile menu opens cleanly with all eight sections reachable.",
+      "evidence": "Opened the mobile menu and tapped through all 8 items (Home, Roofing, Services, Solar, Solution Services, Financing, About, Contact); every one lands on the right section. The page uses one heading font, one body font, and the same navy-and-gold palette throughout.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "A site that looks the same from section to section reads as one real company, even though four separate divisions are running through it.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "performance",
+      "status": "working",
+      "headline": "The homepage shows up in under half a second on a phone and weighs well under half a megabyte.",
+      "evidence": "Measured largest contentful paint on a simulated phone three separate times: 456ms, 480ms and 544ms (median 480ms). The whole homepage load was 16 requests and about 0.3 MB.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "A slow first screen is the fastest way to lose someone comparing three roofers on their phone after a storm. This page will not be why they leave.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "copy",
+      "status": "working",
+      "headline": "The writing is short and leads with the homeowner's problem ('Need help with your roof?') more than it talks about the company.",
+      "evidence": "Measured the homepage copy: sentences average 11 words, and 'you/your' outnumbers 'we/our' by roughly 1.7 to 1 across the page.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "Short, plain sentences read fast on a phone, and language aimed at the reader is what keeps someone reading past the first line.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "booking",
+      "status": "working",
+      "headline": "The hero's main button takes a visitor straight to the real request-an-estimate form in one tap, not to a separate page first.",
+      "evidence": "Tapping 'Get a Free Roof Inspection' (and 'Schedule a Free Inspection' further down the page) jumps directly to the full request form in the same page load, with its own contact details restated above it.",
+      "source": "https://www.caymarservices.com/#contact",
+      "observed": "2026-10-01",
+      "why": "Every extra step between finding you and sending a request is a chance for someone to close the tab and call the next name on their list.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "seo",
+      "status": "costing",
+      "headline": "The sitemap file, the list Google uses to find your pages, only lists the homepage.",
+      "evidence": "Fetched the sitemap directly: it contains exactly one <url> entry, the homepage. The financing, privacy policy and terms pages all load normally when checked directly, but none of them is in the list.",
+      "source": "https://caymarservices.com/sitemap.xml",
+      "observed": "2026-10-01",
+      "why": "A page Google doesn't know about from your sitemap can take far longer to show up in search, and any new pages for Services or Solar will have the same problem until this is fixed.",
+      "not_checked_because": null,
+      "fixed_looks_like": "Most site builders have a setting to auto-include every public page in the sitemap. Turning that on is usually a five-minute fix, not a rebuild."
+    },
+    {
+      "category": "seo",
+      "status": "costing",
+      "headline": "There is no blog, project update, or dated post anywhere on the site, just the one homepage.",
+      "evidence": "Checked the sitemap (one URL, the homepage) and the rendered homepage for any linked post or update pages; found none. The Project Gallery section shows three photos but no dates or written case studies attached to them.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "After a named storm, homeowners search for roofers who look active right now. A site with zero dated posts can't show up for anything time-sensitive, even though storm response is the opening line of the homepage.",
+      "not_checked_because": null,
+      "fixed_looks_like": "A short dated post after storm events, even four or five sentences and a photo, gives Google and visitors something recent to point to."
+    },
+    {
+      "category": "seo",
+      "status": "working",
+      "headline": "The page title and description are specific, and the code includes your phone numbers and street address in a format Google can read directly.",
+      "evidence": "The page title reads 'Caymar Inc. | Roofing, Construction, Solar & Business Solutions', the meta description names what the company does, and a structured business-details block in the code lists the address (1290 Tropic Park, FL 32773) and both phone numbers.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "This is the baseline Google needs to know who you are and where you work, and a lot of small business sites skip it entirely.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "trust",
+      "status": "costing",
+      "headline": "There isn't a single review, star rating, or customer quote anywhere on the site.",
+      "evidence": "Read the full rendered homepage text and searched it for review, rating and testimonial language. The only appearance of the word 'Reviews' is as a dropdown option, 'Google Reviews', on the 'How did you hear about us?' field in the request form, not as anything displayed to a visitor.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "A homeowner picking a roofer after a storm is choosing between three or four companies that all say similar things about themselves. What breaks the tie is what past customers said, and right now that's not shown anywhere.",
+      "not_checked_because": null,
+      "fixed_looks_like": "A short strip of 4 or 5 real reviews with names and star ratings, placed near the top of the page, gives a visitor a reason to trust you before they ever pick up the phone."
+    },
+    {
+      "category": "trust",
+      "status": "working",
+      "headline": "Your Florida contractor license number and both phone numbers appear the same way in the header, the hero, the request section and the footer.",
+      "evidence": "FL License CGC1533497 and both numbers (407-300-2554 for Caymar Inc., 407-272-9966 for Caymar Roofing) match across the top of the page, the contact block, and the footer.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "A license number people can actually check is one of the few trust signals that doesn't depend on a single good review. Getting it right everywhere a cautious homeowner looks is what makes it count.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "accessibility",
+      "status": "costing",
+      "headline": "Several section labels are hard to read against their background. The worst case, the gold 'MORE FROM CAYMAR' text, measured a contrast ratio of 2.07 to 1 against its background, where plain readable text generally needs at least 4.5 to 1.",
+      "evidence": "Sampled 112 text-and-background colour pairs across the page; 20 of them fall below a readable contrast ratio, with 'MORE FROM CAYMAR' the worst case at 2.07 to 1.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "For visitors with low vision, or anyone checking their phone outdoors in bright sun, those labels are close to invisible. It's a small thing, but it reads as unfinished.",
+      "not_checked_because": null,
+      "fixed_looks_like": "Darkening that gold label colour, or adding a darker background behind it, is a one-line style change."
+    },
+    {
+      "category": "accessibility",
+      "status": "costing",
+      "headline": "31 of the 45 tappable elements on the phone layout are smaller than a comfortable thumb target.",
+      "evidence": "Measured every tappable element on the 390-pixel-wide phone layout: 31 of 45 are below the size generally considered comfortable to tap accurately without zooming in.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "Small, closely-spaced links are what make someone miss the one they meant to tap, especially for an older homeowner on a phone right after storm damage.",
+      "not_checked_because": null,
+      "fixed_looks_like": "The main call-to-action buttons already look fine. This is mostly the smaller text links, like the 'Explore' arrows and the footer menu, which could use a slightly larger tap area even if the visible text stays the same size."
+    },
+    {
+      "category": "accessibility",
+      "status": "working",
+      "headline": "All 18 fields on the request form have real, readable labels.",
+      "evidence": "Checked every input on the request form: 0 of 18 are missing an accessible label.",
+      "source": "https://www.caymarservices.com/#contact",
+      "observed": "2026-10-01",
+      "why": "People using a screen reader, or whose phone autofills forms, can actually complete this one. A form that silently fails for them is a request you never see.",
+      "not_checked_because": null,
+      "fixed_looks_like": null
+    },
+    {
+      "category": "retention",
+      "status": "costing",
+      "headline": "There's no email signup, newsletter, or lighter follow-up offer anywhere on the site for someone who isn't ready to request an estimate today.",
+      "evidence": "Read the full rendered homepage text end to end: the only way to interact with the site is the one full request-an-estimate form, which requires a first name and phone number. No lighter option, like an email-only signup, appears anywhere.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "Most people who land on a roofing site aren't dealing with an active leak that day. Right now, anyone who isn't ready to hand over their phone number just leaves, with no way for Caymar to reach them again when they are ready.",
+      "not_checked_because": null,
+      "fixed_looks_like": "Something as small as 'not ready yet? Get our free storm-damage checklist' with just an email field gives a way to follow up later instead of losing them for good."
+    },
+    {
+      "category": "tracking",
+      "status": "costing",
+      "headline": "Nothing on the homepage recorded a single analytics or advertising tag firing. No Google Analytics, no Meta pixel, no Google Ads tag.",
+      "evidence": "Logged every network request the homepage made on load: all 16 requests went to Caymar's own domain for its own CSS, JS and images. None matched Google Analytics, Google Tag Manager, Meta/Facebook Pixel, Google Ads, or any other recognizable tracking script.",
+      "source": "https://www.caymarservices.com/",
+      "observed": "2026-10-01",
+      "why": "If you ever run an ad or a promotion, there's currently no way to know whether a visitor who called or filled out the form came from it. That's money spent with no way to tell what worked.",
+      "not_checked_because": null,
+      "fixed_looks_like": "Installing analytics and a basic call/form conversion tag is usually a same-day job, and it's what makes every dollar spent later measurable."
+    }
+  ],
+  "warnings": []
+}
