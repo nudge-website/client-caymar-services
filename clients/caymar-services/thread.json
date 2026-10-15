@@ -86,6 +86,29 @@
       "text": "The audit is done and the onboarding form is published. Send the client the link; the brief is written from their answers.",
       "run": "a89275cff5bd",
       "kind": "note"
+    },
+    {
+      "id": "1a9ea2829c96",
+      "at": "2026-10-15T09:27:40Z",
+      "from": "system",
+      "text": "Saved 152 file(s) to the client repository (1be4c6f).",
+      "run": "a89275cff5bd",
+      "kind": "commit"
+    },
+    {
+      "id": "36cedb28dd40",
+      "at": "2026-10-15T09:32:30Z",
+      "from": "operator",
+      "text": "Not yet",
+      "by": "kushal",
+      "ask": "3916a9a103d3"
+    },
+    {
+      "id": "eda34366e5df",
+      "at": "2026-10-15T09:32:30Z",
+      "from": "system",
+      "text": "Still waiting on the form.",
+      "kind": "note"
     }
   ],
   "asks": [
@@ -126,7 +149,8 @@
       "status": "open",
       "answer": null,
       "answeredAt": null,
-      "by": null
+      "by": null,
+      "attempts": 1
     }
   ],
   "runs": [
