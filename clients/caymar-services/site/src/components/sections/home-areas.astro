@@ -1,0 +1,117 @@
+---
+/**
+ * The home page, section "areas" (county-split). The library's "Areas
+ * covered": named, no guessing. The seven counties from brief.proof as a two
+ * column index, beside the Sanford office. No map: no static map image has
+ * been made and an embedded map would be the site's only third party request
+ * (the check praised it for having none). The priority towns are still to
+ * come from Caymar, and the slot says so.
+ *
+ * At build each county links to its page at /service-areas/<county>-county/,
+ * the paths Google has indexed. The sample has not built those pages, so the
+ * names are not links yet.
+ */
+import { Icon } from "astro-icon/components";
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="areas" id="areas" aria-labelledby="areas-title">
+  <div class="wrap areas-inner">
+    <div>
+      <h2 id="areas-title">{t(s.headline)}</h2>
+      <p class="lede">{t(s.lede)}</p>
+      <ul class="areas-list">
+        {s.list.map((c) => <li>{t(c)}</li>)}
+      </ul>
+      <p class="areas-note">{t(s.note)}</p>
+    </div>
+    <aside class="areas-office" aria-label={t(s.label)}>
+      <Icon name="ph:map-pin" width="28" height="28" aria-hidden="true" />
+      <h3>{t(s.label)}</h3>
+      <p>{site.address}</p>
+      <p class="areas-houses">{t("{facts.houses}")}</p>
+    </aside>
+  </div>
+</section>
+
+<style>
+  .areas {
+    padding-block: var(--section-y);
+    background: var(--color-muted);
+  }
+
+  .areas-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .areas .lede {
+    margin-top: var(--space-md);
+  }
+
+  .areas-list {
+    list-style: none;
+    margin: var(--space-xl) 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    border-top: 2px solid var(--color-navy);
+    max-width: 30rem;
+  }
+
+  .areas-list li {
+    padding-block: 0.8rem;
+    border-bottom: 1px solid var(--color-border);
+    font-family: var(--font-head);
+    font-size: 1.125rem;
+    font-weight: 650;
+    color: var(--color-navy);
+  }
+
+  .areas-note {
+    margin-top: var(--space-lg);
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+  }
+
+  .areas-office {
+    align-self: start;
+    padding: var(--space-xl);
+    border-radius: var(--radius);
+    background: var(--color-card);
+    border-left: 4px solid var(--color-gold);
+  }
+
+  .areas-office :global(svg) {
+    color: var(--color-gold-ink);
+  }
+
+  .areas-office h3 {
+    margin-top: var(--space-sm);
+  }
+
+  .areas-office p {
+    margin-top: var(--space-sm);
+  }
+
+  .areas-houses {
+    color: var(--color-muted-foreground);
+    font-size: var(--text-small);
+  }
+
+  @media (min-width: 900px) {
+    .areas-inner {
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+      gap: var(--space-3xl);
+      align-items: end;
+    }
+  }
+</style>

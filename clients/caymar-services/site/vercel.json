@@ -1,0 +1,5 @@
+{
+  "framework": "astro",
+  "installCommand": "npm ci",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ."
+}

@@ -1,0 +1,4 @@
+kind: field
+order: 6
+name: "City"
+facts: { field: "city", type: "text", autocomplete: "address-level2", width: "half" }

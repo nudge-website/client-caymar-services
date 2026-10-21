@@ -1,0 +1,125 @@
+{
+  "slug": "caymar-services",
+  "sample": true,
+  "generated": "2026-10-21T07:06:29.119Z",
+  "served": "clients/caymar-services/site/dist",
+  "viewports": [
+    360,
+    390,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "routes": [
+    {
+      "route": "/",
+      "dir": "reports/verify-sample/home",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (39 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "8/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 39 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "7/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 39 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/storm-damage/",
+      "dir": "reports/verify-sample/storm-damage",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (41 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "13/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 41 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 41 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/roof-inspections/",
+      "dir": "reports/verify-sample/roof-inspections",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (34 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "15/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 34 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "14/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 34 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    }
+  ],
+  "scroll": null,
+  "totals": {
+    "high": 0,
+    "medium": 0,
+    "low": 6,
+    "consoleErrors": 0
+  }
+}

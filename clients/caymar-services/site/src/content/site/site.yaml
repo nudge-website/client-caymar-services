@@ -1,0 +1,58 @@
+# The facts every page shares. One entry. Every number here traces to
+# brief.proof, and anything the client has not supplied is a bracketed slot,
+# never a guess. See src/content.config.ts for every field.
+#
+# Draft words for the sample (studio-sample, 2026-10-21). studio-copy settles
+# them after the client signs the design off.
+name: "Caymar Roofing"
+place: "Central Florida"
+tagline: "Roof replacement and repair across seven Central Florida counties."
+phone: "407-272-9966"
+phone_href: "tel:+14072729966"
+email: "contact@caymarservices.com"
+address: "1290 Tropic Park Dr, Sanford, FL 32773"
+hours: []
+actions:
+  - { key: inspection, label: "Get a Free Roof Inspection", target: "#request", intent: "request an inspection or estimate", primary: true }
+  - { key: call, label: "Call Caymar Roofing", target: "tel:+14072729966", intent: "speak to someone now" }
+  - { key: checklist, label: "Get the Storm-Damage Checklist", target: "#checklist", intent: "stay in touch before they are ready" }
+# The sample's bar points only at what the sample has built. At build it
+# becomes Roofing, Storm damage, Financing, Service areas, About.
+nav:
+  - { href: "/roof-inspections/", label: "Free inspection", key: "roof-inspections" }
+  - { href: "/storm-damage/", label: "Storm damage", key: "storm-damage" }
+  - { href: "/#paid", label: "Who pays", key: "paid" }
+  - { href: "/#areas", label: "Areas", key: "areas" }
+footer:
+  line: "Roof replacement, repair, inspections and storm damage for owner-occupied houses in Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties."
+  pages:
+    - { href: "/", label: "Home", key: "home" }
+    - { href: "/roof-inspections/", label: "Free roof inspections", key: "roof-inspections" }
+    - { href: "/storm-damage/", label: "Storm damage", key: "storm-damage" }
+  fine: "Caymar Roofing is a division of Caymar Inc."
+  signup:
+    heading: "Not ready to book yet?"
+    label: "Your email"
+    button: "Get the Storm-Damage Checklist"
+    note: "One page: what to photograph and who to call after a storm. Nothing else is sent until you ask."
+    placeholder: true
+voice:
+  tone: "Calm, plain and specific. A neighbour who knows roofs, not a salesman after a storm."
+  reading_level: "Grade 7 to 8"
+facts:
+  licence: "FL License CGC1533497"
+  licence_kind: "Florida certified general contractor"
+  ccc: "[Florida roofing licence number to follow]"
+  insured: "Fully insured"
+  warranty: "1 year workmanship warranty"
+  warranty_wording: "[final warranty wording to follow from Caymar]"
+  houses: "Owner-occupied houses only. We do not roof mobile homes."
+  counties: "Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler"
+  lender: "Smart Home PRO"
+  callback: "[call back time to be confirmed in writing]"
+  form_note: "Fields marked required must be filled in. Please do not enter Social Security numbers, dates of birth, income, bank or card details."
+  consent: "I agree that Caymar may contact me about this request by phone, text message or email. Message and data rates may apply. Consent is not a condition of purchase. See the privacy policy."
+  form_sent: "Thank you. Your request is with Caymar Solution Services, our call centre, and they will call you back [call back time to be confirmed in writing]."
+  form_error: "Something went wrong sending this. Please call 407-272-9966 and we will take it over the phone."
+  required: "Required"
+  stand_in: "Stand in for a photograph from Caymar. Not shown on the live site."

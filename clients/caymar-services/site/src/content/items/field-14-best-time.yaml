@@ -1,0 +1,4 @@
+kind: field
+order: 14
+name: "Best time to call"
+facts: { field: "best_time", type: "select", width: "half", options: "Morning|Afternoon|Evening|Any time" }

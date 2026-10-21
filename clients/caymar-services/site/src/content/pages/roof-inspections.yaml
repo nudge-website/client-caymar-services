@@ -1,0 +1,82 @@
+# Roof inspections: the free first step the action names. Draft words for the
+# sample. The brief's must-contain: what is checked, how long it takes, what
+# they receive afterwards, that it is free, the action.
+title: "Free Roof Inspection in Central Florida | Caymar Roofing"
+description: "A free roof inspection from a licensed, insured Florida contractor: what we check, how long it takes, and the written answer you keep afterwards."
+nav_key: roof-inspections
+sections:
+  - id: head
+    kind: split-head
+    headline: "A free roof inspection, and a straight answer."
+    lede: "We check the whole roof, photograph what we find and tell you in writing what it needs."
+    cta: inspection
+    image:
+      src: "../../assets/001.webp"
+      alt: "Aerial view of a white metal roof with solar panels on a two storey house, the way an inspection sees a roof"
+
+  - id: checked
+    kind: bento
+    headline: "What we check."
+    items:
+      - title: "The roof covering"
+        body: "Shingles, tile or metal: wear, cracks, lifted edges, granule loss and fasteners."
+        icon: "house-line"
+      - title: "Flashing and penetrations"
+        body: "Where the roof meets walls, chimneys, vents and skylights. Most leaks start here."
+        icon: "wrench"
+      - title: "Storm and hail damage"
+        body: "Impact marks, creased shingles and debris damage, photographed for a claim if there is one."
+        icon: "cloud-lightning"
+      - title: "Decking and soft spots"
+        body: "Give underfoot, sagging lines and wet wood from the attic where we can reach it."
+        icon: "stack"
+      - title: "Gutters and drainage"
+        body: "Where water goes once it leaves the roof, and whether it comes back in."
+        icon: "drop"
+      - title: "Signs of water inside"
+        body: "Ceiling stains, attic damp and daylight where there should be none."
+        icon: "magnifying-glass"
+
+  - id: terms
+    kind: fact-table
+    headline: "Free, and nothing to sign."
+    items:
+      - title: "What it costs"
+        body: "Nothing."
+      - title: "What it commits you to"
+        body: "Nothing. The answer is yours whoever does the work."
+      - title: "How long we are there"
+        body: "[time on site to be confirmed by Caymar]"
+      - title: "Whether you need to be home"
+        body: "[to be confirmed by Caymar]"
+      - title: "Who comes"
+        body: "[the inspector's name and photograph, to follow]"
+
+  - id: receive
+    kind: split-standin
+    headline: "What you get afterwards."
+    list:
+      - "Photographs of what we found, good and bad"
+      - "A written answer: repair, replace, or leave it alone"
+      - "If work is needed, a written proposal with the price"
+      - "If it is storm damage, the findings for your insurance claim"
+      - "How it can be paid for: claim, financing through {facts.lender}, or cash"
+    items:
+      - title: "A Caymar inspection report, photographed"
+        placeholder: true
+
+  - id: honest
+    kind: statement
+    headline: "If the roof is fine, we say so."
+    lede: "A roof with years left in it does not need replacing because a storm went past. You will hear that from us first."
+
+  - id: request
+    kind: form-split
+    headline: "Book your free inspection."
+    lede: "First name and phone are all we need. Everything else helps us arrive prepared."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We agree a time for the inspection."
+      - "You get a written answer, and nothing is booked until you say so."
+    cta: inspection

@@ -1,0 +1,336 @@
+---
+/**
+ * The request form. Every page closes on it, at #request, so the hero button
+ * is one tap from the real form on every page (a check "keep" line).
+ *
+ * Every field of the old #lead-form is here under its old name, so Julio's
+ * database receives what it receives today (reports/audit section 5):
+ *   visible  first_name*, last_name, phone*, email, street_address, city, zip,
+ *            roofing_need, roof_age, storm_damage, insurance_claim,
+ *            preferred_language, best_time, referral_source, message, consent*
+ *   hidden   division=roofing, language, utm_source, utm_medium,
+ *            utm_campaign, utm_term, utm_content, gclid, fbclid,
+ *            campaign_type, campaign_key, target_zip, landing_page, referrer,
+ *            and the website_url honeypot
+ * plus one new select, payment_interest, which carries the Lender Referral
+ * tag the brief asks for. The labels are content (src/content/items/field-*).
+ *
+ * It posts to /api/request/, the brief's form capability and the fallback in
+ * report R-04, until Julio names his endpoint. The old _csrf token belonged to
+ * the old server and goes with it; Turnstile replaces it at build.
+ *
+ * Fields that sit side by side share row tracks through subgrid, so a helper
+ * line that wraps does not push one input below its neighbour.
+ */
+import { getCollection, getEntry } from "astro:content";
+import { fact } from "../../lib/content";
+
+interface Props {
+  button: string;
+  id?: string;
+}
+
+const { button, id = "request-form" } = Astro.props;
+const site = (await getEntry("site", "site"))!.data;
+const t = (x: string | undefined) => fact(site, x);
+const fields = (await getCollection("items", (i) => i.data.kind === "field"))
+  .map((i) => i.data)
+  .sort((a, b) => a.order - b.order);
+const hidden = [
+  "language",
+  "utm_source",
+  "utm_medium",
+  "utm_campaign",
+  "utm_term",
+  "utm_content",
+  "gclid",
+  "fbclid",
+  "campaign_type",
+  "campaign_key",
+  "target_zip",
+  "landing_page",
+  "referrer",
+];
+---
+
+<form class="rq" id={id} action="/api/request/" method="post" novalidate data-request>
+  <input type="hidden" name="division" value="roofing" />
+  {hidden.map((h) => <input type="hidden" name={h} value="" data-track={h} />)}
+  <div class="rq-trap" aria-hidden="true">
+    <label for={`${id}-website_url`}>Website</label>
+    <input id={`${id}-website_url`} type="text" name="website_url" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <div class="rq-grid">
+    {
+      fields.map((f) => {
+        const name = f.facts.field;
+        const fid = `${id}-${name}`;
+        const req = f.facts.required === "yes";
+        const help = f.detail ? `${fid}-help` : undefined;
+        const err = `${fid}-err`;
+        const described = [help, err].filter(Boolean).join(" ");
+        return (
+          <div class:list={["rq-field", f.facts.width === "full" ? "rq-full" : "rq-half"]}>
+            <label for={fid}>
+              {f.name}
+              {req && <span class="rq-req">{t("{facts.required}")}</span>}
+            </label>
+            <p class="rq-help" id={help}>
+              {f.detail}
+            </p>
+            {f.facts.type === "select" ? (
+              <select id={fid} name={name} required={req} aria-describedby={described}>
+                <option value="" />
+                {f.facts.options.split("|").map((o) => (
+                  <option value={o}>{o}</option>
+                ))}
+              </select>
+            ) : f.facts.type === "textarea" ? (
+              <textarea id={fid} name={name} rows="4" aria-describedby={described} />
+            ) : (
+              <input
+                id={fid}
+                name={name}
+                type={f.facts.type}
+                required={req}
+                autocomplete={f.facts.autocomplete}
+                inputmode={f.facts.inputmode as any}
+                aria-describedby={described}
+              />
+            )}
+            <p class="rq-err" id={err} aria-live="polite" />
+          </div>
+        );
+      })
+    }
+
+    <div class="rq-field rq-full rq-consent">
+      <input id={`${id}-consent`} type="checkbox" name="consent" value="yes" required aria-describedby={`${id}-consent-err`} />
+      <label for={`${id}-consent`}>
+        {t("{facts.consent}")}
+        <span class="rq-req">{t("{facts.required}")}</span>
+      </label>
+      <p class="rq-err" id={`${id}-consent-err`} aria-live="polite" />
+    </div>
+  </div>
+
+  <p class="rq-note">{t("{facts.form_note}")}</p>
+  <button class="action rq-send" type="submit">{button}</button>
+  <p class="rq-done" role="status" tabindex="-1" hidden>{t("{facts.form_sent}")}</p>
+  <p class="rq-fail" role="alert" hidden>{t("{facts.form_error}")}</p>
+</form>
+
+<script>
+  // The lead-source chain: URL parameter to hidden field to the lead record.
+  // The same names the old app.js filled, so attribution survives the move.
+  const params = new URLSearchParams(location.search);
+  for (const form of document.querySelectorAll<HTMLFormElement>("form[data-request]")) {
+    for (const el of form.querySelectorAll<HTMLInputElement>("input[data-track]")) {
+      const k = el.dataset.track!;
+      if (k === "landing_page") el.value = location.href;
+      else if (k === "referrer") el.value = document.referrer;
+      else if (k === "language") el.value = document.documentElement.lang || "en";
+      else el.value = params.get(k) ?? "";
+    }
+
+    form.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      let first: HTMLElement | null = null;
+      for (const el of form.querySelectorAll<HTMLInputElement>("input, select, textarea")) {
+        if (el.type === "hidden" || el.name === "website_url") continue;
+        const err = form.querySelector<HTMLElement>(`#${el.id}-err`);
+        const ok = el.checkValidity();
+        el.toggleAttribute("aria-invalid", !ok);
+        if (err) err.textContent = ok ? "" : el.validationMessage;
+        if (!ok && !first) first = el;
+      }
+      if (first) {
+        first.focus();
+        return;
+      }
+      const done = form.querySelector<HTMLElement>(".rq-done")!;
+      const fail = form.querySelector<HTMLElement>(".rq-fail")!;
+      done.hidden = true;
+      fail.hidden = true;
+      try {
+        const res = await fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { Accept: "application/json" },
+        });
+        if (!res.ok) throw new Error(String(res.status));
+        form.querySelector<HTMLElement>(".rq-grid")!.hidden = true;
+        done.hidden = false;
+        done.focus();
+      } catch {
+        fail.hidden = false;
+      }
+    });
+  }
+</script>
+
+<style>
+  .rq {
+    display: grid;
+    gap: var(--space-lg);
+  }
+
+  .rq-trap {
+    display: none;
+  }
+
+  .rq-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: var(--space-lg);
+  }
+
+  .rq-field {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+    align-content: start;
+    margin-bottom: var(--space-md);
+  }
+
+  .rq-field label {
+    font-family: var(--font-head);
+    font-size: var(--text-small);
+    font-weight: 650;
+    color: var(--color-navy);
+  }
+
+  .rq-req {
+    margin-inline-start: 0.5rem;
+    font-family: var(--font-body);
+    font-size: var(--text-label);
+    font-weight: 500;
+    color: var(--color-gold-ink);
+  }
+
+  .rq-help {
+    font-size: var(--text-label);
+    color: var(--color-muted-foreground);
+    margin-top: 0.15rem;
+  }
+
+  .rq-help:empty {
+    margin: 0;
+  }
+
+  .rq input:not([type="checkbox"]),
+  .rq select,
+  .rq textarea {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 48px;
+    margin-top: 0.4rem;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid #64748b;
+    border-radius: var(--radius);
+    background: var(--color-card);
+    color: var(--color-foreground);
+    font: inherit;
+    font-size: 1rem;
+    transition: border-color var(--dur-state) var(--ease-out);
+  }
+
+  .rq input:focus-visible,
+  .rq select:focus-visible,
+  .rq textarea:focus-visible {
+    border-color: var(--color-navy);
+  }
+
+  .rq [aria-invalid] {
+    border-color: var(--color-destructive);
+  }
+
+  .rq-err {
+    min-height: 0;
+    font-size: var(--text-label);
+    color: var(--color-destructive);
+    margin-top: 0.3rem;
+  }
+
+  .rq-err:empty {
+    margin: 0;
+  }
+
+  .rq-consent {
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    grid-row: auto;
+    column-gap: 0.75rem;
+    align-items: start;
+  }
+
+  /* A 44px target drawn as a 24px box: the ring of page colour around it is
+     part of the control, so a thumb that lands near the box still ticks it. */
+  .rq-consent input {
+    appearance: none;
+    width: 44px;
+    height: 44px;
+    margin: -10px 0 0 -10px;
+    border-radius: var(--radius);
+    background: transparent;
+    box-shadow:
+      inset 0 0 0 10px var(--color-card),
+      inset 0 0 0 12px #64748b;
+    cursor: pointer;
+    transition: box-shadow var(--dur-state) var(--ease-out);
+  }
+
+  .rq-consent input:checked {
+    box-shadow:
+      inset 0 0 0 10px var(--color-card),
+      inset 0 0 0 12px var(--color-navy),
+      inset 0 0 0 15px var(--color-card),
+      inset 0 0 0 22px var(--color-navy);
+  }
+
+  .rq-consent label {
+    font-family: var(--font-body);
+    font-weight: 400;
+    color: var(--color-foreground);
+    line-height: 1.5;
+  }
+
+  .rq-consent .rq-err {
+    grid-column: 2;
+  }
+
+  .rq-note {
+    font-size: var(--text-label);
+    color: var(--color-muted-foreground);
+    max-width: var(--measure);
+  }
+
+  .rq-send {
+    justify-self: start;
+  }
+
+  .rq-done,
+  .rq-fail {
+    padding: var(--space-md) var(--space-lg);
+    border-radius: var(--radius);
+    border-left: 4px solid var(--color-gold);
+    background: var(--color-muted);
+    color: var(--color-navy);
+    font-weight: 600;
+  }
+
+  .rq-fail {
+    border-left-color: var(--color-destructive);
+  }
+
+  @media (min-width: 640px) {
+    .rq-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .rq-full {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

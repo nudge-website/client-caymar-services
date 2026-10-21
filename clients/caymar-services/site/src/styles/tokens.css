@@ -1,0 +1,286 @@
+/*
+ * Caymar Roofing. Every colour, type size and space the site uses, once.
+ *
+ * Colour roles are design-system/caymar-services/MASTER.md ("Authority navy +
+ * trust gold", contrast adjusted), with the client's own navy and gold in the
+ * two places a visitor recognises them. The brief's must_not_change list keeps
+ * the navy and gold, and the old site's app.css declares them as
+ * --navy #0B1F3A and --gold #D4A72C, so those two hex values replace the
+ * system's primary (#1E3A8A) and accent (#B45309). Every other role is the
+ * system's.
+ *
+ * Gold is a fill, never small text on a light ground: #D4A72C on #F8FAFC is
+ * about 2.1:1, which is the check finding ("darkening that gold label
+ * colour"). Where gold has to be text on a light ground it is gold-ink,
+ * #8A6A12, measured at 4.8:1 on the page colour. Navy on gold is 7.4:1, so the
+ * primary button is navy type on a gold fill.
+ */
+
+@import "tailwindcss";
+
+:root {
+  /* colour roles */
+  --color-navy: #0b1f3a; /* brand primary, replaces MASTER #1E3A8A */
+  --color-navy-deep: #071529; /* the footer, one step under the bar's navy */
+  --color-on-navy: #ffffff;
+  --color-navy-soft: #c9d3e1; /* secondary text on navy, 10.9:1 */
+  --color-secondary: #1e40af; /* MASTER secondary: link hover on light */
+  --color-gold: #d4a72c; /* brand accent, fills only, replaces MASTER #B45309 */
+  --color-gold-ink: #8a6a12; /* gold as text on light, 4.8:1 */
+  --color-on-gold: #0b1f3a;
+  --color-background: #f8fafc;
+  --color-foreground: #0f172a;
+  --color-card: #ffffff;
+  --color-muted: #e9eef5;
+  --color-muted-foreground: #475569;
+  --color-border: #cbd5e1;
+  --color-destructive: #b91c1c; /* MASTER #DC2626 darkened one step for 5.9:1 error text on white */
+  --color-ring: #1e40af;
+
+  /* type */
+  --font-head: "Libre Franklin Variable", "Libre Franklin", ui-sans-serif, sans-serif;
+  --font-body: "Public Sans Variable", "Public Sans", ui-sans-serif, sans-serif;
+  --text-display-hero: clamp(2.15rem, 1.5rem + 2.6vw, 3.6rem);
+  --text-display: clamp(1.75rem, 1.3rem + 1.7vw, 2.6rem);
+  --text-title: clamp(1.2rem, 1.1rem + 0.4vw, 1.4rem);
+  --text-body: 1.0625rem;
+  --text-small: 0.9375rem;
+  --text-label: 0.875rem;
+  --text-licence: clamp(2rem, 1.2rem + 3.4vw, 4.25rem);
+
+  /* space, MASTER density 4 */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --section-y: clamp(3.5rem, 2.5rem + 4vw, 6.5rem);
+  --page-margin: clamp(1.15rem, 0.6rem + 2.4vw, 2.5rem);
+  --measure: 65ch;
+  --wide: 1200px;
+
+  /* shape: one radius for every control and frame */
+  --radius: 4px;
+
+  /* the bar */
+  --rail-h: 104px;
+
+  /* motion, dial 3: hover, focus and the one switch */
+  --dur-state: 180ms;
+  --dur-swap: 240ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --shadow-frame: 0 18px 40px -24px rgb(11 31 58 / 0.45);
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --rail-h: 72px;
+  }
+}
+
+@theme {
+  --color-navy: #0b1f3a;
+  --color-gold: #d4a72c;
+  --color-gold-ink: #8a6a12;
+  --color-paper: #f8fafc;
+  --color-ink: #0f172a;
+  --color-muted: #e9eef5;
+  --color-muted-ink: #475569;
+  --color-rule: #cbd5e1;
+  --font-head: "Libre Franklin Variable", ui-sans-serif, sans-serif;
+  --font-body: "Public Sans Variable", ui-sans-serif, sans-serif;
+}
+
+/* ---------- base ---------- */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--rail-h) + 1rem);
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-head);
+  color: var(--color-navy);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+h1 {
+  font-weight: 750;
+}
+
+h2 {
+  font-size: var(--text-display);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: var(--text-title);
+  font-weight: 650;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ring);
+  outline-offset: 3px;
+}
+
+.on-navy :focus-visible {
+  outline-color: var(--color-gold);
+}
+
+.wrap {
+  max-width: var(--wide);
+  margin-inline: auto;
+  padding-inline: var(--page-margin);
+}
+
+.lede {
+  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.2rem);
+  color: var(--color-muted-foreground);
+  max-width: 52ch;
+}
+
+.on-navy {
+  background: var(--color-navy);
+  color: var(--color-on-navy);
+}
+
+.on-navy h1,
+.on-navy h2,
+.on-navy h3 {
+  color: var(--color-on-navy);
+}
+
+.on-navy .lede {
+  color: var(--color-navy-soft);
+}
+
+/* ---------- the two controls every page uses ---------- */
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0.7rem 1.35rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--color-gold);
+  color: var(--color-on-gold);
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-state) var(--ease-out),
+    transform var(--dur-state) var(--ease-out);
+}
+
+.action:hover {
+  background: #e2b843;
+}
+
+.action:active {
+  transform: translateY(1px);
+}
+
+.tel-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  font-family: var(--font-head);
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
+  white-space: nowrap;
+  transition: text-decoration-color var(--dur-state) var(--ease-out);
+}
+
+.tel-link:hover {
+  text-decoration-color: var(--color-gold);
+}
+
+/* A stand-in for a photograph the client has not sent yet. It says so in
+   words, it is never shipped, and sample.md lists every one. */
+.stand-in {
+  display: grid;
+  place-content: center;
+  gap: 0.6rem;
+  min-height: 14rem;
+  padding: 1.5rem;
+  border: 1px dashed var(--color-muted-foreground);
+  border-radius: var(--radius);
+  background:
+    repeating-linear-gradient(135deg, transparent 0 14px, rgb(11 31 58 / 0.04) 14px 15px),
+    var(--color-muted);
+  color: var(--color-muted-foreground);
+  font-size: var(--text-small);
+  text-align: center;
+}
+
+.stand-in :global(svg),
+.stand-in svg {
+  margin-inline: auto;
+  color: var(--color-navy);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+  }
+}

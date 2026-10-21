@@ -1,0 +1,4 @@
+kind: field
+order: 15
+name: "How did you hear about us?"
+facts: { field: "referral_source", type: "select", width: "half", options: "Facebook or Instagram|Google|A neighbour, friend or family|Other" }

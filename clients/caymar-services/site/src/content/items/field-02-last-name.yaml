@@ -1,0 +1,4 @@
+kind: field
+order: 2
+name: "Last name"
+facts: { field: "last_name", type: "text", autocomplete: "family-name", width: "half" }

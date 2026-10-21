@@ -1,0 +1,5 @@
+kind: field
+order: 3
+name: "Phone"
+detail: "The number we should call you back on."
+facts: { field: "phone", type: "tel", required: "yes", autocomplete: "tel", width: "half" }

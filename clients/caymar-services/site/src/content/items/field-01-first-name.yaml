@@ -1,0 +1,7 @@
+# The request form, one field per entry, in the order the form shows them.
+# Every field of the old form (#lead-form, reports/audit section 5) is kept,
+# under the same name, so Julio's database receives what it receives today.
+kind: field
+order: 1
+name: "First name"
+facts: { field: "first_name", type: "text", required: "yes", autocomplete: "given-name", width: "half" }

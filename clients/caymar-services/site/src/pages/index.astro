@@ -1,0 +1,48 @@
+---
+/**
+ * Home. Section order from the site library's trades-contractor home
+ * (studio-overlay): hero, what we do, recent work, credentials, how it works,
+ * areas covered, close. Three additions from the brief: the who pays switch
+ * after the jobs, because it is the promise; the checklist box before the
+ * close; one line naming the other divisions at the very bottom.
+ *
+ * Layout families, in order: full bleed hero with an off grid panel, ruled
+ * index, segmented switch, layered frames, navy licence band, rhythm line
+ * timeline, county split, signup band, form split, one line. Ten sections,
+ * ten families, no two adjacent the same, no image and text splits in a row.
+ *
+ * Each section is its own component under src/components/sections/, and every
+ * word on this page comes from src/content/pages/home.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import HomeHero from "../components/sections/home-hero.astro";
+import HomeJobs from "../components/sections/home-jobs.astro";
+import HomePaid from "../components/sections/home-paid.astro";
+import HomeWork from "../components/sections/home-work.astro";
+import HomeCredentials from "../components/sections/home-credentials.astro";
+import HomeProcess from "../components/sections/home-process.astro";
+import HomeAreas from "../components/sections/home-areas.astro";
+import HomeChecklist from "../components/sections/home-checklist.astro";
+import HomeRequest from "../components/sections/home-request.astro";
+import HomeDivisions from "../components/sections/home-divisions.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "home"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="home" title={t(page.title)} description={t(page.description)}>
+  <HomeHero site={site} s={s.hero} />
+  <HomeJobs site={site} s={s.jobs} />
+  <HomePaid site={site} s={s.paid} />
+  <HomeWork site={site} s={s.work} />
+  <HomeCredentials site={site} s={s.credentials} />
+  <HomeProcess site={site} s={s.process} />
+  <HomeAreas site={site} s={s.areas} />
+  <HomeChecklist site={site} s={s.checklist} />
+  <HomeRequest site={site} s={s.request} />
+  <HomeDivisions site={site} s={s.divisions} />
+</Base>

@@ -1,0 +1,81 @@
+---
+/**
+ * Roof inspections, section "terms" (fact-table). The plain terms of the
+ * inspection: what it costs, what it commits you to, how long it takes, who
+ * comes. A definition list under the headline, ruled, with the bracketed
+ * slots left visible where Caymar has not said yet.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="terms" aria-labelledby="terms-title">
+  <div class="wrap terms-inner">
+    <h2 id="terms-title">{t(s.headline)}</h2>
+    <dl class="terms-list">
+      {
+        s.items.map((it) => (
+          <div class="terms-row">
+            <dt>{t(it.title)}</dt>
+            <dd>{t(it.body)}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+</section>
+
+<style>
+  .terms {
+    padding-block: var(--section-y);
+  }
+
+  .terms-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .terms-list {
+    margin: 0;
+    border-top: 2px solid var(--color-navy);
+  }
+
+  .terms-row {
+    display: grid;
+    gap: 0.25rem;
+    padding-block: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  dt {
+    font-family: var(--font-head);
+    font-weight: 650;
+    color: var(--color-navy);
+  }
+
+  dd {
+    margin: 0;
+    color: var(--color-foreground);
+  }
+
+  @media (min-width: 700px) {
+    .terms-row {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+      gap: var(--space-xl);
+    }
+  }
+
+  @media (min-width: 1000px) {
+    .terms-inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+      gap: var(--space-3xl);
+    }
+  }
+</style>

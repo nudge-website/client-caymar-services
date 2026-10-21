@@ -1,0 +1,5 @@
+kind: field
+order: 16
+name: "Anything else we should know?"
+detail: "Where the leak is, what the storm did, when you are home."
+facts: { field: "message", type: "textarea", width: "full" }

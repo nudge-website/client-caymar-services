@@ -1,0 +1,4 @@
+kind: field
+order: 9
+name: "How old is the roof?"
+facts: { field: "roof_age", type: "select", width: "half", options: "Under 10 years|10 to 15 years|15 to 20 years|Over 20 years|Not sure" }

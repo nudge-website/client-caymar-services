@@ -1,0 +1,111 @@
+---
+/**
+ * The home page, section "work" (layered-frames). The library's "Recent
+ * work": real completed jobs, photographed, with the town and what was done.
+ *
+ * One real photograph exists that the old site labels as Caymar's own (001,
+ * the metal roof from the air). It sits large, in a frame set slightly off a
+ * navy plate behind it, with its caption below the picture and never on it.
+ * The other two frames are stand ins that say what belongs in them: the
+ * client asked for real roofs and real crews only, so nothing is generated.
+ * Captions carry the job, and the town once Caymar names it.
+ */
+import { Image } from "astro:assets";
+import { fact, type Site, type Section } from "../../lib/content";
+import StandIn from "../ui/StandIn.astro";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const lead = s.images[0];
+---
+
+<section class="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <h2 id="work-title">{t(s.headline)}</h2>
+    <p class="lede">{t(s.lede)}</p>
+
+    <div class="work-grid">
+      {
+        lead && (
+          <figure class="work-lead">
+            <div class="work-plate">
+              <Image src={lead.src} alt={lead.alt} widths={[560, 840, 1100]} sizes="(min-width: 900px) 62vw, 100vw" loading="lazy" />
+            </div>
+            {lead.caption && <figcaption>{t(lead.caption)}</figcaption>}
+          </figure>
+        )
+      }
+      {
+        s.items.map((it) => (
+          <div class="work-stand">
+            <StandIn site={site} title={t(it.title)} />
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .work {
+    padding-block: var(--section-y);
+  }
+
+  .work .lede {
+    margin-top: var(--space-md);
+  }
+
+  .work-grid {
+    display: grid;
+    gap: var(--space-xl);
+    margin-top: var(--space-2xl);
+  }
+
+  .work-lead {
+    margin: 0;
+  }
+
+  .work-plate {
+    position: relative;
+    isolation: isolate;
+    margin: 0 0.9rem 0.9rem 0;
+  }
+
+  .work-plate::before {
+    content: "";
+    position: absolute;
+    inset: 0.9rem -0.9rem -0.9rem 0.9rem;
+    z-index: -1;
+    border-radius: var(--radius);
+    background: var(--color-navy);
+  }
+
+  .work-plate :global(img) {
+    width: 100%;
+    border-radius: var(--radius);
+  }
+
+  .work-lead figcaption {
+    margin-top: var(--space-lg);
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+  }
+
+  @media (min-width: 900px) {
+    .work-grid {
+      grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+      grid-template-rows: auto auto;
+      column-gap: var(--space-2xl);
+      row-gap: var(--space-xl);
+    }
+
+    .work-lead {
+      grid-row: 1 / span 2;
+    }
+  }
+</style>

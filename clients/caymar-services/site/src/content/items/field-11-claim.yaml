@@ -1,0 +1,4 @@
+kind: field
+order: 11
+name: "Have you filed an insurance claim?"
+facts: { field: "insurance_claim", type: "select", width: "half", options: "Yes|No|Not yet" }

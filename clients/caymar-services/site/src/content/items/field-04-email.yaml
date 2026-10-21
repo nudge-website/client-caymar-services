@@ -1,0 +1,5 @@
+kind: field
+order: 4
+name: "Email"
+detail: "For the written answer after the inspection."
+facts: { field: "email", type: "email", autocomplete: "email", width: "half" }

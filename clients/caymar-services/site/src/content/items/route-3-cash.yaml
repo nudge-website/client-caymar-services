@@ -1,0 +1,10 @@
+kind: route
+order: 3
+name: "Cash"
+detail: "You pay Caymar directly, against a written proposal."
+blurb: "For a repair, or a replacement you have planned for. The price is in writing before anyone climbs a ladder with materials."
+facts:
+  step1: "We inspect the roof, free, and tell you whether it needs a repair, a replacement or nothing."
+  step2: "You get a written proposal: the work, the materials and the price."
+  step3: "You choose the date. The work is covered by our {facts.warranty}."
+  fine: "{facts.warranty_wording}"

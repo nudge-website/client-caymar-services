@@ -1,0 +1,38 @@
+---
+/**
+ * Roof inspections. The free first step the primary action names. The
+ * library's services-depth order, shaped by the brief: what is checked, how
+ * long it takes and what it costs, what you receive afterwards, the honest
+ * answer, the request form.
+ *
+ * Layout families: split head with a framed photograph, gapless bento, ruled
+ * fact table, split with a photograph frame, navy statement, form split.
+ *
+ * Served at /roof-inspections/ in the sample. At build it moves to
+ * src/pages/roofing/roof-inspections.astro, the path Google has indexed
+ * (brief must_not_change), with nothing else about it changing.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import InspHead from "../components/sections/roof-inspections-head.astro";
+import InspChecked from "../components/sections/roof-inspections-checked.astro";
+import InspTerms from "../components/sections/roof-inspections-terms.astro";
+import InspReceive from "../components/sections/roof-inspections-receive.astro";
+import InspHonest from "../components/sections/roof-inspections-honest.astro";
+import InspRequest from "../components/sections/roof-inspections-request.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "roof-inspections"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="roof-inspections" title={t(page.title)} description={t(page.description)}>
+  <InspHead site={site} s={s.head} />
+  <InspChecked site={site} s={s.checked} />
+  <InspTerms site={site} s={s.terms} />
+  <InspReceive site={site} s={s.receive} />
+  <InspHonest site={site} s={s.honest} />
+  <InspRequest site={site} s={s.request} />
+</Base>

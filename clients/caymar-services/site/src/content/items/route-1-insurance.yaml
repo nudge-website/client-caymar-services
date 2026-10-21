@@ -1,0 +1,13 @@
+# The three ways a roof gets paid for: the signature switch on the home page
+# (home-paid). facts.step1 to step3 are the path for that route, in order.
+# Nothing here is claims advice: the terms of use say so and so does `fine`.
+kind: route
+order: 1
+name: "Insurance claim"
+detail: "Your insurer pays what the policy covers, less your deductible."
+blurb: "For storm and hail damage. We inspect the roof and photograph what the storm did, so the claim starts from evidence instead of a guess."
+facts:
+  step1: "We inspect the roof, free, and photograph the damage slope by slope."
+  step2: "You file the claim with your insurer, with our photographs and written findings."
+  step3: "Your insurer decides what is covered. We do that work and nothing you did not agree to."
+  fine: "Caymar is a roofing contractor, not a public adjuster. Your insurer and your policy decide the claim."

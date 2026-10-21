@@ -1,0 +1,90 @@
+---
+/**
+ * Storm damage, section "documents" (split-standin). What Caymar documents on
+ * a storm inspection, as a checked list beside the photograph that will show
+ * it. No storm damage photograph exists yet, so the frame is a stand in that
+ * says what belongs in it.
+ */
+import { Icon } from "astro-icon/components";
+import { fact, type Site, type Section } from "../../lib/content";
+import StandIn from "../ui/StandIn.astro";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const frame = s.items[0];
+---
+
+<section class="docs" aria-labelledby="docs-title">
+  <div class="wrap docs-inner">
+    <div class="docs-frame">
+      <StandIn site={site} title={t(frame?.title)} tall />
+    </div>
+    <div class="docs-copy">
+      <h2 id="docs-title">{t(s.headline)}</h2>
+      <p class="lede">{t(s.lede)}</p>
+      <ul class="docs-list">
+        {
+          s.list.map((li) => (
+            <li>
+              <Icon name="ph:camera" width="22" height="22" aria-hidden="true" />
+              <span>{t(li)}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .docs {
+    padding-block: var(--section-y);
+    background: var(--color-muted);
+  }
+
+  .docs-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .docs-frame {
+    min-height: 16rem;
+    display: grid;
+  }
+
+  .docs .lede {
+    margin-top: var(--space-md);
+  }
+
+  .docs-list {
+    list-style: none;
+    margin: var(--space-xl) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-md);
+  }
+
+  .docs-list li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem;
+  }
+
+  .docs-list :global(svg) {
+    color: var(--color-navy);
+    margin-top: 0.15rem;
+  }
+
+  @media (min-width: 900px) {
+    .docs-inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+      gap: var(--space-3xl);
+      align-items: stretch;
+    }
+  }
+</style>

@@ -1,0 +1,40 @@
+---
+/**
+ * Storm damage. Where the Meta ads land after a named storm. The library's
+ * services-depth order (intro, the service, how to choose, proof, questions,
+ * close), shaped by the brief: the first 48 hours, what Caymar documents, how
+ * a claim works with them, questions, the checklist box, the request form.
+ *
+ * Layout families: navy type head, ruled check list, split with a photograph
+ * frame, navy path band, accordion, signup band, form split.
+ *
+ * Served at /storm-damage/ in the sample. At build it moves to
+ * src/pages/roofing/storm-damage.astro, the path Google has indexed
+ * (brief must_not_change), with nothing else about it changing.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import StormHead from "../components/sections/storm-damage-head.astro";
+import StormFirst from "../components/sections/storm-damage-first.astro";
+import StormDocuments from "../components/sections/storm-damage-documents.astro";
+import StormClaim from "../components/sections/storm-damage-claim.astro";
+import StormQuestions from "../components/sections/storm-damage-questions.astro";
+import StormChecklist from "../components/sections/storm-damage-checklist.astro";
+import StormRequest from "../components/sections/storm-damage-request.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "storm-damage"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="storm-damage" title={t(page.title)} description={t(page.description)}>
+  <StormHead site={site} s={s.head} />
+  <StormFirst site={site} s={s.first} />
+  <StormDocuments site={site} s={s.documents} />
+  <StormClaim site={site} s={s.claim} />
+  <StormQuestions site={site} s={s.questions} />
+  <StormChecklist site={site} s={s.checklist} />
+  <StormRequest site={site} s={s.request} />
+</Base>

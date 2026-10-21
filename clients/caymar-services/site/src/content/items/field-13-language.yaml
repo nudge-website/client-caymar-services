@@ -1,0 +1,4 @@
+kind: field
+order: 13
+name: "Preferred language"
+facts: { field: "preferred_language", type: "select", width: "half", options: "English|Spanish" }

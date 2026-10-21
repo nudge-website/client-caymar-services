@@ -1,0 +1,108 @@
+---
+client: "Caymar Services"
+slug: "caymar-services"
+prepared: "2026-10-21"
+pages: [home, storm-damage, roof-inspections]
+name: "Licensed, in writing"
+read: "A calm, navy and gold roofing site that answers a wary homeowner's two questions, what does my roof need and who pays, before it asks for anything."
+built: "2026-10-21"
+design_system: "design-system/caymar-services"
+signed_off: ""
+signed_off_by: ""
+promoted: ""
+copy_source: "brief.md (positioning, promise, actions, proof, constraints), source/content.md and source/facts.md from the harvest, the discovery report (the form's fields), the old site's terms and financing wording"
+library_consulted: "trades-contractor (home order: studio-overlay; storm-damage and roof-inspections from its services-depth page)"
+---
+
+# The sample: Caymar Services
+
+## What the client is looking at
+
+A working front end of three pages of the new Caymar Roofing site: the home
+page, the storm damage page (where the ads land after a storm) and the free
+roof inspection page (the first step every button offers). They are real pages
+in the real build, with draft words drawn from what Caymar has told us, the two
+photographs from the current site that Caymar says are their own work, and
+labelled frames where their own photographs will go. Open it on a phone as well
+as a computer: most visitors will. When it is signed off, the rest of the site
+is built in it.
+
+## The direction: Licensed, in writing
+
+A calm, navy and gold roofing site that answers a wary homeowner's two
+questions, what does my roof need and who pays, before it asks for anything.
+
+It is for the homeowner in Orange, Seminole, Osceola, Volusia, Lake, Polk or
+Flagler county whose roof is old or was just hit by a storm, and who is afraid
+of a roofer who vanishes or a claim that goes wrong. Two things it does that a
+typical roofing site does not:
+
+- **Who pays.** On the home page the visitor picks insurance claim, financing or
+  cash, and sees exactly how that goes with Caymar, with the small print right
+  under it. The money question is answered before the form asks for anything.
+- **The licence is the biggest thing after the headline.** FL License CGC1533497,
+  in large gold type on navy, and printed the same way in the head of each page
+  and in every footer.
+
+The house Caymar built, from their current site, stays at the top of the home
+page, large, because that is what they said they liked. The navy and gold are
+theirs, kept, with the gold made a fill so small text stays readable.
+
+The six dimensions:
+
+- **Pattern:** the trades contractor home, with who pays in the middle: hero, the jobs, who pays, finished roofs, credentials, how it works, the seven counties, the checklist, the request form, one line on the other divisions.
+- **Navigation:** a white bar on every page, one line on a computer with the phone and the gold button; on a phone, a call button and the links on a second row.
+- **Hero:** the photograph of the finished house, full width, with a navy panel holding the headline and the two buttons.
+- **Sections:** a ruled list of jobs, the who pays switch, framed photographs, the navy licence band, a timeline, the county list beside the office, the checklist box, the form.
+- **Close:** every page ends on the full request form, with the phone beside it and what happens next.
+- **Signature:** the who pays switch.
+
+The design system returned "authority navy and trust gold", the only palette
+that matched Caymar's own colours; we used Caymar's exact navy and gold in place
+of its two, and Libre Franklin and Public Sans in place of its law firm serif.
+
+## What the sign off fixes
+
+The design: the layout of every page (including the ones not built yet, which
+follow the same specification), the navy and gold palette, the two typefaces,
+how dense the pages are, and the way the site moves (quiet: buttons respond, the
+who pays switch fades, questions open; nothing slides in as you scroll). Also
+the shape of each page: the order of its sections and what each one carries.
+
+## What it does not fix
+
+- The remaining pages: roofing, roof replacement, roof repair, service areas and the seven county pages, financing, about, contact, privacy policy and terms of use. They are built after sign off, in this design.
+- The final words. Everything here is a draft; the wording is settled in the next step, and any line about experience or track record goes to Caymar for approval first.
+- Their real photography, which replaces every labelled frame.
+- Anything that plugs in behind the site: where the form sends its leads (Julio), the checklist emails, analytics and the Meta pixel.
+- Spanish, the action's final name and the divisions line, which are still open questions from the report.
+
+## What is still placeholder
+
+No generated imagery is used anywhere (Caymar asked for real people and real
+projects only).
+
+**Photographs, pending confirmation**
+- The home hero house (from the current site's home page). Caymar's answer "We built that house" is taken to mean this picture; to confirm.
+- The aerial metal roof with solar panels (home, finished roofs; inspection page head). Labelled as Caymar's work on the current site; to confirm, and its town.
+
+**Labelled frames where Caymar's photographs go (not shown on the live site)**
+- Home, finished roofs: a finished shingle roof from the street; the crew on a tear off.
+- Storm damage: storm damage photographed on a Caymar inspection.
+- Roof inspections: a Caymar inspection report, photographed.
+
+**Bracketed facts waiting on Caymar**
+- The call back time, which can only be published once Caymar commits to it in writing (four places, each "[call back time to be confirmed in writing]").
+- The final warranty wording (credentials band; the cash route's small print).
+- The insurance carrier and cover (credentials band).
+- The town for the aerial roof photograph.
+- The towns Caymar works in most, per county.
+- What exactly a storm inspection report contains.
+- Time on site for an inspection, whether the homeowner needs to be home, and who comes.
+- The Florida roofing (CCC) licence number, not shown at all until it arrives.
+
+**Stand ins of other kinds**
+- The wordmark "Caymar Roofing" is type set; the logo file is with Julio.
+- The request form and the checklist box are built but post nowhere yet: the form waits on Julio's endpoint (or the fallback in R-04), the checklist on the mailing tool and the checklist itself.
+- One new form question, "How would you like to pay?", carries the financing (Lender Referral) tag; Julio's database must accept it before launch.
+- The bar's links point only at what the sample built (free inspection, storm damage, who pays, areas); at build they become the full site's.

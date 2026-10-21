@@ -1,0 +1,135 @@
+---
+/**
+ * The home page, section "hero" (full-bleed-hero). The words are in
+ * src/content/pages/home.yaml under this section's id; this file decides only
+ * how they look, and its style is scoped to this section alone.
+ *
+ * The client's reference was their own site, and what they liked was the
+ * house ("We built that house"): so the hero is that photograph, large and at
+ * the top (brief client_reference.takes: hero_architecture, image_treatment).
+ * The copy does not sit on the picture. It is a solid navy panel that
+ * overlaps the photograph's lower edge, off the grid, so the headline never
+ * depends on what the sky is doing and the house stays in view. Under 768px
+ * the panel follows the photograph and the primary action sits inside the
+ * first screen at 390x844.
+ */
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import { fact, action, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const main = action(site, s.cta ?? "inspection");
+const call = action(site, "call");
+---
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-shot">
+    <Image
+      src={s.image!.src}
+      alt={s.image!.alt}
+      widths={[640, 960, 1280, 1600]}
+      sizes="100vw"
+      loading="eager"
+      fetchpriority="high"
+    />
+  </div>
+
+  <div class="hero-panel on-navy">
+    <h1 id="hero-title">{t(s.headline)}</h1>
+    <p class="lede">{t(s.lede)}</p>
+    <div class="hero-actions">
+      <a class="action" href={main.target}>{main.label}</a>
+      <a class="tel-link" href={call.target}>
+        <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+        <span>{call.label}</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    display: grid;
+  }
+
+  .hero-shot {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--color-muted);
+  }
+
+  .hero-shot :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 62%;
+  }
+
+  .hero-panel {
+    position: relative;
+    margin: -1.75rem var(--page-margin) 0;
+    padding: clamp(1.4rem, 1rem + 2vw, 2.75rem);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-frame);
+  }
+
+  .hero-panel h1 {
+    font-size: var(--text-display-hero);
+    max-width: 18ch;
+  }
+
+  .hero-panel .lede {
+    margin-top: var(--space-md);
+    max-width: 44ch;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm) var(--space-xl);
+    margin-top: var(--space-lg);
+  }
+
+  .hero-actions .tel-link {
+    color: var(--color-on-navy);
+  }
+
+  .hero-actions .tel-link :global(svg) {
+    color: var(--color-gold);
+  }
+
+  @media (min-width: 900px) {
+    .hero {
+      min-height: calc(100dvh - var(--rail-h));
+      grid-template-rows: 1fr auto;
+    }
+
+    .hero-shot {
+      aspect-ratio: auto;
+      position: absolute;
+      inset: 0 0 7rem 0;
+    }
+
+    .hero-panel {
+      grid-row: 2;
+      align-self: end;
+      width: min(54rem, calc(100% - 2 * var(--page-margin)));
+      margin: 0 0 0 max(var(--page-margin), calc((100vw - var(--wide)) / 2 + var(--page-margin)));
+      box-sizing: border-box;
+    }
+
+    /* Two lines at 1440: ten words at 3.6rem ran to three in a 46rem panel. */
+    .hero-panel h1 {
+      max-width: none;
+      font-size: clamp(2.4rem, 1.2rem + 2.2vw, 3.1rem);
+    }
+  }
+</style>

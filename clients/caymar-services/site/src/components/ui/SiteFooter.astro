@@ -1,0 +1,155 @@
+---
+/**
+ * The footer, on every page. The practical block a local business owes a
+ * visitor: the one roofing number as a tap to call link, the address, the
+ * email, the licence printed the same way it is printed everywhere else
+ * (site.facts.licence, a check "keep" line), and the pages.
+ *
+ * The sample lists only the pages it has built, so every link resolves. The
+ * privacy policy and terms of use join the list at build, carried over word
+ * for word from the old site.
+ */
+import { getEntry } from "astro:content";
+import { Icon } from "astro-icon/components";
+import { fact, action } from "../../lib/content";
+
+const site = (await getEntry("site", "site"))!.data;
+const t = (x: string | undefined) => fact(site, x);
+const call = action(site, "call");
+const tel = site.phone;
+const mail = site.email;
+---
+
+<footer class="foot on-navy">
+  <div class="wrap foot-grid">
+    <div class="foot-who">
+      <p class="foot-name">{site.name}</p>
+      <p class="foot-line">{t(site.footer.line)}</p>
+      <p class="foot-licence">{t("{facts.licence}")}</p>
+    </div>
+
+    <div class="foot-reach">
+      <a class="foot-row" href={call.target}>
+        <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+        <span>{tel}</span>
+      </a>
+      <a class="foot-row" href={`mailto:${mail}`}>
+        <Icon name="ph:envelope-simple" width="20" height="20" aria-hidden="true" />
+        <span>{mail}</span>
+      </a>
+      <p class="foot-row">
+        <Icon name="ph:map-pin" width="20" height="20" aria-hidden="true" />
+        <span>{site.address}</span>
+      </p>
+    </div>
+
+    <nav class="foot-pages" aria-label="Footer">
+      <ul>
+        {
+          site.footer.pages.map((l) => (
+            <li>
+              <a href={l.href}>{l.label}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap foot-fine">
+    <p>{t(site.footer.fine)}</p>
+  </div>
+</footer>
+
+<style>
+  .foot {
+    background: var(--color-navy-deep);
+    padding-block: var(--space-3xl) var(--space-xl);
+    font-size: var(--text-small);
+  }
+
+  .foot-grid {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .foot-name {
+    font-family: var(--font-head);
+    font-size: 1.35rem;
+    font-weight: 800;
+  }
+
+  .foot-line {
+    margin-top: 0.6rem;
+    max-width: 38ch;
+    color: var(--color-navy-soft);
+  }
+
+  .foot-licence {
+    margin-top: 1rem;
+    color: var(--color-gold);
+    font-family: var(--font-head);
+    font-weight: 650;
+    letter-spacing: 0.02em;
+  }
+
+  .foot-reach {
+    display: grid;
+    align-content: start;
+    gap: 0.25rem;
+  }
+
+  .foot-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 44px;
+    color: var(--color-on-navy);
+    text-decoration: none;
+  }
+
+  a.foot-row:hover span {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .foot-row :global(svg) {
+    flex: none;
+    color: var(--color-gold);
+  }
+
+  .foot-pages ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.25rem;
+  }
+
+  .foot-pages a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+    color: var(--color-on-navy);
+    text-decoration: none;
+  }
+
+  .foot-pages a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+
+  .foot-fine {
+    margin-top: var(--space-2xl);
+    padding-top: var(--space-lg);
+    border-top: 1px solid rgb(255 255 255 / 0.14);
+    color: var(--color-navy-soft);
+    font-size: var(--text-label);
+  }
+
+  @media (min-width: 768px) {
+    .foot-grid {
+      grid-template-columns: 1.4fr 1fr 0.8fr;
+    }
+  }
+</style>

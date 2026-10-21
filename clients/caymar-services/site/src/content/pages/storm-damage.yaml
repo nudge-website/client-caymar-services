@@ -1,0 +1,97 @@
+# Storm damage: where the Meta ads land after a named storm, mostly on a
+# phone. Draft words for the sample. The library's services-depth order
+# (intro, the service, how to choose, proof, questions, close), shaped by the
+# brief's must-contain: the first 48 hours, what Caymar documents, how a
+# claim works with them, the checklist box, the action. The dated storm posts
+# start at launch, with the first post, and are specified in direction.md.
+title: "Storm Damage Roof Inspection, Florida | Caymar Roofing"
+description: "Storm or hail hit your roof? What to do in the first 48 hours, what we document for your claim, and a free inspection from a licensed Florida contractor."
+nav_key: storm-damage
+sections:
+  - id: head
+    kind: type-head
+    headline: "Storm hit the roof? Start here."
+    lede: "What to do in the first 48 hours, what we document, and how an insurance claim works with us."
+    cta: inspection
+
+  - id: first
+    kind: check-list
+    headline: "The first 48 hours."
+    lede: "Before anyone climbs a ladder, these keep you safe and keep your claim straightforward."
+    items:
+      - title: "Stay off the roof"
+        body: "Wet shingles, loose tiles and hidden soft spots hurt people every storm season. Look from the ground."
+        icon: "warning"
+      - title: "Photograph what you can see"
+        body: "Shingles in the yard, dents on gutters and vents, stains on ceilings. Date and time are on your phone's photos already."
+        icon: "camera"
+      - title: "Stop water where it comes in"
+        body: "Buckets under drips, belongings moved away, power off in any room where water reaches a light or outlet."
+        icon: "drop"
+      - title: "Keep every receipt"
+        body: "Tarps, buckets, a night somewhere dry. Emergency costs are often part of a claim."
+        icon: "receipt"
+      - title: "Report it to your insurer"
+        body: "Most policies ask you to report damage promptly. Our free inspection gives you something to report it with."
+        icon: "phone"
+
+  - id: documents
+    kind: split-standin
+    headline: "What we document for you."
+    lede: "Every storm inspection ends with a written record you keep, whoever does the work. [contents to be confirmed by Caymar]"
+    list:
+      - "Photographs of every slope, from the ground and from the roof"
+      - "Missing, lifted and creased shingles or cracked tiles, marked where they are"
+      - "Hail and impact marks on the roof, vents, gutters and flashing"
+      - "Water inside: ceiling stains, wet decking in the attic where we can reach it"
+      - "The date of the inspection and the storm it followed"
+    items:
+      - title: "Storm damage, photographed on a Caymar inspection"
+        placeholder: true
+
+  - id: claim
+    kind: path-band
+    headline: "How a claim works with us."
+    items:
+      - title: "We inspect"
+        body: "Free, and usually before your adjuster visits, so you know what to point at."
+      - title: "You file"
+        body: "With your insurer, using our photographs and written findings."
+      - title: "Your insurer decides"
+        body: "What is covered and what you pay: your deductible, nothing else unless you add work."
+      - title: "We do the covered work"
+        body: "To the scope the insurer approved, with our {facts.warranty}."
+    fine: "Caymar is a roofing contractor, not a public adjuster. Your insurer and your policy decide the claim."
+
+  - id: questions
+    kind: accordion
+    headline: "Questions after a storm."
+    items:
+      - title: "Is the inspection really free?"
+        body: "Yes. It costs nothing and commits you to nothing. If the roof is fine, we tell you so."
+      - title: "What if the damage is not worth a claim?"
+        body: "We tell you that too, and give you the price of the repair so you can decide whether to pay it yourself."
+      - title: "Do you work on mobile homes?"
+        body: "No. Caymar Roofing works on houses only."
+      - title: "Which areas do you cover?"
+        body: "{facts.counties} counties, from our office in Sanford."
+      - title: "Can I pay over time?"
+        body: "Financing is available through {facts.lender}, subject to credit approval. Choose Financing on the form and we will talk it through. This is not a credit application."
+
+  - id: checklist
+    kind: signup-band
+    headline: "Not ready to book yet?"
+    lede: "A one page checklist of what to photograph and who to call after a storm. Your email only."
+    cta: checklist
+    placeholder: true
+
+  - id: request
+    kind: form-split
+    headline: "Book the free storm inspection."
+    lede: "First name and phone are all we need. Tell us what the storm did if you can."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We inspect the roof and photograph the damage."
+      - "You get the written findings for your claim, whatever you decide."
+    cta: inspection

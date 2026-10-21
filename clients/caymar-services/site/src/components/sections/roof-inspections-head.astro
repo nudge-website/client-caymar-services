@@ -1,0 +1,120 @@
+---
+/**
+ * Roof inspections, section "head" (split-head). The free first step the
+ * action names. Copy on the page colour on the left, the one real aerial
+ * photograph of a Caymar roof on the right, cropped square: the view an
+ * inspection takes. Under 900px the copy comes first so the action is inside
+ * the first screen, and the photograph follows.
+ */
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import { fact, action, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const main = action(site, s.cta ?? "inspection");
+const call = action(site, "call");
+---
+
+<section class="ih" aria-labelledby="ih-title">
+  <div class="wrap ih-inner">
+    <div class="ih-copy">
+      <h1 id="ih-title">{t(s.headline)}</h1>
+      <p class="lede">{t(s.lede)}</p>
+      <div class="ih-actions">
+        <a class="action" href={main.target}>{main.label}</a>
+        <a class="tel-link" href={call.target}>
+          <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+          <span>{call.label}</span>
+        </a>
+      </div>
+      <p class="ih-licence">{t("{facts.licence}")}</p>
+    </div>
+    <div class="ih-shot">
+      <Image src={s.image!.src} alt={s.image!.alt} widths={[480, 720, 960]} sizes="(min-width: 900px) 45vw, 100vw" loading="eager" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .ih {
+    padding-block: clamp(2rem, 1.2rem + 3.5vw, 5rem);
+  }
+
+  .ih-inner {
+    display: grid;
+    gap: var(--space-2xl);
+    align-items: center;
+  }
+
+  .ih h1 {
+    font-size: var(--text-display-hero);
+    max-width: 17ch;
+  }
+
+  .ih .lede {
+    margin-top: var(--space-md);
+  }
+
+  .ih-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm) var(--space-xl);
+    margin-top: var(--space-xl);
+  }
+
+  .ih-actions .tel-link {
+    color: var(--color-navy);
+  }
+
+  .ih-actions .tel-link :global(svg) {
+    color: var(--color-gold-ink);
+  }
+
+  .ih-licence {
+    margin-top: var(--space-lg);
+    font-family: var(--font-head);
+    font-size: var(--text-small);
+    font-weight: 650;
+    color: var(--color-gold-ink);
+  }
+
+  .ih-shot {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .ih-shot::before {
+    content: "";
+    position: absolute;
+    inset: -0.9rem 0.9rem 0.9rem -0.9rem;
+    z-index: -1;
+    border-radius: var(--radius);
+    background: var(--color-gold);
+  }
+
+  .ih-shot :global(img) {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: 55% 40%;
+    border-radius: var(--radius);
+  }
+
+  @media (min-width: 900px) {
+    .ih-inner {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: var(--space-3xl);
+    }
+
+    .ih-shot :global(img) {
+      aspect-ratio: 5 / 4;
+    }
+  }
+</style>

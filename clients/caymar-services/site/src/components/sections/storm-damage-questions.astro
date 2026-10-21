@@ -1,0 +1,116 @@
+---
+/**
+ * Storm damage, section "questions" (accordion). The questions a homeowner
+ * actually asks after a storm, with real answers. Native <details>, so it
+ * opens without JavaScript and with the keyboard; the answer fades and rises
+ * in (opacity and transform only), and the caret turns. Reduced motion makes
+ * both instant (tokens.css).
+ */
+import { Icon } from "astro-icon/components";
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="qs" aria-labelledby="qs-title">
+  <div class="wrap qs-inner">
+    <h2 id="qs-title">{t(s.headline)}</h2>
+    <div class="qs-list">
+      {
+        s.items.map((it) => (
+          <details>
+            <summary>
+              <span>{t(it.title)}</span>
+              <Icon name="ph:caret-down" width="22" height="22" aria-hidden="true" />
+            </summary>
+            <p>{t(it.body)}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  .qs {
+    padding-block: var(--section-y);
+  }
+
+  .qs-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .qs-list {
+    border-top: 2px solid var(--color-navy);
+  }
+
+  details {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    min-height: 56px;
+    padding-block: var(--space-md);
+    font-family: var(--font-head);
+    font-size: 1.125rem;
+    font-weight: 650;
+    color: var(--color-navy);
+    cursor: pointer;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary :global(svg) {
+    flex: none;
+    color: var(--color-gold-ink);
+    transition: transform var(--dur-state) var(--ease-out);
+  }
+
+  details[open] summary :global(svg) {
+    transform: rotate(180deg);
+  }
+
+  details p {
+    padding-bottom: var(--space-lg);
+    max-width: var(--measure);
+    color: var(--color-muted-foreground);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    details[open] p {
+      animation: qs-in var(--dur-swap) var(--ease-out);
+    }
+  }
+
+  @keyframes qs-in {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @media (min-width: 900px) {
+    .qs-inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+      gap: var(--space-3xl);
+    }
+  }
+</style>

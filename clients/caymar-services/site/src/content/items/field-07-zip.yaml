@@ -1,0 +1,4 @@
+kind: field
+order: 7
+name: "ZIP code"
+facts: { field: "zip", type: "text", autocomplete: "postal-code", inputmode: "numeric", width: "half" }

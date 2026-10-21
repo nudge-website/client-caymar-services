@@ -1,0 +1,242 @@
+---
+/**
+ * The bar. A horizontal bar across the top of every page, always (CLAUDE.md).
+ * Opaque white with a hairline beneath it: the hero photograph is bright sky
+ * and palms, and a translucent bar over it would lose the wordmark.
+ *
+ * At 1024px and up it is one line, 72px: the wordmark, the links, the phone
+ * (as a number from 1100px) and the primary action in gold. Below 1024px it
+ * is a 104px masthead: the wordmark, a 44px call button and, from 640px, the
+ * primary action on the first line, the links centred under a hairline. Under
+ * 640px the primary action is the first control in every page's head, one
+ * tap away, so it does not have to squeeze into a 390px bar.
+ *
+ * The primary action is printed from site.yaml, never typed here: today it
+ * reads "Get a Free Roof Inspection" (brief.actions, primary), identically on
+ * every page. The phone is the one roofing number, 407-272-9966 (brief constraint: one
+ * number per page). The old site's second line, 407-300-2554, is gone.
+ *
+ * The wordmark is type set, a stand in: Julio holds the logo file. It is
+ * replaced at build with no change to the bar's size.
+ */
+import { getEntry } from "astro:content";
+import { Icon } from "astro-icon/components";
+import { primaryAction, action } from "../../lib/content";
+
+interface Props {
+  page: string;
+}
+
+const { page } = Astro.props;
+const site = (await getEntry("site", "site"))!.data;
+const main = primaryAction(site);
+const call = action(site, "call");
+const tel = site.phone;
+const [first, ...rest] = site.name.split(" ");
+---
+
+<header class="bar">
+  <div class="bar-inner">
+    <a class="mark" href="/" aria-label={`${site.name}, home`}>
+      <span class="mark-a">{first}</span>
+      <span class="mark-b">{rest.join(" ")}</span>
+    </a>
+
+    <nav aria-label="Main">
+      <ul>
+        {
+          site.nav.map((l) => (
+            <li>
+              <a href={l.href} aria-current={l.key && page === l.key ? "page" : undefined}>
+                {l.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="bar-actions">
+      <a class="bar-tel" href={call.target} aria-label={call.label}>
+        <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+        <span class="bar-tel-num">{tel}</span>
+      </a>
+      <a class="action bar-action" href={main.target}>{main.label}</a>
+    </div>
+  </div>
+</header>
+
+<style>
+  .bar {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 40;
+    height: var(--rail-h);
+    background: var(--color-card);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .bar-inner {
+    height: 100%;
+    max-width: var(--wide);
+    margin-inline: auto;
+    padding-inline: var(--page-margin);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    column-gap: 1rem;
+  }
+
+  .mark {
+    order: 1;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.35rem;
+    min-height: 52px;
+    align-items: center;
+    color: var(--color-navy);
+    text-decoration: none;
+    font-family: var(--font-head);
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .mark-a {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+
+  .mark-b {
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--color-gold-ink);
+  }
+
+  nav {
+    order: 3;
+    flex: 1 0 100%;
+    border-top: 1px solid var(--color-border);
+  }
+
+  nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 0.15rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 0.5rem;
+    color: var(--color-foreground);
+    font-size: var(--text-label);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: border-color var(--dur-state) var(--ease-out);
+  }
+
+  nav a:hover,
+  nav a[aria-current="page"] {
+    border-bottom-color: var(--color-gold);
+  }
+
+  .bar-actions {
+    order: 2;
+    margin-inline-start: auto;
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+  }
+
+  .bar-tel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: var(--radius);
+    background: var(--color-navy);
+    color: var(--color-on-navy);
+    font-family: var(--font-head);
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color var(--dur-state) var(--ease-out);
+  }
+
+  .bar-tel:hover {
+    background: #16325a;
+  }
+
+  .bar-tel-num {
+    display: none;
+  }
+
+  .bar-action {
+    display: none;
+  }
+
+  /* From 640px the primary action fits on the first line of the masthead. */
+  @media (min-width: 640px) {
+    .bar-action {
+      display: inline-flex;
+      min-height: 44px;
+      padding: 0.55rem 1rem;
+      font-size: var(--text-small);
+    }
+  }
+
+  /* From 1024px everything sits on one 72px line. */
+  @media (min-width: 1024px) {
+    .bar-inner {
+      flex-wrap: nowrap;
+      column-gap: 1.75rem;
+    }
+
+    nav {
+      order: 2;
+      flex: 0 1 auto;
+      border-top: 0;
+    }
+
+    nav ul {
+      gap: 1rem;
+    }
+
+    nav a {
+      font-size: var(--text-small);
+      padding-inline: 0.15rem;
+    }
+
+    .bar-actions {
+      order: 3;
+    }
+  }
+
+  @media (min-width: 1100px) {
+    .bar-tel {
+      background: transparent;
+      color: var(--color-navy);
+      min-width: 0;
+    }
+
+    .bar-tel:hover {
+      background: transparent;
+      color: var(--color-secondary);
+    }
+
+    .bar-tel-num {
+      display: inline;
+    }
+  }
+</style>

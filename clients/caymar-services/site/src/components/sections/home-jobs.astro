@@ -1,0 +1,138 @@
+---
+/**
+ * The home page, section "jobs" (ruled-index). The library's "What we do":
+ * the four services named by the job the homeowner has, not by our trade
+ * names, each with the thing that drives the price. A ruled index rather than
+ * cards: the four read top to bottom like a list a careful person would
+ * write, and a phone shows them in the same order.
+ *
+ * Only rows whose page the sample has built carry a link, so nothing points
+ * at a page that does not exist yet. Repair and replacement get theirs at
+ * build (/roofing/roof-repair/, /roofing/roof-replacement/).
+ */
+import { Icon } from "astro-icon/components";
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="jobs" aria-labelledby="jobs-title">
+  <div class="wrap">
+    <h2 id="jobs-title">{t(s.headline)}</h2>
+    <ul class="jobs-list">
+      {
+        s.items.map((it) => (
+          <li class="job">
+            <Icon class="job-icon" name={`ph:${it.icon}`} width="28" height="28" aria-hidden="true" />
+            <div class="job-what">
+              <h3>
+                {it.href ? (
+                  <a href={it.href}>
+                    {t(it.title)}
+                    <Icon name="ph:arrow-right" width="20" height="20" aria-hidden="true" />
+                  </a>
+                ) : (
+                  t(it.title)
+                )}
+              </h3>
+              <p>{t(it.body)}</p>
+            </div>
+            <p class="job-price">
+              <span class="job-price-k">{t(s.label)}</span>
+              <span>{t(it.label)}</span>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .jobs {
+    padding-block: var(--section-y);
+  }
+
+  .jobs h2 {
+    max-width: 22ch;
+  }
+
+  .jobs-list {
+    list-style: none;
+    margin: var(--space-2xl) 0 0;
+    padding: 0;
+    border-top: 2px solid var(--color-navy);
+  }
+
+  .job {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-sm) var(--space-lg);
+    padding-block: var(--space-xl);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .job :global(.job-icon) {
+    color: var(--color-gold-ink);
+    margin-top: 0.1rem;
+  }
+
+  .job-what p {
+    margin-top: 0.4rem;
+    color: var(--color-muted-foreground);
+    max-width: 52ch;
+  }
+
+  .job h3 a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-block: -0.6rem;
+    color: var(--color-navy);
+    text-decoration: underline;
+    text-decoration-color: var(--color-gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
+  }
+
+  .job h3 a :global(svg) {
+    transition: transform var(--dur-state) var(--ease-out);
+  }
+
+  .job h3 a:hover :global(svg) {
+    transform: translateX(4px);
+  }
+
+  .job-price {
+    grid-column: 2;
+    display: grid;
+    gap: 0.15rem;
+    font-size: var(--text-small);
+  }
+
+  .job-price-k {
+    font-family: var(--font-head);
+    font-weight: 650;
+    color: var(--color-navy);
+  }
+
+  @media (min-width: 900px) {
+    .job {
+      grid-template-columns: auto minmax(0, 1.4fr) minmax(0, 1fr);
+      column-gap: var(--space-2xl);
+    }
+
+    .job-price {
+      grid-column: 3;
+      padding-left: var(--space-xl);
+      border-left: 1px solid var(--color-border);
+    }
+  }
+</style>

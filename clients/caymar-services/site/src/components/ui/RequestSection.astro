@@ -1,0 +1,132 @@
+---
+/**
+ * The close every page ends on (form-split): the headline, what happens next
+ * and the phone on a navy column, the full request form on white beside it.
+ * Anchored at #request, the target of the primary action everywhere. Each
+ * page's own section file (<page>-request.astro) passes its words in, so the
+ * words stay per page and the design stays in one place.
+ */
+import { Icon } from "astro-icon/components";
+import { fact, action, type Site, type Section } from "../../lib/content";
+import RequestForm from "./RequestForm.astro";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const main = action(site, s.cta ?? "inspection");
+const call = action(site, "call");
+const tel = site.phone;
+---
+
+<section class="close" id="request" aria-labelledby="request-title">
+  <div class="close-inner">
+    <div class="close-side on-navy">
+      <h2 id="request-title">{t(s.headline)}</h2>
+      <p class="lede">{t(s.lede)}</p>
+      <h3 class="close-label">{t(s.label)}</h3>
+      <ol class="close-next">
+        {
+          s.list.map((li) => (
+            <li>
+              <Icon name="ph:check-circle" width="22" height="22" aria-hidden="true" />
+              <span>{t(li)}</span>
+            </li>
+          ))
+        }
+      </ol>
+      <a class="tel-link close-tel" href={call.target}>
+        <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+        <span>{tel}</span>
+      </a>
+    </div>
+    <div class="close-form">
+      <RequestForm button={main.label} />
+    </div>
+  </div>
+</section>
+
+<style>
+  .close {
+    padding-block: var(--section-y);
+    background: var(--color-muted);
+  }
+
+  .close-inner {
+    max-width: var(--wide);
+    margin-inline: auto;
+    padding-inline: var(--page-margin);
+    display: grid;
+    gap: 0;
+  }
+
+  .close-side {
+    padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+
+  .close-side .lede {
+    margin-top: var(--space-md);
+  }
+
+  .close-label {
+    margin-top: var(--space-xl);
+    font-size: var(--text-small);
+    font-weight: 700;
+    color: var(--color-gold);
+  }
+
+  .close-next {
+    list-style: none;
+    margin: var(--space-md) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-md);
+  }
+
+  .close-next li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.7rem;
+    color: var(--color-on-navy);
+  }
+
+  .close-next :global(svg) {
+    color: var(--color-gold);
+    margin-top: 0.15rem;
+  }
+
+  .close-tel {
+    margin-top: var(--space-xl);
+    color: var(--color-on-navy);
+    font-size: 1.2rem;
+  }
+
+  .close-tel :global(svg) {
+    color: var(--color-gold);
+  }
+
+  .close-form {
+    padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
+    background: var(--color-card);
+    border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: var(--shadow-frame);
+  }
+
+  @media (min-width: 1024px) {
+    .close-inner {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    }
+
+    .close-side {
+      border-radius: var(--radius) 0 0 var(--radius);
+    }
+
+    .close-form {
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+  }
+</style>

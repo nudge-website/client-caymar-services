@@ -1,0 +1,17 @@
+---
+/**
+ * The home page, section "checklist" (signup-band). The design is the shared
+ * ChecklistBand; the words are this page's, in home.yaml.
+ */
+import ChecklistBand from "../ui/ChecklistBand.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<ChecklistBand site={site} s={s} />

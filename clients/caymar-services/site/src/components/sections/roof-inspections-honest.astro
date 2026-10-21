@@ -1,0 +1,46 @@
+---
+/**
+ * Roof inspections, section "honest" (statement). One sentence, set large,
+ * answering the fear the brief names: being pushed into a replacement nobody
+ * needed. Navy, centred, nothing else in it. The one centred block on the
+ * page, because it is a statement and not a feature.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="hon on-navy" aria-labelledby="hon-title">
+  <div class="wrap hon-inner">
+    <h2 id="hon-title">{t(s.headline)}</h2>
+    <p class="lede">{t(s.lede)}</p>
+  </div>
+</section>
+
+<style>
+  .hon {
+    padding-block: var(--section-y);
+    border-top: 6px solid var(--color-gold);
+  }
+
+  .hon-inner {
+    text-align: center;
+  }
+
+  .hon h2 {
+    font-size: clamp(2rem, 1.4rem + 2.6vw, 3.4rem);
+    max-width: 20ch;
+    margin-inline: auto;
+  }
+
+  .hon .lede {
+    margin: var(--space-lg) auto 0;
+    max-width: 48ch;
+  }
+</style>

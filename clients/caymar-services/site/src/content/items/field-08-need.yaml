@@ -1,0 +1,6 @@
+# The old form's roofing "type of need", shown always now the site is roofing
+# first. The old division field is still sent, as a hidden "roofing".
+kind: field
+order: 8
+name: "What do you need?"
+facts: { field: "roofing_need", type: "select", width: "half", options: "A free inspection|A repair|A replacement|Storm damage|Not sure yet" }

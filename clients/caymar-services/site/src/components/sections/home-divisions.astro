@@ -1,0 +1,31 @@
+---
+/**
+ * The home page, section "divisions" (one-line). The brief's single line
+ * naming Caymar's other divisions, near the bottom of the home page and
+ * nowhere else: roofing first, and nothing that competes with the solar
+ * marketing on caymarsolutionservices.com. No links out, by the same rule.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="div-line" aria-label={site.name}>
+  <div class="wrap">
+    {s.body.map((p) => <p>{t(p)}</p>)}
+  </div>
+</section>
+
+<style>
+  .div-line {
+    padding-block: var(--space-xl);
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+  }
+</style>

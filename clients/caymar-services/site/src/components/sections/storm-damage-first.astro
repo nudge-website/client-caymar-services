@@ -1,0 +1,91 @@
+---
+/**
+ * Storm damage, section "first" (check-list). The first 48 hours, as a list
+ * a frightened person can follow on a phone: an icon, a short instruction in
+ * bold and one sentence under it. At desktop the list is one ruled column
+ * beside the headline: five items in a grid would leave a hole.
+ */
+import { Icon } from "astro-icon/components";
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="first" aria-labelledby="first-title">
+  <div class="wrap first-inner">
+    <div class="first-head">
+      <h2 id="first-title">{t(s.headline)}</h2>
+      <p class="lede">{t(s.lede)}</p>
+    </div>
+    <ul class="first-list">
+      {
+        s.items.map((it) => (
+          <li>
+            <Icon name={`ph:${it.icon}`} width="26" height="26" aria-hidden="true" />
+            <div>
+              <h3>{t(it.title)}</h3>
+              <p>{t(it.body)}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .first {
+    padding-block: var(--section-y);
+  }
+
+  .first-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .first .lede {
+    margin-top: var(--space-md);
+  }
+
+  .first-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-xl);
+  }
+
+  .first-list li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-md);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .first-list :global(svg) {
+    color: var(--color-gold-ink);
+  }
+
+  .first-list h3 {
+    font-size: 1.125rem;
+  }
+
+  .first-list p {
+    margin-top: 0.3rem;
+    color: var(--color-muted-foreground);
+  }
+
+  @media (min-width: 1000px) {
+    .first-inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      gap: var(--space-3xl);
+    }
+  }
+</style>

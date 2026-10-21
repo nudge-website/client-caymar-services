@@ -1,0 +1,4 @@
+kind: field
+order: 5
+name: "Street address"
+facts: { field: "street_address", type: "text", autocomplete: "street-address", width: "full" }

@@ -1,0 +1,8 @@
+# New. The brief sends financing interest through this same form, tagged
+# Lender Referral (questionnaire). "Financing" here is that tag. Julio's
+# database has to accept the field before launch: an open item in
+# direction.md, not a change made quietly.
+kind: field
+order: 12
+name: "How would you like to pay?"
+facts: { field: "payment_interest", type: "select", width: "half", options: "Through an insurance claim|Financing|Cash|Not sure yet" }

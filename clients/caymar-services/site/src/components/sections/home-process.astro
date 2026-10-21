@@ -1,0 +1,88 @@
+---
+/**
+ * The home page, section "process" (rhythm-timeline). The library's "How it
+ * works": first call to finished job, step by step, unnumbered, including
+ * when the price is given and what the inspection costs (nothing). The steps
+ * hang off one vertical rule with a gold tick at each, so the order reads
+ * without a "Step 1" label (taste 9.F). At desktop the headline holds still
+ * beside the list while it is read.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="proc" aria-labelledby="proc-title">
+  <div class="wrap proc-inner">
+    <h2 id="proc-title">{t(s.headline)}</h2>
+    <ol class="proc-list">
+      {
+        s.items.map((it) => (
+          <li>
+            <h3>{t(it.title)}</h3>
+            <p>{t(it.body)}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+
+<style>
+  .proc {
+    padding-block: var(--section-y);
+  }
+
+  .proc-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .proc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 var(--space-xl);
+    border-left: 2px solid var(--color-navy);
+    display: grid;
+    gap: var(--space-xl);
+  }
+
+  .proc-list li {
+    position: relative;
+  }
+
+  .proc-list li::before {
+    content: "";
+    position: absolute;
+    left: calc(-1 * var(--space-xl) - 1px);
+    top: 0.6em;
+    width: 1.1rem;
+    height: 4px;
+    background: var(--color-gold);
+  }
+
+  .proc-list p {
+    margin-top: 0.35rem;
+    color: var(--color-muted-foreground);
+    max-width: 54ch;
+  }
+
+  @media (min-width: 900px) {
+    .proc-inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+      gap: var(--space-3xl);
+      align-items: start;
+    }
+
+    .proc h2 {
+      position: sticky;
+      top: calc(var(--rail-h) + var(--space-xl));
+    }
+  }
+</style>

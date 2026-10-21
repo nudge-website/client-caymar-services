@@ -1,0 +1,73 @@
+---
+/**
+ * Storm damage, section "claim" (path-band). How a claim works with Caymar,
+ * in four moves across a navy band, joined by one gold rule: who does what,
+ * in order. The small print under it is the terms of use's own position, that
+ * nothing here is claims advice. Stacks to a vertical path under 900px.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<section class="claim on-navy" aria-labelledby="claim-title">
+  <div class="wrap">
+    <h2 id="claim-title">{t(s.headline)}</h2>
+    <ol class="claim-path">
+      {
+        s.items.map((it) => (
+          <li>
+            <h3>{t(it.title)}</h3>
+            <p>{t(it.body)}</p>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="claim-fine">{t(s.fine)}</p>
+  </div>
+</section>
+
+<style>
+  .claim {
+    padding-block: var(--section-y);
+  }
+
+  .claim-path {
+    list-style: none;
+    margin: var(--space-2xl) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-xl);
+  }
+
+  .claim-path li {
+    position: relative;
+    padding: var(--space-lg) 0 0;
+    border-top: 3px solid var(--color-gold);
+  }
+
+  .claim-path p {
+    margin-top: 0.4rem;
+    color: var(--color-navy-soft);
+  }
+
+  .claim-fine {
+    margin-top: var(--space-2xl);
+    max-width: var(--measure);
+    font-size: var(--text-small);
+    color: var(--color-navy-soft);
+  }
+
+  @media (min-width: 900px) {
+    .claim-path {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-xl);
+    }
+  }
+</style>

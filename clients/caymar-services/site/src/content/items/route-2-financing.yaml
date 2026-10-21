@@ -1,0 +1,10 @@
+kind: route
+order: 2
+name: "Financing"
+detail: "Pay over time through Smart Home PRO, subject to credit approval."
+blurb: "For a roof that is near the end of its life and a bill you would rather not pay at once. Tell us on the form and the call centre takes it from there."
+facts:
+  step1: "We inspect the roof, free, and give you a written proposal and price."
+  step2: "Caymar calls you to talk through the financing step. This is not a credit application."
+  step3: "If it suits you, you apply on the lender's secure portal. We start once you are approved."
+  fine: "Financing is through Smart Home PRO and is subject to credit approval. We never ask for credit details on this website."

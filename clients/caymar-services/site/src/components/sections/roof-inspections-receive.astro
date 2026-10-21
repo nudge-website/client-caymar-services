@@ -1,0 +1,86 @@
+---
+/**
+ * Roof inspections, section "receive" (split-standin, mirrored). What the
+ * homeowner keeps afterwards, as a checked list, with the frame for a
+ * photograph of a real Caymar report on the right. The report has not been
+ * photographed yet, so the frame is a stand in that says so.
+ */
+import { Icon } from "astro-icon/components";
+import { fact, type Site, type Section } from "../../lib/content";
+import StandIn from "../ui/StandIn.astro";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const frame = s.items[0];
+---
+
+<section class="rcv" aria-labelledby="rcv-title">
+  <div class="wrap rcv-inner">
+    <div class="rcv-copy">
+      <h2 id="rcv-title">{t(s.headline)}</h2>
+      <ul class="rcv-list">
+        {
+          s.list.map((li) => (
+            <li>
+              <Icon name="ph:check-circle" width="24" height="24" aria-hidden="true" />
+              <span>{t(li)}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    <div class="rcv-frame">
+      <StandIn site={site} title={t(frame?.title)} tall />
+    </div>
+  </div>
+</section>
+
+<style>
+  .rcv {
+    padding-block: var(--section-y);
+    background: var(--color-muted);
+  }
+
+  .rcv-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .rcv-list {
+    list-style: none;
+    margin: var(--space-xl) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-md);
+  }
+
+  .rcv-list li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem;
+    font-size: 1.0625rem;
+  }
+
+  .rcv-list :global(svg) {
+    color: var(--color-gold-ink);
+    margin-top: 0.1rem;
+  }
+
+  .rcv-frame {
+    display: grid;
+    min-height: 16rem;
+  }
+
+  @media (min-width: 900px) {
+    .rcv-inner {
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: var(--space-3xl);
+      align-items: stretch;
+    }
+  }
+</style>

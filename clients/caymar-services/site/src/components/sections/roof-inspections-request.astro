@@ -1,0 +1,17 @@
+---
+/**
+ * Roof inspections, section "request" (form-split). The design is the shared
+ * RequestSection; the words are this page's, in roof-inspections.yaml.
+ */
+import RequestSection from "../ui/RequestSection.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<RequestSection site={site} s={s} />

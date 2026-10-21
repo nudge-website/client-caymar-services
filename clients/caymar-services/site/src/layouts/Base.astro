@@ -1,0 +1,78 @@
+---
+/**
+ * The one layout. Every page takes it, so the bar and the footer are identical
+ * everywhere. It owns <html lang>, the meta pair, the canonical, the skip
+ * link, the tokens and the two self hosted families (Libre Franklin for
+ * headings, Public Sans for reading; direction.md says why not the system's
+ * EB Garamond).
+ *
+ * No client framework and no motion library. At motion 3 the vocabulary is
+ * hover, focus, the who pays switch and the questions opening, all CSS.
+ */
+import "@fontsource-variable/libre-franklin/wght.css";
+import "@fontsource-variable/public-sans/wght.css";
+import "../styles/tokens.css";
+import SiteHeader from "../components/ui/SiteHeader.astro";
+import SiteFooter from "../components/ui/SiteFooter.astro";
+
+interface Props {
+  title: string;
+  description: string;
+  page: string;
+}
+
+const { title, description, page } = Astro.props;
+// Reachable on a .vercel.app origin and on caymarservices.com; without a
+// canonical the two compete as duplicates. `site` is set by the deploy stage,
+// so until then the href is the path alone and the tag is never absent.
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.pathname;
+---
+
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#0b1f3a" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the main content</a>
+    <SiteHeader page={page} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <SiteFooter />
+
+    <style>
+      .skip {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        z-index: 90;
+        padding: 0.85rem 1.25rem;
+        background: var(--color-navy);
+        color: var(--color-on-navy);
+        border-radius: var(--radius);
+        font-weight: 700;
+      }
+
+      .skip:focus {
+        left: 1rem;
+        top: 1rem;
+      }
+
+      main {
+        padding-top: var(--rail-h);
+      }
+
+      main:focus {
+        outline: none;
+      }
+    </style>
+  </body>
+</html>

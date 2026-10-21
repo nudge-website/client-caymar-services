@@ -1,0 +1,4 @@
+kind: field
+order: 10
+name: "Was there storm damage?"
+facts: { field: "storm_damage", type: "select", width: "half", options: "Yes|No|Not sure" }

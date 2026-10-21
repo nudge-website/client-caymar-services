@@ -1,0 +1,18 @@
+---
+/**
+ * The home page, section "request" (form-split). The library's CTA close,
+ * which on this site is the real request form at #request. The design is the
+ * shared RequestSection; the words are this page's, in home.yaml.
+ */
+import RequestSection from "../ui/RequestSection.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<RequestSection site={site} s={s} />
