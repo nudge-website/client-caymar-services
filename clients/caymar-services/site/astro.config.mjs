@@ -24,6 +24,7 @@ import icon from "astro-icon";
 // versionable: astro 5 takes @astrojs/vercel ^9, astro 6 takes ^10, astro 7
 // takes ^11. Installing the adapter unpinned resolves to ^11 and the install
 // fails on the peer dependency.
+// site: below is the origin from brief capabilities.domain, written by the deploy stage.
 export default defineConfig({
   site: "https://caymarservices.com",
   output: "static",

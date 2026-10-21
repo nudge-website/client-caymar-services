@@ -1,50 +1,51 @@
-07:09:45 [vite] Re-optimizing dependencies because lockfile has changed
-07:09:45 [content] Syncing content
-07:09:45 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/reviews"
-07:09:45 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/faqs"
-07:09:45 [content] Synced content
-07:09:45 [types] Generated 588ms
-07:09:45 [build] output: "static"
-07:09:45 [build] mode: "static"
-07:09:45 [build] directory: /home/ubuntu/studio-live/clients-src/caymar-services/clients/caymar-services/site/dist/
-07:09:45 [build] adapter: @astrojs/vercel
-07:09:45 [build] Collecting build info...
-07:09:45 [build] ✓ Completed in 632ms.
-07:09:45 [build] Building static entrypoints...
-07:09:47 [WARN] [astro-icon] Failed to load icons from "src/icons": ENOENT: no such file or directory, scandir 'src/icons/'
-07:09:47 [vite] ✓ built in 1.75s
-07:09:47 [build] ✓ Completed in 1.79s.
+09:36:43 [content] Syncing content
+09:36:43 [content] Astro config changed
+09:36:43 [content] Clearing content store
+09:36:43 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/reviews"
+09:36:43 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/faqs"
+09:36:43 [content] Synced content
+09:36:43 [types] Generated 519ms
+09:36:43 [build] output: "static"
+09:36:43 [build] mode: "static"
+09:36:43 [build] directory: /home/ubuntu/studio-live/clients-src/caymar-services/clients/caymar-services/site/dist/
+09:36:43 [build] adapter: @astrojs/vercel
+09:36:43 [build] Collecting build info...
+09:36:43 [build] ✓ Completed in 555ms.
+09:36:43 [build] Building static entrypoints...
+09:36:45 [WARN] [astro-icon] Failed to load icons from "src/icons": ENOENT: no such file or directory, scandir 'src/icons/'
+09:36:45 [vite] ✓ built in 1.73s
+09:36:45 [build] ✓ Completed in 1.77s.
 
  building client (vite) 
-07:09:47 [vite] transforming...
-07:09:47 [vite] ✓ 1 modules transformed.
-07:09:47 [vite] rendering chunks...
-07:09:47 [vite] ✓ built in 17ms
+09:36:45 [vite] transforming...
+09:36:45 [vite] ✓ 1 modules transformed.
+09:36:45 [vite] rendering chunks...
+09:36:45 [vite] ✓ built in 15ms
 
  generating static routes 
-07:09:47 ▶ src/pages/index.astro
-07:09:47   └─ /index.html (+32ms) 
-07:09:47 ▶ src/pages/roof-inspections.astro
-07:09:47   └─ /roof-inspections/index.html (+8ms) 
-07:09:47 ▶ src/pages/storm-damage.astro
-07:09:47   └─ /storm-damage/index.html (+15ms) 
-07:09:47 ✓ Completed in 72ms.
+09:36:45 ▶ src/pages/index.astro
+09:36:45   └─ /index.html (+30ms) 
+09:36:45 ▶ src/pages/roof-inspections.astro
+09:36:45   └─ /roof-inspections/index.html (+7ms) 
+09:36:45 ▶ src/pages/storm-damage.astro
+09:36:45   └─ /storm-damage/index.html (+6ms) 
+09:36:45 ✓ Completed in 61ms.
 
  generating optimized images 
-07:09:47   ▶ /_astro/005.DrRuJwMX_1zgKQ9.webp (reused cache entry) (+2ms) (1/10)
-07:09:47   ▶ /_astro/001.l_HZN7d8_6UbTs.webp (reused cache entry) (+1ms) (2/10)
-07:09:47   ▶ /_astro/005.DrRuJwMX_1VHJEA.webp (reused cache entry) (+0ms) (3/10)
-07:09:47   ▶ /_astro/001.l_HZN7d8_yknGm.webp (reused cache entry) (+0ms) (4/10)
-07:09:47   ▶ /_astro/005.DrRuJwMX_Z1VfT6f.webp (reused cache entry) (+0ms) (5/10)
-07:09:47   ▶ /_astro/001.l_HZN7d8_1E0pFx.webp (reused cache entry) (+0ms) (6/10)
-07:09:47   ▶ /_astro/005.DrRuJwMX_ZKq05c.webp (reused cache entry) (+1ms) (7/10)
-07:09:47   ▶ /_astro/001.l_HZN7d8_2hJ0wj.webp (reused cache entry) (+1ms) (8/10)
-07:09:47   ▶ /_astro/001.l_HZN7d8_Z13ukrP.webp (reused cache entry) (+0ms) (9/10)
-07:09:47   ▶ /_astro/001.l_HZN7d8_1N1f9q.webp (reused cache entry) (+0ms) (10/10)
-07:09:47 ✓ Completed in 4ms.
+09:36:45   ▶ /_astro/005.DrRuJwMX_1zgKQ9.webp (reused cache entry) (+1ms) (1/10)
+09:36:45   ▶ /_astro/001.l_HZN7d8_6UbTs.webp (reused cache entry) (+1ms) (2/10)
+09:36:45   ▶ /_astro/005.DrRuJwMX_1VHJEA.webp (reused cache entry) (+0ms) (3/10)
+09:36:45   ▶ /_astro/001.l_HZN7d8_yknGm.webp (reused cache entry) (+0ms) (4/10)
+09:36:45   ▶ /_astro/005.DrRuJwMX_Z1VfT6f.webp (reused cache entry) (+0ms) (5/10)
+09:36:45   ▶ /_astro/001.l_HZN7d8_1E0pFx.webp (reused cache entry) (+0ms) (6/10)
+09:36:45   ▶ /_astro/005.DrRuJwMX_ZKq05c.webp (reused cache entry) (+0ms) (7/10)
+09:36:45   ▶ /_astro/001.l_HZN7d8_2hJ0wj.webp (reused cache entry) (+0ms) (8/10)
+09:36:45   ▶ /_astro/001.l_HZN7d8_Z13ukrP.webp (reused cache entry) (+1ms) (9/10)
+09:36:45   ▶ /_astro/001.l_HZN7d8_1N1f9q.webp (reused cache entry) (+0ms) (10/10)
+09:36:45 ✓ Completed in 4ms.
 
-07:09:47 [WARN] [@astrojs/sitemap] The Sitemap integration requires the `site` astro.config option. Skipping.
-07:09:47 [@astrojs/vercel] Copying static files to .vercel/output/static
-07:09:47 [build] 3 page(s) built in 2.53s
-07:09:47 [build] Complete!
+09:36:45 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+09:36:45 [@astrojs/vercel] Copying static files to .vercel/output/static
+09:36:45 [build] 3 page(s) built in 2.43s
+09:36:45 [build] Complete!
 
