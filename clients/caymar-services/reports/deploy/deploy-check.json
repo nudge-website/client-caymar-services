@@ -1,0 +1,9 @@
+{
+  "ran": "2026-10-21T07:09:47.898Z",
+  "problems": [
+    "site/astro.config.mjs has no 'site:' URL. The sitemap needs it and every canonical URL derives from it. The deploy stage sets it from capabilities.domain",
+    "brief.md declares form route '/api/request/' but site/src/pages has no file for it",
+    "brief.md declares form route '/api/checklist/' but site/src/pages has no file for it",
+    "no sitemap in the build. @astrojs/sitemap needs site: set, which is why the deploy stage installs it at the same point it sets the domain"
+  ]
+}

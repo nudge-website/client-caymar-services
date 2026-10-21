@@ -1,0 +1,367 @@
+{
+  "slug": "caymar-services",
+  "created": "2026-10-21T07:09:16Z",
+  "credentials": {
+    "vercel": true
+  },
+  "tasks": [
+    {
+      "id": "site-committed",
+      "title": "Commit site/ so there is something to deploy",
+      "owner": "agent",
+      "state": "done",
+      "needs": [],
+      "why": "Vercel builds from git. An untracked site/ exists only on this machine",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "tracked": 72
+      },
+      "evidence": null,
+      "note": "already tracked"
+    },
+    {
+      "id": "adapter",
+      "title": "Install the Vercel adapter at the major that matches Astro",
+      "owner": "agent",
+      "state": "done",
+      "needs": [],
+      "why": "Every client carries it, and astro 5 takes ^9. Unpinned it resolves to ^11 and the install fails",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "adapter": "9.0.5"
+      },
+      "evidence": null,
+      "note": "already right"
+    },
+    {
+      "id": "vercel-json",
+      "title": "Write site/vercel.json",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "site-committed"
+      ],
+      "why": "Three keys allowed and four forbidden, one of which is a proven infinite redirect loop",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "path": "clients/caymar-services/site/vercel.json"
+      },
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "site-url",
+      "title": "Set site: and install the sitemap",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "adapter"
+      ],
+      "why": "The sitemap cannot run without it and every canonical URL derives from it",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "site": "https://caymarservices.com",
+        "sitemap": true,
+        "robots": "public/robots.txt"
+      },
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "build",
+      "title": "Install dependencies and build",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "vercel-json",
+        "site-url"
+      ],
+      "why": "A lockfile that disagrees with package.json passes every local gate and fails on Vercel",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "output": ".vercel/output/static"
+      },
+      "evidence": "reports/deploy/build.log",
+      "note": null
+    },
+    {
+      "id": "deploy-check",
+      "title": "Check the build is deployable",
+      "owner": "agent",
+      "state": "failed",
+      "needs": [
+        "build"
+      ],
+      "why": "Catches a stale domain, a forbidden key and an undeclared server route before Vercel does",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": "reports/deploy/deploy-check.json",
+      "note": "4 problem(s): site/astro.config.mjs has no 'site:' URL. The sitemap needs it and every canonical URL derives from it. The deploy stage sets it from capabilities.domain"
+    },
+    {
+      "id": "vercel-project",
+      "title": "Create the Vercel project",
+      "owner": "agent",
+      "state": "done",
+      "needs": [],
+      "why": "One project per client, rooted at this client's site folder, so one client never rebuilds another",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "project": "caymar-services",
+        "id": "prj_2V6GMDLLIralzi0ZMn9seoyHX2kH",
+        "root": "clients/caymar-services/site",
+        "repo": "nudge-website/client-caymar-services",
+        "url": "https://caymar-services.vercel.app"
+      },
+      "evidence": "reports/deploy/vercel-project.json",
+      "note": null
+    },
+    {
+      "id": "env-vars",
+      "title": "Environment variables (none to set)",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "vercel-project"
+      ],
+      "why": "A PUBLIC_ variable is inlined at build time, so it has to exist before the first build",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "set": []
+      },
+      "evidence": null,
+      "note": "nothing to set, which is the normal case for a static site"
+    },
+    {
+      "id": "protection",
+      "title": "Decide deployment protection, and record it",
+      "owner": "agent",
+      "state": "done",
+      "needs": [
+        "vercel-project"
+      ],
+      "why": "It is on by default and blocks every deployment URL, so a preview link cannot be sent to a client and no external tool can read one",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": {
+        "sso_protection": "off",
+        "why": "so a preview URL can be sent to the client and an external scorer can read it"
+      },
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "staging-deploy",
+      "title": "Put the site up for the client to see",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "vercel-project",
+        "deploy-check",
+        "env-vars",
+        "protection"
+      ],
+      "why": "The client has to see the finished site at a real address before any of it is public",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "deploy-check"
+      ]
+    },
+    {
+      "id": "staging-smoke",
+      "title": "Check the staged routes answer",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "staging-deploy"
+      ],
+      "why": "A client opening a 404 is a worse way to find that out than we are",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "staging-deploy"
+      ]
+    },
+    {
+      "id": "client-approval",
+      "title": "The client has seen the staged site and is happy",
+      "owner": "client",
+      "state": "blocked",
+      "needs": [
+        "staging-smoke"
+      ],
+      "why": "Nothing goes public on our say so. No credential covers a client's opinion, so this is theirs",
+      "steps": [
+        "Send them the staging address from the task above.",
+        "If they ask for changes, say so and the build re-opens: the changes are made, the site is",
+        "checked again and re-staged at a new address. Nothing is promoted in between.",
+        "When they are happy, record that here and the site goes live."
+      ],
+      "expects": "approval",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "staging-smoke"
+      ]
+    },
+    {
+      "id": "production-deploy",
+      "title": "Deploy to production",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "vercel-project",
+        "deploy-check",
+        "env-vars",
+        "client-approval"
+      ],
+      "why": "The first thing that proves the whole chain, and the first thing the public can reach",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "deploy-check",
+        "client-approval"
+      ]
+    },
+    {
+      "id": "smoke",
+      "title": "Check the live routes answer",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "production-deploy"
+      ],
+      "why": "A 200 on every route, and one 308 where a trailing slash is added, is what a correct deploy looks like",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "production-deploy"
+      ]
+    },
+    {
+      "id": "custom-domain",
+      "title": "Attach the custom domain",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "production-deploy"
+      ],
+      "why": "The client's real address, rather than ours",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "production-deploy"
+      ]
+    },
+    {
+      "id": "dns",
+      "title": "Add the DNS records at the registrar",
+      "owner": "client",
+      "state": "blocked",
+      "needs": [
+        "custom-domain"
+      ],
+      "why": "The domain does not resolve to the site until these exist, and only the domain owner can add them",
+      "steps": [
+        "This points caymarservices.com at the new site. The moment it takes effect the old",
+        "site stops being what visitors see, so it happens after the client has signed off.",
+        "",
+        "Add records. Do NOT change the nameservers, and do not accept an offer to transfer",
+        "the domain: those replace the whole zone and the mail records go with it, which takes",
+        "down the client's email. Adding the records below leaves email untouched.",
+        "",
+        "I will paste the exact records here once the domain is attached to the project."
+      ],
+      "expects": "confirm",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "custom-domain"
+      ]
+    },
+    {
+      "id": "check-after",
+      "title": "Re-run the website check on the live site",
+      "owner": "operator",
+      "state": "blocked",
+      "needs": [
+        "smoke"
+      ],
+      "why": "The after score has to come from the same scorer the client was shown, run from outside, on what is actually deployed",
+      "steps": [
+        "Run the website check against the live URL the agent recorded.",
+        "Paste the report URL. The agent ingests it with check.mjs and records both scores."
+      ],
+      "expects": "url",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "smoke"
+      ]
+    },
+    {
+      "id": "deployed-mark",
+      "title": "Record the deployment on the board",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "smoke"
+      ],
+      "why": "The deployed checkpoint is what the board reads as the live link, and it must not disagree with delivery.md",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "smoke"
+      ]
+    }
+  ],
+  "updated": "2026-10-21T07:09:53Z"
+}

@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from "astro/config";
+import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import vercel from "@astrojs/vercel";
 import icon from "astro-icon";
@@ -24,12 +25,14 @@ import icon from "astro-icon";
 // takes ^11. Installing the adapter unpinned resolves to ^11 and the install
 // fails on the peer dependency.
 export default defineConfig({
+  site: "https://caymarservices.com",
   output: "static",
   trailingSlash: "always",
   build: { format: "directory" },
   adapter: vercel(),
   vite: { plugins: [tailwindcss()] },
   integrations: [
+    sitemap(),
     // Phosphor, one family, only the glyphs Caymar Roofing uses.
     icon({
       include: {

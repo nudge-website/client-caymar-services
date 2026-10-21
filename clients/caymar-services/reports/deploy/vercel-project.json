@@ -1,0 +1,119 @@
+{
+  "accountId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
+  "creator": {
+    "type": "user",
+    "user": {
+      "id": "jwm5nw7PfEq6ryplqodeBItp"
+    },
+    "via": null
+  },
+  "alias": [],
+  "autoExposeSystemEnvs": true,
+  "autoAssignCustomDomains": true,
+  "autoAssignCustomDomainsUpdatedBy": "system",
+  "buildCommand": null,
+  "createdAt": 1792566589935,
+  "deploymentExpiration": {
+    "expirationDays": 30,
+    "expirationDaysProduction": 30,
+    "expirationDaysCanceled": 30,
+    "expirationDaysErrored": 30,
+    "deploymentsToKeep": 10
+  },
+  "devCommand": null,
+  "directoryListing": false,
+  "framework": "astro",
+  "gitForkProtection": true,
+  "gitLFS": false,
+  "id": "prj_2V6GMDLLIralzi0ZMn9seoyHX2kH",
+  "installCommand": null,
+  "jobs": {
+    "lint": {
+      "targets": [
+        "production",
+        "preview"
+      ]
+    },
+    "typecheck": {
+      "targets": [
+        "production",
+        "preview"
+      ]
+    }
+  },
+  "lastRollbackTarget": null,
+  "lastAliasRequest": null,
+  "name": "caymar-services",
+  "nodeVersion": "24.x",
+  "outputDirectory": null,
+  "sandbox": {
+    "failoverRegions": [],
+    "region": "iad1"
+  },
+  "productionDeploymentsFastLane": true,
+  "defaultResourceConfig": {
+    "fluid": true,
+    "functionDefaultRegions": [
+      "iad1"
+    ],
+    "functionDefaultTimeout": 300,
+    "functionDefaultMemoryType": "standard",
+    "functionZeroConfigFailover": false,
+    "elasticConcurrencyEnabled": true
+  },
+  "resourceConfig": {
+    "fluid": true,
+    "functionDefaultRegions": [
+      "iad1"
+    ],
+    "elasticConcurrencyEnabled": true,
+    "buildMachineType": "standard",
+    "buildMachineSelection": "elastic",
+    "elasticBuildMachine": {
+      "cores": 4,
+      "memory": 8192,
+      "label": "standard"
+    }
+  },
+  "rootDirectory": "clients/caymar-services/site",
+  "serverlessFunctionRegion": "iad1",
+  "skewProtectionMaxAge": 43200,
+  "sourceFilesOutsideRootDirectory": true,
+  "enableAffectedProjectsDeployments": true,
+  "ssoProtection": {
+    "deploymentType": "all_except_custom_domains"
+  },
+  "updatedAt": 1792566589935,
+  "live": false,
+  "enableExternalRewriteCaching": true,
+  "gitComments": {
+    "onCommit": false,
+    "onPullRequest": true
+  },
+  "gitProviderOptions": {
+    "createDeployments": "disabled",
+    "disableRepositoryDispatchEvents": true
+  },
+  "oidcTokenConfig": {
+    "enabled": true,
+    "issuerMode": "team"
+  },
+  "link": {
+    "type": "github",
+    "repo": "client-caymar-services",
+    "repoId": 1418740015,
+    "org": "nudge-website",
+    "repoOwnerId": 338038352,
+    "gitCredentialId": "cred_5cb91a28cfd5b3f0c0a2f539fbaba58adc6175fc",
+    "productionBranch": "main",
+    "createdAt": 1792566589746,
+    "updatedAt": 1792566589746,
+    "deployHooks": []
+  },
+  "latestDeployments": [],
+  "targets": {},
+  "features": {
+    "webAnalytics": false
+  },
+  "protectedSourcemaps": true
+}
