@@ -1,46 +1,43 @@
 {
-  "commit": "5466ce0e20f7b9b0e08f8062ba05efb410c26d1b",
-  "state": "CANCELED",
+  "commit": "3db7f0aa5511416061ec05f770f3986aac4f22a3",
+  "state": "READY",
   "deployment": {
-    "alias": [
-      "caymar-services-git-main-kushalriqs-projects.vercel.app"
-    ],
-    "aliasAssigned": false,
+    "alias": [],
+    "aliasAssigned": true,
+    "aliasError": null,
     "automaticAliases": [
       "caymar-services-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1792575420441,
-    "buildingAt": 1792575421408,
+    "bootedAt": 1792575444736,
+    "buildingAt": 1792575445656,
     "buildSkipped": false,
-    "canceledAt": 1792575422446,
-    "createdAt": 1792575420441,
+    "createdAt": 1792575444736,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1792575421408,
-      "timeToReady": 1038
+      "startTime": 1792575445656,
+      "timeToReady": 13523
     },
-    "errorLink": "https://vercel.com/docs/platform/projects#ignored-build-step",
     "gitSource": {
       "type": "github",
       "ref": "main",
       "repoId": 1418740015,
-      "sha": "5466ce0e20f7b9b0e08f8062ba05efb410c26d1b"
+      "sha": "3db7f0aa5511416061ec05f770f3986aac4f22a3"
     },
-    "id": "dpl_H8yQZ2jzTiNUuFxhPiBPiNB1RMSP",
-    "initReadyAt": 1792575422446,
+    "id": "dpl_9Q3pZTYe8UdFaV3kLtUCGqrgkJXz",
+    "initReadyAt": 1792575459179,
     "name": "caymar-services",
     "meta": {
-      "githubCommitAuthorName": "scheduler",
+      "githubCommitAuthorName": "Nudge studio server",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "sample: The Caymar Roofing sample (home, storm damage, roof inspections) was alr (studio server, scheduler)",
+      "githubCommitMessage": "deploy: mark the site origin so the staging build is not skipped",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-caymar-services",
-      "githubCommitSha": "5466ce0e20f7b9b0e08f8062ba05efb410c26d1b",
+      "githubCommitSha": "3db7f0aa5511416061ec05f770f3986aac4f22a3",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-caymar-services",
@@ -60,12 +57,13 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1792575422446,
-    "readyState": "CANCELED",
+    "ready": 1792575459179,
+    "readyState": "READY",
+    "readySubstate": "STAGED",
     "regions": [
       "iad1"
     ],
-    "status": "CANCELED",
+    "status": "READY",
     "target": null,
     "team": {
       "id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
@@ -73,7 +71,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "caymar-services-n20pl0n3l-kushalriqs-projects.vercel.app",
+    "url": "caymar-services-353anwhjy-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -91,15 +89,15 @@
     "nodeVersion": "24.x",
     "lambdas": [
       {
-        "id": "bld_27pciwnnx",
-        "createdAt": 1792575418842,
+        "id": "bld_hftg4u2un",
+        "createdAt": 1792575443310,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1792575418842,
+        "readyStateAt": 1792575443310,
         "output": []
       }
     ],
-    "aliasAssignedAt": null,
+    "aliasAssignedAt": 1792575459315,
     "build": {
       "env": [
         "CI",
@@ -242,6 +240,7 @@
     },
     "builds": [],
     "createdIn": "sfo1",
+    "crons": [],
     "env": [
       "CI",
       "VERCEL",
@@ -381,7 +380,7 @@
       "VERCEL_ENCRYPTED_ENV_FILENAME"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/H8yQZ2jzTiNUuFxhPiBPiNB1RMSP",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/9Q3pZTYe8UdFaV3kLtUCGqrgkJXz",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
@@ -438,8 +437,8 @@
     "checks": {
       "deployment-alias": {
         "state": "succeeded",
-        "startedAt": 1792575419936,
-        "completedAt": 1792575420577
+        "startedAt": 1792575444307,
+        "completedAt": 1792575444878
       }
     }
   }

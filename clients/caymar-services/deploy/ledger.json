@@ -171,7 +171,7 @@
       "id": "staging-deploy",
       "title": "Put the site up for the client to see",
       "owner": "agent",
-      "state": "failed",
+      "state": "done",
       "needs": [
         "vercel-project",
         "deploy-check",
@@ -182,15 +182,23 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
+      "value": {
+        "url": "https://caymar-services-staging.vercel.app",
+        "alias": "caymar-services-staging.vercel.app",
+        "deployment": "dpl_9Q3pZTYe8UdFaV3kLtUCGqrgkJXz",
+        "hashed": "https://caymar-services-353anwhjy-kushalriqs-projects.vercel.app",
+        "commit": "3db7f0aa5511416061ec05f770f3986aac4f22a3",
+        "state": "READY",
+        "target": "staging"
+      },
       "evidence": "reports/deploy/staging-deploy.json",
-      "note": "the deployment finished as CANCELED. The build log is on Vercel at https://vercel.com/kushalriqs-projects/caymar-services/H8yQZ2jzTiNUuFxhPiBPiNB1RMSP; paste the error if it is not obvious"
+      "note": null
     },
     {
       "id": "staging-smoke",
       "title": "Check the staged routes answer",
       "owner": "agent",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "staging-deploy"
       ],
@@ -198,18 +206,22 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
-      "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "staging-deploy"
-      ]
+      "value": {
+        "url": "https://caymar-services-staging.vercel.app",
+        "routes": [
+          "/",
+          "/storm-damage/",
+          "/roof-inspections/"
+        ]
+      },
+      "evidence": "reports/deploy/staging-smoke.json",
+      "note": null
     },
     {
       "id": "client-approval",
       "title": "The client has seen the staged site and is happy",
       "owner": "client",
-      "state": "blocked",
+      "state": "ready",
       "needs": [
         "staging-smoke"
       ],
@@ -224,10 +236,7 @@
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "staging-smoke"
-      ]
+      "note": null
     },
     {
       "id": "production-deploy",
@@ -359,5 +368,5 @@
       ]
     }
   ],
-  "updated": "2026-10-21T09:37:04Z"
+  "updated": "2026-10-21T09:37:53Z"
 }

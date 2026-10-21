@@ -1,0 +1,21 @@
+{
+  "url": "https://caymar-services-staging.vercel.app",
+  "ran": "2026-10-21T09:37:53.368Z",
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/storm-damage/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/roof-inspections/",
+      "status": 200,
+      "redirect": null
+    }
+  ]
+}
