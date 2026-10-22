@@ -1,0 +1,26 @@
+{
+  "target": "http://127.0.0.1:4629/roofing/storm-damage/",
+  "consoleErrors": [],
+  "findings": [
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "12/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "mobile-360",
+        "mobile-390"
+      ]
+    },
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "11/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "tablet-768",
+        "laptop-1024",
+        "desktop-1440",
+        "wide-1920"
+      ]
+    }
+  ]
+}

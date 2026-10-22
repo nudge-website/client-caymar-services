@@ -1,7 +1,7 @@
 {
   "slug": "caymar-services",
   "sample": null,
-  "generated": "2026-10-22T09:06:07.348Z",
+  "generated": "2026-10-22T09:20:35.292Z",
   "served": "clients/caymar-services/site/dist",
   "viewports": [
     360,
@@ -69,6 +69,300 @@
       ]
     },
     {
+      "route": "/contact/",
+      "dir": "reports/verify/contact",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (44 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "16/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 44 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "15/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 44 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/roofing/",
+      "dir": "reports/verify/roofing",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (50 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "8/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 50 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "7/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 50 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/financing/",
+      "dir": "reports/verify/financing",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (44 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "14/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 44 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "13/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 44 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/lake-county/",
+      "dir": "reports/verify/lake-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/polk-county/",
+      "dir": "reports/verify/polk-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/roof-repair/",
+      "dir": "reports/verify/roof-repair",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (49 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "14/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 49 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "13/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 49 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/storm-damage/",
+      "dir": "reports/verify/storm-damage",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (51 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 51 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 51 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/terms-of-use/",
+      "dir": "reports/verify/terms-of-use",
+      "high": 0,
+      "medium": 0,
+      "low": 1,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (24 keyboard stops, 0 missing rings, 1 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "1/24 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 24 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/orange-county/",
+      "dir": "reports/verify/orange-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
       "route": "/service-areas/",
       "dir": "reports/verify/service-areas",
       "high": 0,
@@ -99,6 +393,232 @@
             "wide-1920"
           ],
           "reconciled": "dropped to low: real Tab walk over 51 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/flagler-county/",
+      "dir": "reports/verify/flagler-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/osceola-county/",
+      "dir": "reports/verify/osceola-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/privacy-policy/",
+      "dir": "reports/verify/privacy-policy",
+      "high": 0,
+      "medium": 0,
+      "low": 1,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (24 keyboard stops, 0 missing rings, 1 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "1/24 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 24 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/volusia-county/",
+      "dir": "reports/verify/volusia-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/seminole-county/",
+      "dir": "reports/verify/seminole-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/roof-inspections/",
+      "dir": "reports/verify/roof-inspections",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (44 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "14/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 44 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "13/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 44 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/roof-replacement/",
+      "dir": "reports/verify/roof-replacement",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (50 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 50 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 50 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     },
@@ -137,24 +657,342 @@
       ]
     },
     {
-      "route": "/terms-of-use/",
-      "dir": "reports/verify/terms-of-use",
+      "route": "/roofing/storm-damage/",
+      "dir": "reports/verify/roofing-storm-damage",
       "high": 0,
       "medium": 0,
-      "low": 1,
+      "low": 2,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible reconciled (24 keyboard stops, 0 missing rings, 1 finding(s) dropped)",
+      "focusNote": "focus-visible reconciled (51 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
       "findings": [
         {
           "severity": "low",
           "check": "focus-visible",
-          "message": "1/24 sampled interactive elements show no visible focus indicator.",
+          "message": "12/25 sampled interactive elements show no visible focus indicator.",
           "viewports": [
             "mobile-360",
             "mobile-390"
           ],
-          "reconciled": "dropped to low: real Tab walk over 24 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+          "reconciled": "dropped to low: real Tab walk over 51 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 51 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/roofing/roof-inspections/",
+      "dir": "reports/verify/roofing-roof-inspections",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (44 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "14/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 44 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "13/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 44 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/roofing/roof-replacement/",
+      "dir": "reports/verify/roofing-roof-replacement",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (50 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "11/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 50 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 50 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/service-areas/lake-county/",
+      "dir": "reports/verify/service-areas-lake-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/service-areas/polk-county/",
+      "dir": "reports/verify/service-areas-polk-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/service-areas/orange-county/",
+      "dir": "reports/verify/service-areas-orange-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/service-areas/flagler-county/",
+      "dir": "reports/verify/service-areas-flagler-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/service-areas/osceola-county/",
+      "dir": "reports/verify/service-areas-osceola-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/service-areas/volusia-county/",
+      "dir": "reports/verify/service-areas-volusia-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        }
+      ]
+    },
+    {
+      "route": "/service-areas/seminole-county/",
+      "dir": "reports/verify/service-areas-seminole-county",
+      "high": 0,
+      "medium": 0,
+      "low": 2,
+      "consoleErrors": 0,
+      "consoleErrorSamples": [],
+      "focusNote": "focus-visible reconciled (48 keyboard stops, 0 missing rings, 2 finding(s) dropped)",
+      "findings": [
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "10/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "mobile-360",
+            "mobile-390"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
+        },
+        {
+          "severity": "low",
+          "check": "focus-visible",
+          "message": "9/25 sampled interactive elements show no visible focus indicator.",
+          "viewports": [
+            "tablet-768",
+            "laptop-1024",
+            "desktop-1440",
+            "wide-1920"
+          ],
+          "reconciled": "dropped to low: real Tab walk over 48 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
         }
       ]
     }
@@ -163,7 +1001,7 @@
   "totals": {
     "high": 0,
     "medium": 0,
-    "low": 8,
+    "low": 57,
     "consoleErrors": 0
   }
 }
