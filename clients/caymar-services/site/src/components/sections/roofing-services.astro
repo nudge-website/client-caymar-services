@@ -1,0 +1,18 @@
+---
+/**
+ * Roofing, section "services" (ruled-index). The four services, what each
+ * involves and what drives its price, each linking to its page. The home
+ * page's jobs index, page variant. Design: the shared RuledIndex.
+ */
+import RuledIndex from "../ui/RuledIndex.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<RuledIndex site={site} s={s} />

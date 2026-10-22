@@ -7,9 +7,9 @@
  * (the check praised it for having none). The priority towns are still to
  * come from Caymar, and the slot says so.
  *
- * At build each county links to its page at /service-areas/<county>-county/,
- * the paths Google has indexed. The sample has not built those pages, so the
- * names are not links yet.
+ * Each county links to its page at /service-areas/<county>-county/, the paths
+ * Google has indexed (studio-build). The row is the link, so the whole ruled
+ * line is the tap target, with the arrow nudge the jobs index uses.
  */
 import { Icon } from "astro-icon/components";
 import { fact, type Site, type Section } from "../../lib/content";
@@ -29,7 +29,20 @@ const t = (x: string | undefined) => fact(site, x);
       <h2 id="areas-title">{t(s.headline)}</h2>
       <p class="lede">{t(s.lede)}</p>
       <ul class="areas-list">
-        {s.list.map((c) => <li>{t(c)}</li>)}
+        {
+          s.items.map((c) => (
+            <li>
+              {c.href ? (
+                <a href={c.href}>
+                  <span>{t(c.title)}</span>
+                  <Icon name="ph:arrow-right" width="20" height="20" aria-hidden="true" />
+                </a>
+              ) : (
+                <span class="areas-plain">{t(c.title)}</span>
+              )}
+            </li>
+          ))
+        }
       </ul>
       <p class="areas-note">{t(s.note)}</p>
     </div>
@@ -68,12 +81,40 @@ const t = (x: string | undefined) => fact(site, x);
   }
 
   .areas-list li {
-    padding-block: 0.8rem;
     border-bottom: 1px solid var(--color-border);
     font-family: var(--font-head);
     font-size: 1.125rem;
     font-weight: 650;
     color: var(--color-navy);
+  }
+
+  .areas-list a,
+  .areas-plain {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    min-height: 48px;
+    padding-block: 0.4rem;
+    color: var(--color-navy);
+    text-decoration: none;
+  }
+
+  .areas-list a :global(svg) {
+    flex: none;
+    color: var(--color-gold-ink);
+    transition: transform var(--dur-state) var(--ease-out);
+  }
+
+  .areas-list a:hover span {
+    text-decoration: underline;
+    text-decoration-color: var(--color-gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
+  }
+
+  .areas-list a:hover :global(svg) {
+    transform: translateX(4px);
   }
 
   .areas-note {

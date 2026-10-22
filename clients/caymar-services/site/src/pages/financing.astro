@@ -1,0 +1,32 @@
+---
+/**
+ * Financing, at /financing/ (the path Google has indexed). Making the retail
+ * job possible, in the client's own wording and with no rate, term or amount.
+ * From direction.md: head, notice, steps, request.
+ *
+ * Layout families: split head with a frame, navy statement, rhythm line
+ * timeline, form split.
+ *
+ * Each section is its own component under src/components/sections/, and every
+ * word on this page comes from src/content/pages/financing.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import FinHead from "../components/sections/financing-head.astro";
+import FinNotice from "../components/sections/financing-notice.astro";
+import FinSteps from "../components/sections/financing-steps.astro";
+import FinRequest from "../components/sections/financing-request.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "financing"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="financing" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
+  <FinHead site={site} s={s.head} />
+  <FinNotice site={site} s={s.notice} />
+  <FinSteps site={site} s={s.steps} />
+  <FinRequest site={site} s={s.request} />
+</Base>

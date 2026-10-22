@@ -1,0 +1,39 @@
+---
+/**
+ * Roof replacement, served at /roofing/roof-replacement/ (the path Google has
+ * indexed; astro.config.mjs injects it from this file, src/lib/routes.mjs).
+ * The job Caymar wants most, so Ogilvy's long copy: head, steps, materials,
+ * price, paid, questions, request.
+ *
+ * Layout families: split head with a framed photograph, rhythm line timeline,
+ * gapless bento, ruled fact table, segmented switch, accordion, form split.
+ *
+ * Each section is its own component under src/components/sections/, and every
+ * word on this page comes from src/content/pages/roof-replacement.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import ReplHead from "../components/sections/roof-replacement-head.astro";
+import ReplSteps from "../components/sections/roof-replacement-steps.astro";
+import ReplMaterials from "../components/sections/roof-replacement-materials.astro";
+import ReplPrice from "../components/sections/roof-replacement-price.astro";
+import ReplPaid from "../components/sections/roof-replacement-paid.astro";
+import ReplQuestions from "../components/sections/roof-replacement-questions.astro";
+import ReplRequest from "../components/sections/roof-replacement-request.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "roof-replacement"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="roof-replacement" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
+  <ReplHead site={site} s={s.head} />
+  <ReplSteps site={site} s={s.steps} />
+  <ReplMaterials site={site} s={s.materials} />
+  <ReplPrice site={site} s={s.price} />
+  <ReplPaid site={site} s={s.paid} />
+  <ReplQuestions site={site} s={s.questions} />
+  <ReplRequest site={site} s={s.request} />
+</Base>

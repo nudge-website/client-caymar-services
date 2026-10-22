@@ -1,0 +1,107 @@
+---
+/**
+ * Layered frames (layered-frames) for photographs Caymar has not sent yet:
+ * the county pages' finished jobs and the about page's people. The home
+ * page's work section, made shared at build without its lead photograph:
+ * each frame sits off a navy plate, holds the labelled stand in its item
+ * names, and carries its caption below the picture, never on it (a name and
+ * a role for a person, the job and the town for a roof). When the real
+ * photographs arrive they take the stand ins' places in the same frames.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+import StandIn from "./StandIn.astro";
+
+interface Props {
+  site: Site;
+  s: Section;
+  tint?: boolean;
+}
+
+const { site, s, tint = false } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const id = `fr-${s.id}`;
+---
+
+<section class:list={["fr", { "fr-tint": tint }]} aria-labelledby={id} data-placeholder={s.placeholder ? "true" : undefined}>
+  <div class="wrap">
+    <h2 id={id}>{t(s.headline)}</h2>
+    {s.lede && <p class="lede">{t(s.lede)}</p>}
+    <ul class="fr-grid" style={`--n: ${Math.min(s.items.length, 3)}`}>
+      {
+        s.items.map((it) => (
+          <li class="fr-item">
+            <div class="fr-plate">
+              <StandIn site={site} title={t(it.title)} />
+            </div>
+            {it.body && <p class="fr-cap">{t(it.body)}</p>}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .fr {
+    padding-block: var(--section-y);
+  }
+
+  .fr-tint {
+    background: var(--color-muted);
+  }
+
+  .fr .lede {
+    margin-top: var(--space-md);
+  }
+
+  .fr-grid {
+    list-style: none;
+    margin: var(--space-2xl) 0 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-2xl) var(--space-xl);
+  }
+
+  .fr-item {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 2;
+    align-content: start;
+  }
+
+  .fr-plate {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    margin: 0 0.9rem 0.9rem 0;
+  }
+
+  .fr-plate::before {
+    content: "";
+    position: absolute;
+    inset: 0.9rem -0.9rem -0.9rem 0.9rem;
+    z-index: -1;
+    border-radius: var(--radius);
+    background: var(--color-navy);
+  }
+
+  /* A height, never an aspect ratio: with the stand in's own min-height an
+     aspect ratio becomes a minimum width (14rem tall is 18.7rem wide at 4:3),
+     and three frames at 768px pushed the page to 837px (verify measured). */
+  .fr-plate :global(.stand-in) {
+    min-height: 13rem;
+    background-color: var(--color-muted);
+  }
+
+  .fr-cap {
+    margin-top: var(--space-md);
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+  }
+
+  @media (min-width: 700px) {
+    .fr-grid {
+      grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    }
+  }
+</style>

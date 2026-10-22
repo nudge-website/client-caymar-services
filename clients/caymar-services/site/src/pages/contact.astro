@@ -1,0 +1,30 @@
+---
+/**
+ * Contact, at /contact/. Act in under a minute: the form first, then the
+ * phone, email and office, then what happens next. From direction.md:
+ * request, reach, next.
+ *
+ * Layout families: form split (at the top), county split, rhythm line
+ * timeline.
+ *
+ * Each section is its own component under src/components/sections/, and every
+ * word on this page comes from src/content/pages/contact.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import ContactRequest from "../components/sections/contact-request.astro";
+import ContactReach from "../components/sections/contact-reach.astro";
+import ContactNext from "../components/sections/contact-next.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "contact"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="contact" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
+  <ContactRequest site={site} s={s.request} />
+  <ContactReach site={site} s={s.reach} />
+  <ContactNext site={site} s={s.next} />
+</Base>

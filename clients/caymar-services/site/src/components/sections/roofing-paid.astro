@@ -1,0 +1,18 @@
+---
+/**
+ * Roofing, section "paid" (path-band). The three ways a roof gets paid for,
+ * across a navy band, two of them linking on to storm damage and financing.
+ * Design: the shared PathBand.
+ */
+import PathBand from "../ui/PathBand.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<PathBand site={site} s={s} />

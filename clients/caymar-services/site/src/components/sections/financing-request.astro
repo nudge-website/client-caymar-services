@@ -1,0 +1,19 @@
+---
+/**
+ * Financing, section "request" (form-split). The same form as every page,
+ * with Financing already chosen in "How would you like to pay?" (the
+ * section's note), which is the Lender Referral tag the brief asks for.
+ * Design: the shared RequestSection.
+ */
+import RequestSection from "../ui/RequestSection.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<RequestSection site={site} s={s} />

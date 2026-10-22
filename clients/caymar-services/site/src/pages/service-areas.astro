@@ -1,0 +1,30 @@
+---
+/**
+ * Service areas, the county index at /service-areas/ (the path Google has
+ * indexed). From direction.md: head, counties, office, request.
+ *
+ * Layout families: navy type head, county split, ruled fact table, form split.
+ *
+ * Each section is its own component under src/components/sections/, and every
+ * word on this page comes from src/content/pages/service-areas.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import AreasHead from "../components/sections/service-areas-head.astro";
+import AreasCounties from "../components/sections/service-areas-counties.astro";
+import AreasOffice from "../components/sections/service-areas-office.astro";
+import AreasRequest from "../components/sections/service-areas-request.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "service-areas"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="service-areas" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
+  <AreasHead site={site} s={s.head} />
+  <AreasCounties site={site} s={s.counties} />
+  <AreasOffice site={site} s={s.office} />
+  <AreasRequest site={site} s={s.request} />
+</Base>

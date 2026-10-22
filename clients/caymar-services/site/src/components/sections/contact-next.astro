@@ -1,0 +1,18 @@
+---
+/**
+ * Contact, section "next" (rhythm-timeline). What happens after the form is
+ * sent, with the call back time a slot until Caymar commits to it in writing.
+ * Muted ground. Design: the shared Timeline.
+ */
+import Timeline from "../ui/Timeline.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<Timeline site={site} s={s} tint />

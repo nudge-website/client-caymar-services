@@ -1,0 +1,25 @@
+---
+/**
+ * Privacy policy, at /privacy-policy/ (the path Google has indexed). The old
+ * site's wording carried over unchanged (brief must_not_change), in one
+ * reading column with the last updated line at the top.
+ *
+ * Every word on this page comes from src/content/pages/privacy-policy.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import PrivacyIntro from "../components/sections/privacy-policy-intro.astro";
+import PrivacyBody from "../components/sections/privacy-policy-body.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "privacy-policy"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+const rest = page.sections.filter((x) => x.kind === "legal");
+---
+
+<Base page="privacy-policy" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
+  <PrivacyIntro site={site} s={s.intro} />
+  <PrivacyBody site={site} sections={rest} />
+</Base>

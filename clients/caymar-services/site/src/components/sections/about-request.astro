@@ -1,0 +1,17 @@
+---
+/**
+ * About, section "request" (form-split). The close every page ends on, at
+ * #request. Design: the shared RequestSection.
+ */
+import RequestSection from "../ui/RequestSection.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<RequestSection site={site} s={s} />

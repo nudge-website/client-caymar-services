@@ -1,0 +1,37 @@
+---
+/**
+ * Roof repair, served at /roofing/roof-repair/ (the path Google has indexed;
+ * astro.config.mjs injects it from this file, src/lib/routes.mjs). The
+ * replacement page's structure with the honest answer in the middle: head,
+ * steps, honest, price, questions, request.
+ *
+ * Layout families: split head with a framed photograph, rhythm line timeline,
+ * navy statement, ruled fact table, accordion, form split.
+ *
+ * Each section is its own component under src/components/sections/, and every
+ * word on this page comes from src/content/pages/roof-repair.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import RepairHead from "../components/sections/roof-repair-head.astro";
+import RepairSteps from "../components/sections/roof-repair-steps.astro";
+import RepairHonest from "../components/sections/roof-repair-honest.astro";
+import RepairPrice from "../components/sections/roof-repair-price.astro";
+import RepairQuestions from "../components/sections/roof-repair-questions.astro";
+import RepairRequest from "../components/sections/roof-repair-request.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "roof-repair"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="roof-repair" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
+  <RepairHead site={site} s={s.head} />
+  <RepairSteps site={site} s={s.steps} />
+  <RepairHonest site={site} s={s.honest} />
+  <RepairPrice site={site} s={s.price} />
+  <RepairQuestions site={site} s={s.questions} />
+  <RepairRequest site={site} s={s.request} />
+</Base>

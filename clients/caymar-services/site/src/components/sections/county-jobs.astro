@@ -1,0 +1,18 @@
+---
+/**
+ * Every county page's "jobs" (layered-frames): roofs finished in the county,
+ * each a frame off a navy plate with the job and the town below it. Stand
+ * ins until the crew's photographs arrive. Design: the shared Frames.
+ */
+import Frames from "../ui/Frames.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<Frames site={site} s={s} />

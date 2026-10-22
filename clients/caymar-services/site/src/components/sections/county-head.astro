@@ -1,0 +1,23 @@
+---
+/**
+ * Every county page's "head" (split-head): roofing in the county, the action,
+ * the licence, and a frame for a job photographed in that county (a stand in
+ * until one exists). Seminole County, where the office is, also carries the
+ * office block (its section's label and list), as direction.md asks.
+ *
+ * The seven county pages share one component per section (county-*.astro),
+ * because direction.md gives them one spec; each page's words are its own
+ * yaml, so no two read as copies once the towns and jobs arrive.
+ */
+import SplitHead from "../ui/SplitHead.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<SplitHead site={site} s={s} plate="navy" />

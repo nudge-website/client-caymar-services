@@ -1,0 +1,129 @@
+---
+/**
+ * About, section "opening" (off-grid-editorial). Who is behind a company that
+ * is new. A reading column on the left (the h1, the lede, James's own account
+ * once it is written and approved), and on the right a tall frame for James
+ * photographed on a job, set off the grid: it rises above the column's top
+ * line and sits on a gold plate (Off-Grid Editorial Layout, Layered Image
+ * Crop Frames). The primary action and the call link close the column, so a
+ * phone has the action in the first screen as on every other page.
+ *
+ * No previous company, no track record, no founding date: none is approved
+ * for publication (brief constraints). The account is a bracketed slot and
+ * the section is marked as a placeholder until it is.
+ */
+import { Icon } from "astro-icon/components";
+import { fact, action, type Site, type Section } from "../../lib/content";
+import StandIn from "../ui/StandIn.astro";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const main = action(site, "inspection");
+const call = action(site, "call");
+const frame = s.items[0];
+---
+
+<section class="ab" aria-labelledby="ab-title" data-placeholder={s.placeholder ? "true" : undefined}>
+  <div class="wrap ab-inner">
+    <div class="ab-copy">
+      <h1 id="ab-title">{t(s.headline)}</h1>
+      <p class="lede">{t(s.lede)}</p>
+      <div class="ab-body">
+        {s.body.map((p) => <p>{t(p)}</p>)}
+      </div>
+      <div class="ab-actions">
+        <a class="action" href={main.target}>{main.label}</a>
+        <a class="tel-link" href={call.target}>
+          <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+          <span>{call.label}</span>
+        </a>
+      </div>
+    </div>
+    <div class="ab-frame">
+      <StandIn site={site} title={t(frame?.title)} tall />
+    </div>
+  </div>
+</section>
+
+<style>
+  .ab {
+    padding-block: clamp(2rem, 1.2rem + 3.5vw, 5rem) var(--section-y);
+  }
+
+  .ab-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .ab h1 {
+    font-size: var(--text-display-hero);
+    max-width: 16ch;
+  }
+
+  .ab .lede {
+    margin-top: var(--space-md);
+  }
+
+  .ab-body {
+    margin-top: var(--space-xl);
+    padding-left: var(--space-lg);
+    border-left: 2px solid var(--color-gold);
+    display: grid;
+    gap: var(--space-md);
+    max-width: var(--measure);
+  }
+
+  .ab-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm) var(--space-xl);
+    margin-top: var(--space-xl);
+  }
+
+  .ab-actions .tel-link {
+    color: var(--color-navy);
+  }
+
+  .ab-actions .tel-link :global(svg) {
+    color: var(--color-gold-ink);
+  }
+
+  .ab-frame {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    min-height: 20rem;
+    margin: 0.9rem 0.9rem 0 0;
+  }
+
+  .ab-frame::before {
+    content: "";
+    position: absolute;
+    inset: -0.9rem -0.9rem 0.9rem 0.9rem;
+    z-index: -1;
+    border-radius: var(--radius);
+    background: var(--color-gold);
+  }
+
+  @media (min-width: 900px) {
+    .ab-inner {
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      gap: var(--space-3xl);
+      align-items: start;
+    }
+
+    /* off the grid: the frame starts above the column's first line and runs
+       below its last, so the two never share an edge */
+    .ab-frame {
+      min-height: 30rem;
+      margin-top: calc(-1 * var(--space-xl));
+      margin-bottom: calc(-1 * var(--space-2xl));
+    }
+  }
+</style>

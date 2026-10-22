@@ -1,0 +1,18 @@
+---
+/**
+ * Contact, section "request" (form-split, at the top). The action and the
+ * full form first, nothing above it (direction.md), so its headline is the
+ * page's h1. Design: the shared RequestSection, with `first`.
+ */
+import RequestSection from "../ui/RequestSection.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<RequestSection site={site} s={s} first />

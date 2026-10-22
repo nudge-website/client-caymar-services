@@ -1,0 +1,187 @@
+---
+/**
+ * The county split (county-split): the home page's areas, made shared at
+ * build for the service areas index and the contact page's ways to reach us.
+ * A ruled list on the left, each row a link where it has an href (the whole
+ * row is the tap target, with the arrow nudge), with a line under the name;
+ * on the right, the Sanford office on a gold edged card. The section's note
+ * sits under the list.
+ */
+import { Icon } from "astro-icon/components";
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+  office?: boolean;
+  tint?: boolean;
+}
+
+const { site, s, office = true, tint = false } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const id = `cs-${s.id}`;
+---
+
+<section class:list={["cs", { "cs-tint": tint }]} aria-labelledby={id}>
+  <div class:list={["wrap", "cs-inner", { "cs-solo": !office }]}>
+    <div>
+      <h2 id={id}>{t(s.headline)}</h2>
+      {s.lede && <p class="lede">{t(s.lede)}</p>}
+      <ul class="cs-list">
+        {
+          s.items.map((it) => (
+            <li>
+              {it.href ? (
+                <a class="cs-row" href={it.href}>
+                  <span class="cs-text">
+                    <span class="cs-name">{t(it.title)}</span>
+                    {it.body && <span class="cs-body">{t(it.body)}</span>}
+                  </span>
+                  <Icon name="ph:arrow-right" width="20" height="20" aria-hidden="true" />
+                </a>
+              ) : (
+                <div class="cs-row">
+                  <span class="cs-text">
+                    <span class="cs-name">{t(it.title)}</span>
+                    {it.body && <span class="cs-body">{t(it.body)}</span>}
+                  </span>
+                </div>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+      {s.note && <p class="cs-note">{t(s.note)}</p>}
+    </div>
+    {
+      office && (
+        <aside class="cs-office" aria-labelledby={`${id}-office`}>
+          <Icon name="ph:map-pin" width="28" height="28" aria-hidden="true" />
+          <h3 id={`${id}-office`}>{site.name}</h3>
+          <p>{site.address}</p>
+          <p class="cs-houses">{t("{facts.houses}")}</p>
+        </aside>
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .cs {
+    padding-block: var(--section-y);
+  }
+
+  .cs-tint {
+    background: var(--color-muted);
+  }
+
+  .cs-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .cs .lede {
+    margin-top: var(--space-md);
+  }
+
+  .cs-list {
+    list-style: none;
+    margin: var(--space-xl) 0 0;
+    padding: 0;
+    border-top: 2px solid var(--color-navy);
+  }
+
+  .cs-list li {
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .cs-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    min-height: 56px;
+    padding-block: 0.75rem;
+    color: var(--color-navy);
+    text-decoration: none;
+  }
+
+  .cs-text {
+    display: grid;
+    gap: 0.15rem;
+    min-width: 0;
+  }
+
+  .cs-name {
+    font-family: var(--font-head);
+    font-size: 1.125rem;
+    font-weight: 650;
+  }
+
+  .cs-body {
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+    overflow-wrap: anywhere;
+  }
+
+  a.cs-row :global(svg) {
+    flex: none;
+    color: var(--color-gold-ink);
+    transition: transform var(--dur-state) var(--ease-out);
+  }
+
+  a.cs-row:hover .cs-name {
+    text-decoration: underline;
+    text-decoration-color: var(--color-gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
+  }
+
+  a.cs-row:hover :global(svg) {
+    transform: translateX(4px);
+  }
+
+  .cs-note {
+    margin-top: var(--space-lg);
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+    max-width: var(--measure);
+  }
+
+  .cs-office {
+    align-self: start;
+    padding: var(--space-xl);
+    border-radius: var(--radius);
+    background: var(--color-card);
+    border-left: 4px solid var(--color-gold);
+    box-shadow: var(--shadow-frame);
+  }
+
+  .cs-office :global(svg) {
+    color: var(--color-gold-ink);
+  }
+
+  .cs-office h3 {
+    margin-top: var(--space-sm);
+  }
+
+  .cs-office p {
+    margin-top: var(--space-sm);
+  }
+
+  .cs-houses {
+    color: var(--color-muted-foreground);
+    font-size: var(--text-small);
+  }
+
+  @media (min-width: 900px) {
+    .cs-inner {
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+      gap: var(--space-3xl);
+    }
+
+    .cs-solo {
+      grid-template-columns: minmax(0, 52rem);
+    }
+  }
+</style>

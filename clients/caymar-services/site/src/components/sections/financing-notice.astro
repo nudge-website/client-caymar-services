@@ -1,0 +1,19 @@
+---
+/**
+ * Financing, section "notice" (statement). The client's wording, set large
+ * on navy: "This is not a credit application", subject to credit approval,
+ * the lender's secure portal, and the line about what never to enter here
+ * (brief must_not_change). Design: the shared Statement.
+ */
+import Statement from "../ui/Statement.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<Statement site={site} s={s} />

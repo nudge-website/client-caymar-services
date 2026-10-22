@@ -1,0 +1,19 @@
+---
+/**
+ * Financing, section "head" (split-head). Paying over time, the action, the
+ * licence, and a frame for the Smart Home PRO logo from their approved
+ * materials (a stand in until those arrive; brief dependency). No rate, term
+ * or amount anywhere. Design: the shared SplitHead.
+ */
+import SplitHead from "../ui/SplitHead.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<SplitHead site={site} s={s} />

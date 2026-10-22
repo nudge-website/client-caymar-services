@@ -1,0 +1,18 @@
+---
+/**
+ * Roof replacement, section "price" (fact-table). What drives the price, what
+ * the homeowner gets in writing and the warranty, ruled. No figure: none is
+ * published (brief.proof). Design: the shared FactTable.
+ */
+import FactTable from "../ui/FactTable.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<FactTable site={site} s={s} />

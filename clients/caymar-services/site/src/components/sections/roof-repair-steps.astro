@@ -1,0 +1,18 @@
+---
+/**
+ * Roof repair, section "steps" (rhythm-timeline). Finding the leak, the
+ * written price, the repair, unnumbered on the gold ticked rule, on the
+ * muted ground. Design: the shared Timeline.
+ */
+import Timeline from "../ui/Timeline.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<Timeline site={site} s={s} tint />

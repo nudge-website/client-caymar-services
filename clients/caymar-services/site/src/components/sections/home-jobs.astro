@@ -6,9 +6,8 @@
  * cards: the four read top to bottom like a list a careful person would
  * write, and a phone shows them in the same order.
  *
- * Only rows whose page the sample has built carry a link, so nothing points
- * at a page that does not exist yet. Repair and replacement get theirs at
- * build (/roofing/roof-repair/, /roofing/roof-replacement/).
+ * Every row links to its service page at the path Google has indexed
+ * (/roofing/<service>/); a row without an href prints as plain text.
  */
 import { Icon } from "astro-icon/components";
 import { fact, type Site, type Section } from "../../lib/content";

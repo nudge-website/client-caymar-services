@@ -8,9 +8,10 @@
  * Layout families: split head with a framed photograph, gapless bento, ruled
  * fact table, split with a photograph frame, navy statement, form split.
  *
- * Served at /roof-inspections/ in the sample. At build it moves to
- * src/pages/roofing/roof-inspections.astro, the path Google has indexed
- * (brief must_not_change), with nothing else about it changing.
+ * Served at /roofing/roof-inspections/, the path Google has indexed (brief
+ * must_not_change): astro.config.mjs injects it from this file
+ * (src/lib/routes.mjs), and /roof-inspections/, where the sample served it,
+ * 301s there. Nothing else about the page changed at build.
  */
 import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";

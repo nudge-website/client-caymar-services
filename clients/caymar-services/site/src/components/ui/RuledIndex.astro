@@ -1,0 +1,160 @@
+---
+/**
+ * The ruled index (ruled-index): the home page's jobs list, made shared at
+ * build for the roofing hub, the four services on every county page and the
+ * county pages' towns. Rows read top to bottom like a list a careful person
+ * would write: an icon, the job and what it involves, and beside it what
+ * drives the price. A row with an href is a link with the arrow nudge.
+ *
+ * A section with no rows yet (a county's towns, until Caymar sends them)
+ * prints its headline and its bracketed lede under the rule, marked as a
+ * placeholder, so the slot is visible in review and never mistaken for done.
+ */
+import { Icon } from "astro-icon/components";
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+  tint?: boolean;
+}
+
+const { site, s, tint = false } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const id = `ri-${s.id}`;
+---
+
+<section class:list={["ri", { "ri-tint": tint }]} aria-labelledby={id} data-placeholder={s.placeholder ? "true" : undefined}>
+  <div class="wrap">
+    <h2 id={id}>{t(s.headline)}</h2>
+    {s.lede && <p class="lede">{t(s.lede)}</p>}
+    {
+      s.items.length > 0 ? (
+        <ul class="ri-list">
+          {s.items.map((it) => (
+            <li class:list={["ri-row", { "ri-has-price": Boolean(it.label) }]}>
+              {it.icon && <Icon class="ri-icon" name={`ph:${it.icon}`} width="28" height="28" aria-hidden="true" />}
+              <div class="ri-what">
+                <h3>
+                  {it.href ? (
+                    <a href={it.href}>
+                      {t(it.title)}
+                      <Icon name="ph:arrow-right" width="20" height="20" aria-hidden="true" />
+                    </a>
+                  ) : (
+                    t(it.title)
+                  )}
+                </h3>
+                {it.body && <p>{t(it.body)}</p>}
+              </div>
+              {it.label && (
+                <p class="ri-price">
+                  <span class="ri-price-k">{t(s.label)}</span>
+                  <span>{t(it.label)}</span>
+                </p>
+              )}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <div class="ri-empty" />
+      )
+    }
+  </div>
+</section>
+
+<style>
+  .ri {
+    padding-block: var(--section-y);
+  }
+
+  .ri-tint {
+    background: var(--color-muted);
+  }
+
+  .ri h2 {
+    max-width: 22ch;
+  }
+
+  .ri .lede {
+    margin-top: var(--space-md);
+  }
+
+  .ri-list {
+    list-style: none;
+    margin: var(--space-2xl) 0 0;
+    padding: 0;
+    border-top: 2px solid var(--color-navy);
+  }
+
+  .ri-empty {
+    margin-top: var(--space-xl);
+    border-top: 2px solid var(--color-navy);
+  }
+
+  .ri-row {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-sm) var(--space-lg);
+    padding-block: var(--space-xl);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .ri-row :global(.ri-icon) {
+    color: var(--color-gold-ink);
+    margin-top: 0.1rem;
+  }
+
+  .ri-what p {
+    margin-top: 0.4rem;
+    color: var(--color-muted-foreground);
+    max-width: 52ch;
+  }
+
+  .ri-row h3 a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    margin-block: -0.6rem;
+    color: var(--color-navy);
+    text-decoration: underline;
+    text-decoration-color: var(--color-gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
+  }
+
+  .ri-row h3 a :global(svg) {
+    transition: transform var(--dur-state) var(--ease-out);
+  }
+
+  .ri-row h3 a:hover :global(svg) {
+    transform: translateX(4px);
+  }
+
+  .ri-price {
+    grid-column: 2;
+    display: grid;
+    gap: 0.15rem;
+    font-size: var(--text-small);
+  }
+
+  .ri-price-k {
+    font-family: var(--font-head);
+    font-weight: 650;
+    color: var(--color-navy);
+  }
+
+  @media (min-width: 900px) {
+    .ri-has-price {
+      grid-template-columns: auto minmax(0, 1.4fr) minmax(0, 1fr);
+      column-gap: var(--space-2xl);
+    }
+
+    .ri-price {
+      grid-column: 3;
+      padding-left: var(--space-xl);
+      border-left: 1px solid var(--color-border);
+    }
+  }
+</style>

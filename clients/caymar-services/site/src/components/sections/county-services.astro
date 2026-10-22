@@ -1,0 +1,18 @@
+---
+/**
+ * Every county page's "services" (ruled-index): the four services with what
+ * drives each price, linking to their pages. The home page's jobs index.
+ * Design: the shared RuledIndex.
+ */
+import RuledIndex from "../ui/RuledIndex.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<RuledIndex site={site} s={s} />

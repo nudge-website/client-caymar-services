@@ -1,0 +1,15 @@
+{
+  "target": "http://127.0.0.1:4629/",
+  "consoleErrors": [],
+  "findings": [
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "1/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "mobile-360",
+        "mobile-390"
+      ]
+    }
+  ]
+}

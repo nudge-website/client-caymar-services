@@ -1,0 +1,19 @@
+---
+/**
+ * Service areas, section "counties" (county-split). The seven, each row a
+ * link to its county page at /service-areas/<county>-county/, with its towns
+ * under the name once Caymar sends them. The office has its own section
+ * after this one, so no office card here. Design: the shared CountySplit.
+ */
+import CountySplit from "../ui/CountySplit.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<CountySplit site={site} s={s} office={false} tint />

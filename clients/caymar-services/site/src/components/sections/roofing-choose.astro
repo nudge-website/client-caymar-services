@@ -1,0 +1,18 @@
+---
+/**
+ * Roofing, section "choose" (fact-table). The honest comparison: when
+ * nothing, when a repair, when a replacement, when a storm claim. On the
+ * muted ground, between two white sections. Design: the shared FactTable.
+ */
+import FactTable from "../ui/FactTable.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<FactTable site={site} s={s} tint />

@@ -1,0 +1,58 @@
+---
+/**
+ * The navy statement (statement): the roof inspections "honest" block, made
+ * shared at build for the repair page's honest answer and the financing
+ * notice. One sentence set large, a paragraph under it and, for the
+ * financing notice, the small print. Centred, because it is a statement and
+ * not a feature, and the only centred block on any page that carries it.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const id = `st-${s.id}`;
+---
+
+<section class="st on-navy" aria-labelledby={id}>
+  <div class="wrap st-inner">
+    <h2 id={id}>{t(s.headline)}</h2>
+    <p class="lede">{t(s.lede)}</p>
+    {s.fine && <p class="st-fine">{t(s.fine)}</p>}
+  </div>
+</section>
+
+<style>
+  .st {
+    padding-block: var(--section-y);
+    border-top: 6px solid var(--color-gold);
+  }
+
+  .st-inner {
+    text-align: center;
+  }
+
+  .st h2 {
+    font-size: clamp(2rem, 1.4rem + 2.6vw, 3.4rem);
+    max-width: 20ch;
+    margin-inline: auto;
+  }
+
+  .st .lede {
+    margin: var(--space-lg) auto 0;
+    max-width: 52ch;
+  }
+
+  .st-fine {
+    margin: var(--space-xl) auto 0;
+    max-width: 52ch;
+    padding-top: var(--space-md);
+    border-top: 1px solid rgb(255 255 255 / 0.16);
+    font-size: var(--text-small);
+    color: var(--color-navy-soft);
+  }
+</style>

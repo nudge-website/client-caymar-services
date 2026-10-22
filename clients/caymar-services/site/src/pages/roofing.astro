@@ -1,0 +1,33 @@
+---
+/**
+ * Roofing, the services hub at /roofing/ (the path Google has indexed). From
+ * direction.md: head, services, choose, paid, request.
+ *
+ * Layout families: split head with a framed photograph, ruled index, ruled
+ * fact table, navy path band, form split.
+ *
+ * Each section is its own component under src/components/sections/, and every
+ * word on this page comes from src/content/pages/roofing.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import RoofingHead from "../components/sections/roofing-head.astro";
+import RoofingServices from "../components/sections/roofing-services.astro";
+import RoofingChoose from "../components/sections/roofing-choose.astro";
+import RoofingPaid from "../components/sections/roofing-paid.astro";
+import RoofingRequest from "../components/sections/roofing-request.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "roofing"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+---
+
+<Base page="roofing" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
+  <RoofingHead site={site} s={s.head} />
+  <RoofingServices site={site} s={s.services} />
+  <RoofingChoose site={site} s={s.choose} />
+  <RoofingPaid site={site} s={s.paid} />
+  <RoofingRequest site={site} s={s.request} />
+</Base>

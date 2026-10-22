@@ -1,0 +1,25 @@
+---
+/**
+ * Terms of use, at /terms-of-use/ (the path Google has indexed). The old
+ * site's wording carried over unchanged (brief must_not_change), in one
+ * reading column with the last updated line at the top.
+ *
+ * Every word on this page comes from src/content/pages/terms-of-use.yaml.
+ */
+import { getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { fact, byId } from "../lib/content";
+import TermsIntro from "../components/sections/terms-of-use-intro.astro";
+import TermsBody from "../components/sections/terms-of-use-body.astro";
+
+const site = (await getEntry("site", "site"))!.data;
+const page = (await getEntry("pages", "terms-of-use"))!.data;
+const s = byId(page);
+const t = (x: string | undefined) => fact(site, x);
+const rest = page.sections.filter((x) => x.kind === "legal");
+---
+
+<Base page="terms-of-use" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
+  <TermsIntro site={site} s={s.intro} />
+  <TermsBody site={site} sections={rest} />
+</Base>

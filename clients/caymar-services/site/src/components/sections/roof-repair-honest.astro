@@ -1,0 +1,19 @@
+---
+/**
+ * Roof repair, section "honest" (statement). When a repair is the honest
+ * answer and when it is not, set large on navy: the fear the brief names is
+ * being pushed into a replacement nobody needed. Design: the shared
+ * Statement (the inspections page's honest block).
+ */
+import Statement from "../ui/Statement.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<Statement site={site} s={s} />

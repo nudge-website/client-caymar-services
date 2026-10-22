@@ -1,0 +1,20 @@
+---
+/**
+ * Roof replacement, section "paid" (route-switch). The signature move, shared
+ * with the home page (direction.md: "segmented switch (shared)"): insurance,
+ * financing, cash, each with its path with Caymar and its small print. No
+ * JavaScript. Design: the shared RouteSwitch; words: roof-replacement.yaml
+ * and src/content/items/route-*.yaml.
+ */
+import RouteSwitch from "../ui/RouteSwitch.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<RouteSwitch site={site} s={s} />

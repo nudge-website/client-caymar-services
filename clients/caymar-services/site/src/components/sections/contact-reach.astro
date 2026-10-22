@@ -1,0 +1,19 @@
+---
+/**
+ * Contact, section "reach" (county-split). The one roofing number as tap to
+ * call, the email, the office address, in the ruled rows the county index
+ * uses, with the counties and houses only line under them. The office is a
+ * row here, so no office card. Design: the shared CountySplit.
+ */
+import CountySplit from "../ui/CountySplit.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<CountySplit site={site} s={s} office={false} />

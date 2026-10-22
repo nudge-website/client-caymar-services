@@ -28,9 +28,10 @@ import { fact } from "../../lib/content";
 interface Props {
   button: string;
   id?: string;
+  payment?: string; // preselects payment_interest (the financing page: Financing)
 }
 
-const { button, id = "request-form" } = Astro.props;
+const { button, id = "request-form", payment } = Astro.props;
 const site = (await getEntry("site", "site"))!.data;
 const t = (x: string | undefined) => fact(site, x);
 const fields = (await getCollection("items", (i) => i.data.kind === "field"))
@@ -83,7 +84,9 @@ const hidden = [
               <select id={fid} name={name} required={req} aria-describedby={described}>
                 <option value="" />
                 {f.facts.options.split("|").map((o) => (
-                  <option value={o}>{o}</option>
+                  <option value={o} selected={name === "payment_interest" && o === payment}>
+                    {o}
+                  </option>
                 ))}
               </select>
             ) : f.facts.type === "textarea" ? (

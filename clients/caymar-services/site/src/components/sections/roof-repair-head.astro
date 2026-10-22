@@ -1,0 +1,19 @@
+---
+/**
+ * Roof repair, section "head" (split-head). The leak, the action, the
+ * licence, and a frame for a Caymar repair before and after (a stand in until
+ * it is photographed). Navy plate, so it is not mistaken for the
+ * replacement page at a glance. Design: the shared SplitHead.
+ */
+import SplitHead from "../ui/SplitHead.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<SplitHead site={site} s={s} plate="navy" />

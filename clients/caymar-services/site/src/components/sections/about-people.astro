@@ -1,0 +1,19 @@
+---
+/**
+ * About, section "people" (layered-frames). James and the team by name and
+ * role, each in a frame off a navy plate with the name and role below it.
+ * Stand ins until their photographs and approved details arrive. Muted
+ * ground. Design: the shared Frames.
+ */
+import Frames from "../ui/Frames.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<Frames site={site} s={s} tint />

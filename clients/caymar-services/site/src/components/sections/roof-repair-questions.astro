@@ -1,0 +1,17 @@
+---
+/**
+ * Roof repair, section "questions" (accordion). Real questions about a leak
+ * and its repair, native <details>. Design: the shared Accordion.
+ */
+import Accordion from "../ui/Accordion.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<Accordion site={site} s={s} />

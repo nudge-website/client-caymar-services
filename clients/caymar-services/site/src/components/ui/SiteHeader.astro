@@ -120,10 +120,15 @@ const [first, ...rest] = site.name.split(" ");
     border-top: 1px solid var(--color-border);
   }
 
+  /* Five links since build. Under about 400px they are wider than the
+     screen, so the row scrolls sideways (centred when it fits, start
+     aligned when it does not) rather than clipping a label or wrapping it. */
   nav ul {
     display: flex;
-    justify-content: center;
+    justify-content: safe center;
     flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
     gap: 0.15rem;
     list-style: none;
     margin: 0;
@@ -134,7 +139,7 @@ const [first, ...rest] = site.name.split(" ");
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    padding-inline: 0.5rem;
+    padding-inline: 0.4rem;
     color: var(--color-foreground);
     font-size: var(--text-label);
     font-weight: 600;

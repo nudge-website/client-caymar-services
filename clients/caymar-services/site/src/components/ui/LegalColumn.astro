@@ -1,0 +1,119 @@
+---
+/**
+ * The legal reading column, for the privacy policy and the terms of use: one
+ * 65ch column, the wording carried over from the old site unchanged (brief
+ * must_not_change). With `head`, it prints the page's opening section: the
+ * h1, the last updated line, the opening paragraph. Otherwise it prints the
+ * remaining sections, an h2 per heading of the old page in its order, each
+ * with its paragraphs and, where the old page had one, its link.
+ *
+ * No action panel beyond the shared bar and footer (direction.md).
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  head?: Section;
+  sections?: Section[];
+}
+
+const { site, head, sections = [] } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+---
+
+{
+  head ? (
+    <section class="lg lg-head" aria-labelledby="lg-title">
+      <div class="wrap">
+        <div class="lg-col">
+          <h1 id="lg-title">{t(head.headline)}</h1>
+          {head.note && <p class="lg-updated">{t(head.note)}</p>}
+          {head.body.map((p) => (
+            <p class="lede">{t(p)}</p>
+          ))}
+        </div>
+      </div>
+    </section>
+  ) : (
+    <section class="lg lg-body" aria-label={site.name}>
+      <div class="wrap">
+        <div class="lg-col">
+          {sections.map((sec) => (
+            <div class="lg-part">
+              <h2 id={sec.id}>{t(sec.headline)}</h2>
+              {sec.body.map((p) => (
+                <p>{t(p)}</p>
+              ))}
+              {sec.link && (
+                <p>
+                  <a class="lg-link" href={sec.link.href}>
+                    {t(sec.link.label)}
+                  </a>
+                </p>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<style>
+  .lg-head {
+    padding-block: clamp(2rem, 1.2rem + 3.5vw, 4.5rem) var(--space-2xl);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .lg-body {
+    padding-block: var(--space-2xl) var(--section-y);
+  }
+
+  .lg-col {
+    max-width: var(--measure);
+  }
+
+  .lg-head h1 {
+    font-size: var(--text-display-hero);
+  }
+
+  .lg-updated {
+    margin-top: var(--space-sm);
+    font-family: var(--font-head);
+    font-size: var(--text-small);
+    font-weight: 650;
+    color: var(--color-gold-ink);
+  }
+
+  .lg-head .lede {
+    margin-top: var(--space-lg);
+    max-width: none;
+  }
+
+  .lg-part + .lg-part {
+    margin-top: var(--space-2xl);
+  }
+
+  .lg-part h2 {
+    font-size: var(--text-title);
+    padding-top: var(--space-md);
+    border-top: 2px solid var(--color-navy);
+    scroll-margin-top: calc(var(--rail-h) + var(--space-md));
+  }
+
+  .lg-part p {
+    margin-top: var(--space-md);
+  }
+
+  .lg-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--color-navy);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: var(--color-gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.3em;
+  }
+</style>

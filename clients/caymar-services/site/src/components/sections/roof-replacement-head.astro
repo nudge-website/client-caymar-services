@@ -1,0 +1,19 @@
+---
+/**
+ * Roof replacement, section "head" (split-head). The job Caymar wants most:
+ * the job, the action, the licence, and a frame for a finished Caymar
+ * replacement on a gold plate (a stand in until the crew's photographs
+ * arrive; no generated imagery). Design: the shared SplitHead.
+ */
+import SplitHead from "../ui/SplitHead.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<SplitHead site={site} s={s} />

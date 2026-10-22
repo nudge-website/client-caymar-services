@@ -4,6 +4,7 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import vercel from "@astrojs/vercel";
 import icon from "astro-icon";
+import { INDEXED } from "./src/lib/routes.mjs";
 
 // The shared base for every client site. Copied in by
 // `python3 scripts/sample.py scaffold <slug>`, then the sample adds
@@ -24,6 +25,29 @@ import icon from "astro-icon";
 // versionable: astro 5 takes @astrojs/vercel ^9, astro 6 takes ^10, astro 7
 // takes ^11. Installing the adapter unpinned resolves to ^11 and the install
 // fails on the peer dependency.
+// The paths Google has indexed (brief must_not_change): the four service pages
+// under /roofing/ and the seven counties under /service-areas/. The studio's
+// tooling (the gate, lint, patch-check) addresses a page as
+// src/pages/<page>.astro, so each page file stays flat and this injects the
+// indexed path for it from the same file. The flat path it also renders is
+// left out of the sitemap and 301s to the indexed one in vercel.json, so the
+// only address a visitor or a crawler ever reaches is the one already indexed.
+// Every internal link points at the indexed path. The map is src/lib/routes.mjs.
+const FLAT = new Set(Object.keys(INDEXED).map((p) => `/${p}/`));
+
+function indexedPaths() {
+  return {
+    name: "caymar-indexed-paths",
+    hooks: {
+      "astro:config:setup": ({ injectRoute }) => {
+        for (const [page, path] of Object.entries(INDEXED)) {
+          injectRoute({ pattern: path.replace(/\/$/, ""), entrypoint: `./src/pages/${page}.astro` });
+        }
+      },
+    },
+  };
+}
+
 // site: below is the origin from brief capabilities.domain, written by the deploy stage.
 export default defineConfig({
   site: "https://caymarservices.com",
@@ -33,7 +57,8 @@ export default defineConfig({
   adapter: vercel(),
   vite: { plugins: [tailwindcss()] },
   integrations: [
-    sitemap(),
+    indexedPaths(),
+    sitemap({ filter: (url) => !FLAT.has(new URL(url).pathname) }),
     // Phosphor, one family, only the glyphs Caymar Roofing uses.
     icon({
       include: {

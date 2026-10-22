@@ -1,0 +1,19 @@
+---
+/**
+ * Roofing, section "head" (split-head). The services hub at /roofing/: who
+ * the four services are for, the action, the licence, and the one real
+ * aerial photograph of a Caymar roof (001) on a navy plate, its caption
+ * below. Design: the shared SplitHead; words: roofing.yaml.
+ */
+import SplitHead from "../ui/SplitHead.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<SplitHead site={site} s={s} plate="navy" />

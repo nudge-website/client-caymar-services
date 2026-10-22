@@ -1,6 +1,6 @@
 ---
 slug: "caymar-services"
-rendered_from: "64213bf2f851"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "592c8134b4cd"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "inspection", label: "Get a Free Roof Inspection", target: "#request", intent: "request an inspection or estimate", primary: true }
   - { key: "call", label: "Call Caymar Roofing", target: "tel:+14072729966", intent: "speak to someone now", primary: false }
@@ -93,13 +93,13 @@ item: We do the work :: On the date you choose. The job closes with the county's
 headline: Seven Central Florida counties.
 lede: From our office in Sanford, we roof houses across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties.
 label: Our office
-- Orange County
-- Seminole County
-- Osceola County
-- Volusia County
-- Lake County
-- Polk County
-- Flagler County
+item: Orange County
+item: Seminole County
+item: Osceola County
+item: Volusia County
+item: Lake County
+item: Polk County
+item: Flagler County
 note: Towns we work in most: [list to follow from Caymar].
 
 ### Section 8: checklist (signup-band)

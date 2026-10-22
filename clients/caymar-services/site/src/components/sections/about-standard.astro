@@ -1,0 +1,17 @@
+---
+/**
+ * About, section "standard" (fact-table). How Caymar works, stated so a
+ * visitor could hold them to it. Design: the shared FactTable.
+ */
+import FactTable from "../ui/FactTable.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<FactTable site={site} s={s} />

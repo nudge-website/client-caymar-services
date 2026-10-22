@@ -1,0 +1,18 @@
+---
+/**
+ * Terms of use, section "intro" (legal-head): the h1, the last updated line
+ * and the opening paragraph, carried over unchanged. Design: the shared
+ * LegalColumn.
+ */
+import LegalColumn from "../ui/LegalColumn.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<LegalColumn site={site} head={s} />

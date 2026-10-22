@@ -8,9 +8,11 @@
  * Layout families: navy type head, ruled check list, split with a photograph
  * frame, navy path band, accordion, signup band, form split.
  *
- * Served at /storm-damage/ in the sample. At build it moves to
- * src/pages/roofing/storm-damage.astro, the path Google has indexed
- * (brief must_not_change), with nothing else about it changing.
+ * Served at /roofing/storm-damage/, the path Google has indexed (brief
+ * must_not_change): astro.config.mjs injects it from this file
+ * (src/lib/routes.mjs), and /storm-damage/, where the sample served it, 301s
+ * there. The dated storm posts (direction.md section 5) begin with the first
+ * post at launch, so there is no list to print yet.
  */
 import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";

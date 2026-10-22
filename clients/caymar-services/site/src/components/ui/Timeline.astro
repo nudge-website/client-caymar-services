@@ -1,0 +1,110 @@
+---
+/**
+ * The rhythm-line timeline (rhythm-timeline): the home page's process, made
+ * shared at build for the replacement and repair steps, the financing steps
+ * and what happens after a contact request. Steps hang off one vertical rule
+ * with a gold tick at each, unnumbered (taste 9.F). At desktop the headline
+ * block holds still beside the list while it is read.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+  tint?: boolean;
+}
+
+const { site, s, tint = false } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const id = `tl-${s.id}`;
+---
+
+<section class:list={["tl", { "tl-tint": tint }]} aria-labelledby={id}>
+  <div class="wrap tl-inner">
+    <div class="tl-head">
+      <h2 id={id}>{t(s.headline)}</h2>
+      {s.lede && <p class="lede">{t(s.lede)}</p>}
+    </div>
+    <div>
+      <ol class="tl-list">
+        {
+          s.items.map((it) => (
+            <li>
+              <h3>{t(it.title)}</h3>
+              <p>{t(it.body)}</p>
+            </li>
+          ))
+        }
+      </ol>
+      {s.fine && <p class="tl-fine">{t(s.fine)}</p>}
+    </div>
+  </div>
+</section>
+
+<style>
+  .tl {
+    padding-block: var(--section-y);
+  }
+
+  .tl-tint {
+    background: var(--color-muted);
+  }
+
+  .tl-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .tl .lede {
+    margin-top: var(--space-md);
+  }
+
+  .tl-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 var(--space-xl);
+    border-left: 2px solid var(--color-navy);
+    display: grid;
+    gap: var(--space-xl);
+  }
+
+  .tl-list li {
+    position: relative;
+  }
+
+  .tl-list li::before {
+    content: "";
+    position: absolute;
+    left: calc(-1 * var(--space-xl) - 1px);
+    top: 0.6em;
+    width: 1.1rem;
+    height: 4px;
+    background: var(--color-gold);
+  }
+
+  .tl-list p {
+    margin-top: 0.35rem;
+    color: var(--color-muted-foreground);
+    max-width: 54ch;
+  }
+
+  .tl-fine {
+    margin-top: var(--space-xl);
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+    max-width: var(--measure);
+  }
+
+  @media (min-width: 900px) {
+    .tl-inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+      gap: var(--space-3xl);
+      align-items: start;
+    }
+
+    .tl-head {
+      position: sticky;
+      top: calc(var(--rail-h) + var(--space-xl));
+    }
+  }
+</style>

@@ -1,0 +1,18 @@
+---
+/**
+ * Service areas, section "head" (type-head). Seven counties and the action,
+ * type on navy with the map pin: no photograph of seven counties exists that
+ * would not be stock. Design: the shared TypeHead (the storm damage head).
+ */
+import TypeHead from "../ui/TypeHead.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<TypeHead site={site} s={s} icon="map-pin" />

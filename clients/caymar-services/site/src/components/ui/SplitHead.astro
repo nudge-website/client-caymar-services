@@ -1,0 +1,208 @@
+---
+/**
+ * The split head (split-head) every depth page opens with: the h1, one line,
+ * the primary action and the call link, the licence printed the way it is
+ * printed everywhere (the section's note, {facts.licence}), and a photograph
+ * in a frame set off a gold or navy plate (Layered Image Crop Frames). It is
+ * the roof inspections head, built at the sample, made shared at build so the
+ * pages that follow it look like they were always part of it.
+ *
+ * The frame holds the section's image when a real one exists, otherwise the
+ * labelled stand in its first item names (no generated imagery, brief). An
+ * optional office block (the section's label and list) sits under the
+ * licence: the Seminole County page, where the office is, uses it.
+ *
+ * Under 900px the copy comes first so the action is inside the first screen.
+ */
+import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import { fact, action, type Site, type Section } from "../../lib/content";
+import StandIn from "./StandIn.astro";
+
+interface Props {
+  site: Site;
+  s: Section;
+  plate?: "gold" | "navy";
+}
+
+const { site, s, plate = "gold" } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const main = action(site, s.cta ?? "inspection");
+const call = action(site, "call");
+const frame = s.items[0];
+const id = `head-${s.id}`;
+---
+
+<section class="sp" aria-labelledby={id}>
+  <div class="wrap sp-inner">
+    <div class="sp-copy">
+      <h1 id={id}>{t(s.headline)}</h1>
+      <p class="lede">{t(s.lede)}</p>
+      <div class="sp-actions">
+        <a class="action" href={main.target}>{main.label}</a>
+        <a class="tel-link" href={call.target}>
+          <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+          <span>{call.label}</span>
+        </a>
+      </div>
+      {s.note && <p class="sp-licence">{t(s.note)}</p>}
+      {
+        s.label && s.list.length > 0 && (
+          <div class="sp-office">
+            <Icon name="ph:map-pin" width="24" height="24" aria-hidden="true" />
+            <div>
+              <h2 class="sp-office-title">{t(s.label)}</h2>
+              <ul>
+                {s.list.map((li) => (
+                  <li>{t(li)}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        )
+      }
+    </div>
+    <figure class:list={["sp-shot", `sp-${plate}`]}>
+      {
+        s.image ? (
+          <>
+            <div class="sp-frame">
+              <Image src={s.image.src} alt={s.image.alt} widths={[480, 720, 960]} sizes="(min-width: 900px) 45vw, 100vw" loading="eager" />
+            </div>
+            {s.image.caption && <figcaption>{t(s.image.caption)}</figcaption>}
+          </>
+        ) : (
+          <div class="sp-frame sp-stand">
+            <StandIn site={site} title={t(frame?.title)} tall />
+          </div>
+        )
+      }
+    </figure>
+  </div>
+</section>
+
+<style>
+  .sp {
+    padding-block: clamp(2rem, 1.2rem + 3.5vw, 5rem);
+  }
+
+  .sp-inner {
+    display: grid;
+    gap: var(--space-2xl);
+    align-items: center;
+  }
+
+  .sp h1 {
+    font-size: var(--text-display-hero);
+    max-width: 18ch;
+  }
+
+  .sp .lede {
+    margin-top: var(--space-md);
+  }
+
+  .sp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm) var(--space-xl);
+    margin-top: var(--space-xl);
+  }
+
+  .sp-actions .tel-link {
+    color: var(--color-navy);
+  }
+
+  .sp-actions .tel-link :global(svg) {
+    color: var(--color-gold-ink);
+  }
+
+  .sp-licence {
+    margin-top: var(--space-lg);
+    font-family: var(--font-head);
+    font-size: var(--text-small);
+    font-weight: 650;
+    color: var(--color-gold-ink);
+  }
+
+  .sp-office {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-md);
+    margin-top: var(--space-xl);
+    padding: var(--space-lg);
+    max-width: 30rem;
+    border-radius: var(--radius);
+    background: var(--color-card);
+    border-left: 4px solid var(--color-gold);
+  }
+
+  .sp-office :global(svg) {
+    color: var(--color-gold-ink);
+  }
+
+  .sp-office-title {
+    font-size: 1.125rem;
+  }
+
+  .sp-office ul {
+    list-style: none;
+    margin: 0.4rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: 0.2rem;
+    overflow-wrap: anywhere;
+  }
+
+  .sp-shot {
+    margin: 0;
+  }
+
+  .sp-frame {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .sp-frame::before {
+    content: "";
+    position: absolute;
+    inset: -0.9rem 0.9rem 0.9rem -0.9rem;
+    z-index: -1;
+    border-radius: var(--radius);
+    background: var(--color-gold);
+  }
+
+  .sp-navy .sp-frame::before {
+    background: var(--color-navy);
+  }
+
+  .sp-frame :global(img) {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: 55% 40%;
+    border-radius: var(--radius);
+  }
+
+  .sp-stand {
+    display: grid;
+    aspect-ratio: 5 / 4;
+  }
+
+  .sp-shot figcaption {
+    margin-top: var(--space-lg);
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+  }
+
+  @media (min-width: 900px) {
+    .sp-inner {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: var(--space-3xl);
+    }
+
+    .sp-frame :global(img) {
+      aspect-ratio: 5 / 4;
+    }
+  }
+</style>

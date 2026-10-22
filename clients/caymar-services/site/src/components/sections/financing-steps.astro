@@ -1,0 +1,18 @@
+---
+/**
+ * Financing, section "steps" (rhythm-timeline). Tell us, we call, we review,
+ * the lender's secure portal last, with the lender's own small print under
+ * it. Design: the shared Timeline.
+ */
+import Timeline from "../ui/Timeline.astro";
+import type { Site, Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+}
+
+const { site, s } = Astro.props;
+---
+
+<Timeline site={site} s={s} />

@@ -1,0 +1,106 @@
+---
+/**
+ * The ruled fact table (fact-table): the roof inspections terms, made shared
+ * at build for what drives the price, the honest comparison, the office and
+ * the standard the about page sets. A definition list under the headline,
+ * ruled, with bracketed slots left visible where Caymar has not said yet,
+ * and an optional lede above and small print below.
+ */
+import { fact, type Site, type Section } from "../../lib/content";
+
+interface Props {
+  site: Site;
+  s: Section;
+  tint?: boolean;
+}
+
+const { site, s, tint = false } = Astro.props;
+const t = (x: string | undefined) => fact(site, x);
+const id = `ft-${s.id}`;
+---
+
+<section class:list={["ft", { "ft-tint": tint }]} aria-labelledby={id}>
+  <div class="wrap ft-inner">
+    <div class="ft-head">
+      <h2 id={id}>{t(s.headline)}</h2>
+      {s.lede && <p class="lede">{t(s.lede)}</p>}
+    </div>
+    <div>
+      <dl class="ft-list">
+        {
+          s.items.map((it) => (
+            <div class="ft-row">
+              <dt>{t(it.title)}</dt>
+              <dd>{t(it.body)}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      {s.fine && <p class="ft-fine">{t(s.fine)}</p>}
+    </div>
+  </div>
+</section>
+
+<style>
+  .ft {
+    padding-block: var(--section-y);
+  }
+
+  .ft-tint {
+    background: var(--color-muted);
+  }
+
+  .ft-inner {
+    display: grid;
+    gap: var(--space-2xl);
+  }
+
+  .ft .lede {
+    margin-top: var(--space-md);
+  }
+
+  .ft-list {
+    margin: 0;
+    border-top: 2px solid var(--color-navy);
+  }
+
+  .ft-row {
+    display: grid;
+    gap: 0.25rem;
+    padding-block: var(--space-md);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  dt {
+    font-family: var(--font-head);
+    font-weight: 650;
+    color: var(--color-navy);
+  }
+
+  dd {
+    margin: 0;
+    color: var(--color-foreground);
+    overflow-wrap: anywhere;
+  }
+
+  .ft-fine {
+    margin-top: var(--space-lg);
+    font-size: var(--text-small);
+    color: var(--color-muted-foreground);
+    max-width: var(--measure);
+  }
+
+  @media (min-width: 700px) {
+    .ft-row {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+      gap: var(--space-xl);
+    }
+  }
+
+  @media (min-width: 1000px) {
+    .ft-inner {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+      gap: var(--space-3xl);
+    }
+  }
+</style>

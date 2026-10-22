@@ -1,0 +1,10 @@
+{
+  "target": "caymar-services",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "info": 0
+  },
+  "strict": false,
+  "findings": []
+}

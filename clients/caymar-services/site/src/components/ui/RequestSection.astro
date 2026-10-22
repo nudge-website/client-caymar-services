@@ -5,6 +5,11 @@
  * Anchored at #request, the target of the primary action everywhere. Each
  * page's own section file (<page>-request.astro) passes its words in, so the
  * words stay per page and the design stays in one place.
+ *
+ * Two options a page may set (studio-build): `first`, for the contact page,
+ * where the form is the first thing on the page and its headline is the h1;
+ * and the section's `note`, which preselects that answer in "How would you
+ * like to pay?" (the financing page sets Financing, the Lender Referral tag).
  */
 import { Icon } from "astro-icon/components";
 import { fact, action, type Site, type Section } from "../../lib/content";
@@ -13,9 +18,11 @@ import RequestForm from "./RequestForm.astro";
 interface Props {
   site: Site;
   s: Section;
+  first?: boolean;
 }
 
-const { site, s } = Astro.props;
+const { site, s, first = false } = Astro.props;
+const Title = first ? "h1" : "h2";
 const t = (x: string | undefined) => fact(site, x);
 const main = action(site, s.cta ?? "inspection");
 const call = action(site, "call");
@@ -25,7 +32,7 @@ const tel = site.phone;
 <section class="close" id="request" aria-labelledby="request-title">
   <div class="close-inner">
     <div class="close-side on-navy">
-      <h2 id="request-title">{t(s.headline)}</h2>
+      <Title id="request-title" class:list={["close-title", { "close-first": first }]}>{t(s.headline)}</Title>
       <p class="lede">{t(s.lede)}</p>
       <h3 class="close-label">{t(s.label)}</h3>
       <ol class="close-next">
@@ -44,7 +51,7 @@ const tel = site.phone;
       </a>
     </div>
     <div class="close-form">
-      <RequestForm button={main.label} />
+      <RequestForm button={main.label} payment={s.note} />
     </div>
   </div>
 </section>
@@ -66,6 +73,14 @@ const tel = site.phone;
   .close-side {
     padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
     border-radius: var(--radius) var(--radius) 0 0;
+  }
+
+  .close-title {
+    font-size: var(--text-display);
+  }
+
+  .close-first {
+    font-size: var(--text-display-hero);
   }
 
   .close-side .lede {

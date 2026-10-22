@@ -3,9 +3,8 @@
 # never a guess. See src/content.config.ts for every field.
 #
 # Words written at the sample (studio-sample, 2026-10-21), settled by
-# studio-copy on 2026-10-22. The nav and footer links still point at the
-# sample's routes, because the new pages have no route until build makes them
-# (a link to them now would be a dead link in the standing front end).
+# studio-copy on 2026-10-22. The nav and footer reach every page since
+# studio-build, 2026-10-22.
 name: "Caymar Roofing"
 place: "Central Florida"
 tagline: "Roof replacement and repair across seven Central Florida counties."
@@ -18,19 +17,31 @@ actions:
   - { key: inspection, label: "Get a Free Roof Inspection", target: "#request", intent: "request an inspection or estimate", primary: true }
   - { key: call, label: "Call Caymar Roofing", target: "tel:+14072729966", intent: "speak to someone now" }
   - { key: checklist, label: "Get the Storm-Damage Checklist", target: "#checklist", intent: "stay in touch before they are ready" }
-# The sample's bar points only at what the sample has built. At build it
-# becomes Roofing, Storm damage, Financing, Service areas, About.
+# The bar, as the sample's note said it would become at build: Roofing,
+# Storm damage, Financing, Service areas, About. Every href is the path Google
+# has indexed (brief must_not_change). Contact is in the footer: the primary
+# action already reaches the form on every page.
 nav:
-  - { href: "/roof-inspections/", label: "Free inspection", key: "roof-inspections" }
-  - { href: "/storm-damage/", label: "Storm damage", key: "storm-damage" }
-  - { href: "/#paid", label: "Who pays", key: "paid" }
-  - { href: "/#areas", label: "Areas", key: "areas" }
+  - { href: "/roofing/", label: "Roofing", key: "roofing" }
+  - { href: "/roofing/storm-damage/", label: "Storm damage", key: "storm-damage" }
+  - { href: "/financing/", label: "Financing", key: "financing" }
+  - { href: "/service-areas/", label: "Service areas", key: "service-areas" }
+  - { href: "/about/", label: "About", key: "about" }
 footer:
   line: "Roof replacement, repair, inspections and storm damage for owner-occupied houses in Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties."
   pages:
     - { href: "/", label: "Home", key: "home" }
-    - { href: "/roof-inspections/", label: "Free roof inspections", key: "roof-inspections" }
-    - { href: "/storm-damage/", label: "Storm damage", key: "storm-damage" }
+    - { href: "/roofing/", label: "Roofing", key: "roofing" }
+    - { href: "/roofing/roof-replacement/", label: "Roof replacement", key: "roof-replacement" }
+    - { href: "/roofing/roof-repair/", label: "Roof repair", key: "roof-repair" }
+    - { href: "/roofing/roof-inspections/", label: "Free roof inspections", key: "roof-inspections" }
+    - { href: "/roofing/storm-damage/", label: "Storm damage", key: "storm-damage" }
+    - { href: "/service-areas/", label: "Service areas", key: "service-areas" }
+    - { href: "/financing/", label: "Financing", key: "financing" }
+    - { href: "/about/", label: "About", key: "about" }
+    - { href: "/contact/", label: "Contact", key: "contact" }
+    - { href: "/privacy-policy/", label: "Privacy policy", key: "privacy-policy" }
+    - { href: "/terms-of-use/", label: "Terms of use", key: "terms-of-use" }
   fine: "Caymar Roofing is a division of Caymar Inc."
   signup:
     heading: "Not ready to book yet?"
