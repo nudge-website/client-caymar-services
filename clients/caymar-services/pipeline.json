@@ -2,15 +2,15 @@
   "client": "Caymar Services",
   "slug": "caymar-services",
   "created": "2026-10-14",
-  "current": "sample",
+  "current": "copy",
   "stages": {
     "start": {
       "status": "done",
       "completed": "2026-10-21T06:48:43"
     },
     "sample": {
-      "status": "pending",
-      "completed": null
+      "status": "done",
+      "completed": "2026-10-22T08:43:54"
     },
     "copy": {
       "status": "pending",
@@ -41,5 +41,5 @@
       "completed": null
     }
   },
-  "updated": "2026-10-21T06:48:43"
+  "updated": "2026-10-22T08:43:54"
 }
