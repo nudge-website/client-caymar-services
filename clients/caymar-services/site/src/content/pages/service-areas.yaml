@@ -1,0 +1,63 @@
+# Service areas: the county index at the indexed /service-areas path.
+# studio-copy, 2026-10-22. The seven counties are in brief.proof; the towns
+# are not yet, so each county carries a slot until Caymar sends them.
+title: "Roofing Service Areas in Central Florida | Caymar Roofing"
+description: "Caymar Roofing works on houses across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. Find your county and book a free inspection."
+nav_key: service-areas
+sections:
+  - id: head
+    kind: type-head
+    headline: "Seven Central Florida counties, one Sanford office."
+    lede: "We replace and repair roofs on houses across {facts.counties} counties."
+    cta: inspection
+
+  - id: counties
+    kind: county-split
+    headline: "Find your county."
+    lede: "Each county page lists the towns we work in and the roofs we have finished there."
+    items:
+      - title: "Orange County"
+        href: "/service-areas/orange-county/"
+        body: "[towns to follow from Caymar]"
+      - title: "Seminole County"
+        href: "/service-areas/seminole-county/"
+        body: "Home of our Sanford office. [towns to follow from Caymar]"
+      - title: "Osceola County"
+        href: "/service-areas/osceola-county/"
+        body: "[towns to follow from Caymar]"
+      - title: "Volusia County"
+        href: "/service-areas/volusia-county/"
+        body: "[towns to follow from Caymar]"
+      - title: "Lake County"
+        href: "/service-areas/lake-county/"
+        body: "[towns to follow from Caymar]"
+      - title: "Polk County"
+        href: "/service-areas/polk-county/"
+        body: "[towns to follow from Caymar]"
+      - title: "Flagler County"
+        href: "/service-areas/flagler-county/"
+        body: "[towns to follow from Caymar]"
+
+  - id: office
+    kind: fact-table
+    headline: "Who we work for."
+    items:
+      - title: "Our office"
+        body: "{site.address}"
+      - title: "Phone"
+        body: "{site.phone}"
+      - title: "Houses only"
+        body: "{facts.houses}"
+      - title: "Licence"
+        body: "{facts.licence}"
+
+  - id: request
+    kind: form-split
+    headline: "Tell us where the roof is."
+    lede: "First name and phone are all we need. Your city and ZIP tell us which crew to send."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We agree a time for the free inspection when you are home."
+      - "You get a written answer, and nothing is booked until you say so."
+    cta: inspection

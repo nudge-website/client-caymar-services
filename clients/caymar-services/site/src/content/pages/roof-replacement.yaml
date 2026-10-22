@@ -1,0 +1,108 @@
+# Roof replacement: the job Caymar wants most (the call: "prefers full
+# replacements over repairs"). studio-copy, 2026-10-22. A depth page, so
+# Ogilvy's long copy: what happens, how long, what drives the price, what is
+# in writing, the warranty. Durations, materials and the warranty wording are
+# Caymar's to supply, so each is a bracketed slot.
+title: "Roof Replacement in Central Florida | Caymar Roofing"
+description: "A full roof replacement from a licensed, insured Florida contractor: the work step by step, what drives the price and what you get in writing."
+nav_key: roofing
+sections:
+  - id: head
+    kind: split-head
+    headline: "A new roof, with every step in writing first."
+    lede: "Tear off to final county inspection, from a licensed and insured Florida contractor, with a {facts.warranty}."
+    cta: inspection
+    note: "{facts.licence}"
+    items:
+      - title: "A finished Caymar roof replacement, photographed"
+        placeholder: true
+
+  - id: steps
+    kind: rhythm-timeline
+    headline: "What happens, from inspection to final sign off."
+    lede: "Most of the waiting is paperwork. The roof itself goes quickly once the permit is in. [typical time on the roof to be confirmed by Caymar]"
+    items:
+      - title: "Free inspection"
+        body: "We go over every slope and into the attic where we can reach it, and photograph what we find."
+      - title: "Written proposal"
+        body: "The scope, the material, the colour, the price and how it gets paid. Nothing starts until you agree it."
+      - title: "Permit"
+        body: "We apply for the building permit your county requires. A roof replacement in Florida needs one."
+      - title: "Materials delivered"
+        body: "Delivered close to the start date, so nothing sits on your driveway longer than it has to."
+      - title: "Tear off"
+        body: "The old covering comes off down to the decking. Any soft or rotten decking is shown to you before it is replaced."
+      - title: "New roof"
+        body: "Underlayment, flashing, vents and the new covering, installed to the Florida Building Code."
+      - title: "Clean up"
+        body: "Old material hauled away and the yard swept for nails before we leave."
+      - title: "Final inspection"
+        body: "The county inspects the finished roof and closes the permit. Your {facts.warranty} starts here."
+
+  - id: materials
+    kind: bento
+    headline: "The materials we install."
+    lede: "[the roof types and manufacturers Caymar installs, to follow from Caymar]"
+    placeholder: true
+    items:
+      - title: "Shingle"
+        body: "[to be confirmed by Caymar]"
+        placeholder: true
+      - title: "Tile"
+        body: "[to be confirmed by Caymar]"
+        placeholder: true
+      - title: "Metal"
+        body: "[to be confirmed by Caymar]"
+        placeholder: true
+
+  - id: price
+    kind: fact-table
+    headline: "What drives the price, and what you get in writing."
+    lede: "No two roofs cost the same. These are the things that move the number, and every one of them is on your proposal."
+    items:
+      - title: "The size of the roof"
+        body: "Measured on the inspection, slope by slope."
+      - title: "The pitch"
+        body: "A steep roof takes longer and needs more safety equipment than a shallow one."
+      - title: "What comes off"
+        body: "One old layer or two, and whether the old covering is shingle, tile or metal."
+      - title: "The decking"
+        body: "Soft or rotten boards found at tear off are replaced. The proposal says how that is priced before we start."
+      - title: "The material you choose"
+        body: "Shingle, tile and metal differ in price and in how long they last."
+      - title: "In writing, before work starts"
+        body: "The scope, the material and colour, the price, the payment route and the start date."
+      - title: "The warranty"
+        body: "{facts.warranty}. {facts.warranty_wording}"
+
+  - id: paid
+    kind: route-switch
+    headline: "Three ways a roof gets paid for."
+    lede: "The free inspection tells you which is yours. Choose one to see how it goes with us."
+    label: "How it gets paid"
+
+  - id: questions
+    kind: accordion
+    headline: "Questions about replacing a roof."
+    items:
+      - title: "How do I know it needs replacing and not repairing?"
+        body: "The inspection shows you. If the damage is in one area and the rest of the roof is sound, a repair is the honest answer and we will say so."
+      - title: "Do I need to be home while the work is done?"
+        body: "No, but someone needs to be reachable, and cars should be out of the garage and driveway on tear off day. [to be confirmed by Caymar]"
+      - title: "Can insurance pay for a new roof?"
+        body: "If a storm caused the damage and your policy covers it, it may. Your insurer decides. We give you the photographs and findings to file with."
+      - title: "Can I pay over time?"
+        body: "Financing is available through {facts.lender}, subject to credit approval. Choose Financing on the form. This is not a credit application."
+      - title: "Do you replace roofs on mobile homes?"
+        body: "{facts.houses}"
+
+  - id: request
+    kind: form-split
+    headline: "Start with the free inspection."
+    lede: "First name and phone are all we need. Tell us how old the roof is if you know."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We inspect the roof, free, and photograph what we find."
+      - "You get a written proposal, and nothing is booked until you say so."
+    cta: inspection

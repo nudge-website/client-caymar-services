@@ -2,8 +2,10 @@
 # brief.proof, and anything the client has not supplied is a bracketed slot,
 # never a guess. See src/content.config.ts for every field.
 #
-# Draft words for the sample (studio-sample, 2026-10-21). studio-copy settles
-# them after the client signs the design off.
+# Words written at the sample (studio-sample, 2026-10-21), settled by
+# studio-copy on 2026-10-22. The nav and footer links still point at the
+# sample's routes, because the new pages have no route until build makes them
+# (a link to them now would be a dead link in the standing front end).
 name: "Caymar Roofing"
 place: "Central Florida"
 tagline: "Roof replacement and repair across seven Central Florida counties."

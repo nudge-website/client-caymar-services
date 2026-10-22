@@ -1,0 +1,51 @@
+# Financing: making the retail job possible. studio-copy, 2026-10-22.
+# The client's wording is kept (brief must_not_change): "This is not a credit
+# application", "subject to credit approval", the application completed on the
+# lender's secure portal. No rates, terms or payment amounts anywhere (brief
+# constraints). Financing interest goes through the one request form, with
+# Financing chosen in "How would you like to pay?", tagged Lender Referral.
+title: "Roof Financing in Central Florida | Caymar Roofing"
+description: "Pay for a new roof over time through Smart Home PRO, subject to credit approval. Tell us about the roof first; this is not a credit application."
+nav_key: financing
+sections:
+  - id: head
+    kind: split-head
+    headline: "A new roof now, paid for over time."
+    lede: "Financing for Caymar roofing work is available through {facts.lender}, subject to credit approval."
+    cta: inspection
+    note: "{facts.licence}"
+    items:
+      - title: "The Smart Home PRO logo, from their approved materials"
+        placeholder: true
+
+  - id: notice
+    kind: statement
+    headline: "This is not a credit application."
+    lede: "Telling us you are interested in financing only starts a conversation. If financing suits you, the actual credit application is completed later, on the lender's secure portal. Financing is subject to credit approval."
+    fine: "Do not enter Social Security numbers, dates of birth, income, bank or card details on this website."
+
+  - id: steps
+    kind: rhythm-timeline
+    headline: "Four steps, and the credit application is the last."
+    items:
+      - title: "Tell us about the roof"
+        body: "Fill in the form below and choose Financing under how you would like to pay. Name and phone are enough."
+      - title: "We call you"
+        body: "Caymar Solution Services, our call centre, calls you back in your preferred language and books the free inspection."
+      - title: "We review the options"
+        body: "Once we know what the roof needs and what it costs, we talk through the financing step with you."
+      - title: "The lender's secure portal"
+        body: "If it suits you, we send you to {facts.lender}'s secure portal to complete the credit application. We start the work once you are approved."
+    fine: "Availability, terms and approval are decided by the lender, not by Caymar."
+
+  - id: request
+    kind: form-split
+    headline: "Tell us about the roof you want to finance."
+    lede: "Financing is already chosen below. First name and phone are all we need."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We inspect the roof, free, and give you a written proposal and price."
+      - "We talk through financing, and only then does any credit application happen, on the lender's secure portal."
+    note: "Financing"
+    cta: inspection

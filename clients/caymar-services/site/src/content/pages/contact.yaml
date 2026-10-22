@@ -1,0 +1,45 @@
+# Contact: act in under a minute. studio-copy, 2026-10-22. The form first,
+# nothing above it (direction.md), then the one roofing number as tap to call,
+# the address and the email, then what happens next. The call back time is a
+# slot until Caymar commits to it in writing (brief.proof).
+title: "Contact Caymar Roofing | Free Roof Inspection, Sanford FL"
+description: "Request a free roof inspection or call Caymar Roofing on 407-272-9966. Office at 1290 Tropic Park Dr, Sanford, serving seven Central Florida counties."
+nav_key: contact
+sections:
+  - id: request
+    kind: form-split
+    headline: "Get a free roof inspection."
+    lede: "First name and phone are all we need. Everything else helps us arrive prepared."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We agree a time for the free inspection when you are home."
+      - "You get a written answer, and nothing is booked until you say so."
+    cta: inspection
+
+  - id: reach
+    kind: county-split
+    headline: "Or reach us directly."
+    items:
+      - title: "Phone"
+        body: "{site.phone}"
+        href: "tel:+14072729966"
+      - title: "Email"
+        body: "{site.email}"
+        href: "mailto:contact@caymarservices.com"
+      - title: "Office"
+        body: "{site.address}"
+    note: "We roof houses across {facts.counties} counties. {facts.houses}"
+
+  - id: next
+    kind: rhythm-timeline
+    headline: "What happens after you send it."
+    items:
+      - title: "Your request reaches our call centre"
+        body: "It goes to Caymar Solution Services, our own call centre, with everything you told us."
+      - title: "We call you back"
+        body: "At the time you chose, in your preferred language. {facts.callback}"
+      - title: "We inspect, free"
+        body: "On the roof and in the attic where we can reach it, with photographs."
+      - title: "You get it in writing"
+        body: "What the roof needs, what it costs and how it gets paid. Then you decide."

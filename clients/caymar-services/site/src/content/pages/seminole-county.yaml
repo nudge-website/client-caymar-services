@@ -1,0 +1,76 @@
+# Seminole County: a county page at /service-areas/seminole-county/.
+# studio-copy, 2026-10-22. The county template, and the office county: the
+# office block joins the head (direction.md), so the head carries the address
+# and the phone. Towns and local jobs are Caymar's to send.
+title: "Roofing in Seminole County, FL | Caymar Roofing"
+description: "Roof replacement, repair, free inspections and storm damage for Seminole County houses, from our office in Sanford. Licensed and insured."
+nav_key: service-areas
+sections:
+  - id: head
+    kind: split-head
+    headline: "Roofing for Seminole County, from our office in Sanford."
+    lede: "Our office is in Sanford, so a Seminole County roof is never far from the people who look after it."
+    cta: inspection
+    note: "{facts.licence}"
+    label: "Our office"
+    list:
+      - "{site.address}"
+      - "{site.phone}"
+      - "{site.email}"
+    items:
+      - title: "A roof Caymar finished in Seminole County, photographed"
+        placeholder: true
+
+  - id: towns
+    kind: ruled-index
+    headline: "Where we work in Seminole County."
+    lede: "[the towns and neighbourhoods Caymar works in most, to follow from Caymar]"
+    placeholder: true
+
+  - id: jobs
+    kind: layered-frames
+    headline: "Roofs we have finished in Seminole County."
+    lede: "Each one photographed on the job, with the town it is in."
+    placeholder: true
+    items:
+      - title: "A finished Seminole County roof, with its town"
+        placeholder: true
+      - title: "Another Seminole County job, as it is finished"
+        placeholder: true
+
+  - id: services
+    kind: ruled-index
+    headline: "What we do for Seminole County houses."
+    label: "What drives the price"
+    items:
+      - title: "Roof replacement"
+        body: "Tear off to the county's final inspection, with a {facts.warranty}."
+        label: "The size and pitch of the roof, and the material you choose."
+        href: "/roofing/roof-replacement/"
+        icon: "house-line"
+      - title: "Roof repair"
+        body: "We find where the water gets in, then fix that and only that."
+        label: "The size of the damaged area and the roofing material."
+        href: "/roofing/roof-repair/"
+        icon: "drop"
+      - title: "Roof inspections"
+        body: "Free, photographed, with a written answer you keep."
+        label: "Nothing. The inspection is free."
+        href: "/roofing/roof-inspections/"
+        icon: "magnifying-glass"
+      - title: "Storm damage"
+        body: "The damage documented for your insurance claim before anything is touched."
+        label: "How much of the roof was hit, and what your policy covers."
+        href: "/roofing/storm-damage/"
+        icon: "cloud-lightning"
+
+  - id: request
+    kind: form-split
+    headline: "Book a free inspection in Seminole County."
+    lede: "First name and phone are all we need. Your city and ZIP help us plan the visit."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We agree a time for the free inspection when you are home."
+      - "You get a written answer, and nothing is booked until you say so."
+    cta: inspection

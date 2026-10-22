@@ -1,0 +1,80 @@
+# Roof repair: the leak before it becomes a replacement. studio-copy,
+# 2026-10-22. The replacement page's structure with the honest answer in the
+# middle (direction.md). Long copy, facts first.
+title: "Roof Repair in Central Florida | Caymar Roofing"
+description: "Roof leak or damaged section? We find where the water gets in, repair that and tell you honestly when a repair is the right answer. Free inspection."
+nav_key: roofing
+sections:
+  - id: head
+    kind: split-head
+    headline: "A roof leak, found and fixed where it starts."
+    lede: "We trace the water to where it gets in, then repair that and only that."
+    cta: inspection
+    note: "{facts.licence}"
+    items:
+      - title: "A Caymar roof repair, photographed before and after"
+        placeholder: true
+
+  - id: steps
+    kind: rhythm-timeline
+    headline: "How a repair goes."
+    lede: "[typical time for a repair to be confirmed by Caymar]"
+    items:
+      - title: "Free inspection"
+        body: "From the roof and from the attic where we can reach it. Water rarely comes in directly above the stain."
+      - title: "We find the source"
+        body: "Flashing, a cracked tile, a lifted shingle, a failed vent boot. We photograph it so you can see it too."
+      - title: "Written price"
+        body: "What we will repair, with what, and what it costs. Nothing starts until you agree it."
+      - title: "The repair"
+        body: "Damaged material removed, the decking checked underneath, new material matched as closely as the old roof allows."
+      - title: "Checked and cleaned up"
+        body: "We check the repaired area, clear the debris and show you the photographs of the finished work."
+
+  - id: honest
+    kind: statement
+    headline: "Sometimes a repair is the right answer. Sometimes it is not."
+    lede: "If the rest of the roof is sound, we repair it, even though a replacement pays us more. If the roof is failing across most slopes, a repair only delays the next leak, and we will tell you that before you spend anything."
+
+  - id: price
+    kind: fact-table
+    headline: "What drives the price, and what you get in writing."
+    items:
+      - title: "The size of the damaged area"
+        body: "A single flashing joint costs less than a whole slope."
+      - title: "The roofing material"
+        body: "Shingle, tile and metal are repaired differently, and matching an older material can take longer."
+      - title: "How far the water reached"
+        body: "Wet decking or underlayment has to come out before the new covering goes on."
+      - title: "Access"
+        body: "A steep pitch or a second storey takes more time and equipment."
+      - title: "In writing, before work starts"
+        body: "What is repaired, with what material, and the price."
+      - title: "The warranty"
+        body: "{facts.warranty}. {facts.warranty_wording}"
+
+  - id: questions
+    kind: accordion
+    headline: "Questions about roof repair."
+    items:
+      - title: "What should I do while I wait for the repair?"
+        body: "Put a bucket under the drip, move belongings away and turn the power off in any room where water reaches a light or outlet. Stay off the roof."
+      - title: "Will the repair match the rest of my roof?"
+        body: "As closely as the material allows. Older shingles and tiles fade, so a new patch can look different at first. We tell you before we start."
+      - title: "Can insurance pay for a repair?"
+        body: "If a storm caused it and your policy covers it, it may. Below your deductible it usually makes more sense to pay for it yourself, and we will give you the price so you can decide."
+      - title: "Is the inspection really free?"
+        body: "Yes. It costs nothing and commits you to nothing."
+      - title: "Do you repair roofs on mobile homes?"
+        body: "{facts.houses}"
+
+  - id: request
+    kind: form-split
+    headline: "Tell us where it leaks."
+    lede: "First name and phone are all we need. Which room the water shows up in helps us start in the right place."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We inspect the roof, free, and find where the water gets in."
+      - "You get a written price, and nothing is booked until you say so."
+    cta: inspection

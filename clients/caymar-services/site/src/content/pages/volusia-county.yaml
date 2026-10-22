@@ -1,0 +1,70 @@
+# Volusia County: a county page at /service-areas/volusia-county/.
+# studio-copy, 2026-10-22. The county template from direction.md: head,
+# towns, jobs, services, request. Towns and local jobs are Caymar's to send.
+title: "Roofing in Volusia County, FL | Caymar Roofing"
+description: "Roof replacement, repair, free inspections and storm damage for houses in Volusia County, Florida, from a licensed, insured contractor."
+nav_key: service-areas
+sections:
+  - id: head
+    kind: split-head
+    headline: "Roofing for Volusia County, where coastal weather reaches the roof first."
+    lede: "Wind and storms off the Atlantic wear a roof hard. We inspect, repair and replace roofs on Volusia County houses."
+    cta: inspection
+    note: "{facts.licence}"
+    items:
+      - title: "A roof Caymar finished in Volusia County, photographed"
+        placeholder: true
+
+  - id: towns
+    kind: ruled-index
+    headline: "Where we work in Volusia County."
+    lede: "[the towns and neighbourhoods Caymar works in most, to follow from Caymar]"
+    placeholder: true
+
+  - id: jobs
+    kind: layered-frames
+    headline: "Roofs we have finished in Volusia County."
+    lede: "Each one photographed on the job, with the town it is in."
+    placeholder: true
+    items:
+      - title: "A finished Volusia County roof, with its town"
+        placeholder: true
+      - title: "Another Volusia County job, as it is finished"
+        placeholder: true
+
+  - id: services
+    kind: ruled-index
+    headline: "What we do for Volusia County houses."
+    label: "What drives the price"
+    items:
+      - title: "Roof replacement"
+        body: "Tear off to the county's final inspection, with a {facts.warranty}."
+        label: "The size and pitch of the roof, and the material you choose."
+        href: "/roofing/roof-replacement/"
+        icon: "house-line"
+      - title: "Roof repair"
+        body: "We find where the water gets in, then fix that and only that."
+        label: "The size of the damaged area and the roofing material."
+        href: "/roofing/roof-repair/"
+        icon: "drop"
+      - title: "Roof inspections"
+        body: "Free, photographed, with a written answer you keep."
+        label: "Nothing. The inspection is free."
+        href: "/roofing/roof-inspections/"
+        icon: "magnifying-glass"
+      - title: "Storm damage"
+        body: "The damage documented for your insurance claim before anything is touched."
+        label: "How much of the roof was hit, and what your policy covers."
+        href: "/roofing/storm-damage/"
+        icon: "cloud-lightning"
+
+  - id: request
+    kind: form-split
+    headline: "Book a free inspection in Volusia County."
+    lede: "First name and phone are all we need. Your city and ZIP help us plan the visit."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We agree a time for the free inspection when you are home."
+      - "You get a written answer, and nothing is booked until you say so."
+    cta: inspection

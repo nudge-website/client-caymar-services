@@ -1,0 +1,82 @@
+# Privacy policy: carried over unchanged from caymarservices.com/privacy-policy
+# (brief must_not_change: "Privacy policy and terms wording, written for this
+# business, carried over"). The one exception to "rewrite, never paste": legal
+# wording is the client's, and only they or their adviser change it. One
+# section per heading of the old page, in its order; no dashes were present.
+title: "Privacy Policy | Caymar Roofing"
+description: "Learn how Caymar Inc. handles information submitted through CaymarServices.com."
+nav_key: privacy-policy
+sections:
+  - id: intro
+    kind: legal-head
+    headline: "Privacy Policy"
+    note: "Last updated: September 2026"
+    body:
+      - "This notice explains how Caymar Inc. handles information submitted through CaymarServices.com, including estimate requests and financing-interest inquiries."
+
+  - id: information-you-submit
+    kind: legal
+    headline: "Information you submit"
+    body:
+      - "Depending on the form, we may collect your name, phone number, email address, property city, ZIP code, project type, project details, estimated project amount, preferred language, preferred callback time, consent choice, and campaign or referral information."
+
+  - id: how-caymar-uses-the-information
+    kind: legal
+    headline: "How Caymar uses the information"
+    body:
+      - "Caymar uses submitted information to respond to requests, contact prospective customers, route inquiries to the appropriate team, understand marketing sources, schedule follow-up, and support the requested service."
+
+  - id: financing-inquiries
+    kind: legal
+    headline: "Financing inquiries"
+    body:
+      - "The financing form on this website is only an expression of interest. Caymar does not request Social Security numbers, dates of birth, income, bank information, or payment-card information through that form. If financing is appropriate, a separate credit application may later be completed through a lender's secure portal. Financing is subject to credit approval."
+
+  - id: communications
+    kind: legal
+    headline: "Communications"
+    body:
+      - "If you provide consent, Caymar may contact you regarding your request by phone, text message, or email. Message and data rates may apply. Consent is not a condition of purchase."
+
+  - id: website-and-campaign-information
+    kind: legal
+    headline: "Website and campaign information"
+    body:
+      - "Caymar may record landing-page, referral, UTM, advertising click identifier, browser, device, and IP information associated with a submitted request for security, attribution, and operational purposes."
+
+  - id: cookies-analytics-and-advertising-technologies
+    kind: legal
+    headline: "Cookies, analytics and advertising technologies"
+    body:
+      - "Caymar may use cookies, pixels and related browser or server-side technologies to understand website activity, measure advertising performance, attribute submitted leads and improve marketing. These tools may include services provided by platforms such as Meta when those integrations are enabled. Information processed for these purposes may include page activity, campaign parameters, advertising click identifiers, browser or device information, IP address, and limited contact information submitted with a lead, as permitted by applicable law and platform requirements."
+
+  - id: data-retention-and-security
+    kind: legal
+    headline: "Data retention and security"
+    body:
+      - "Caymar uses reasonable administrative and technical measures intended to protect information submitted through the website. Information may be retained for as long as reasonably necessary to respond to requests, maintain business records, support customer follow-up, measure marketing, meet legal obligations, and protect the website and its users."
+
+  - id: your-choices
+    kind: legal
+    headline: "Your choices"
+    body:
+      - "You may choose not to submit a website form. If you no longer want communications about a request, you may contact Caymar using the contact information below. Browser controls may also allow you to limit certain cookies or similar technologies."
+
+  - id: service-providers-and-lenders
+    kind: legal
+    headline: "Service providers and lenders"
+    body:
+      - "Caymar may use service providers to operate website, communications, hosting, email, analytics, or customer follow-up functions. Financing applicants complete any actual credit application separately with the applicable lender or lending platform."
+
+  - id: terms-of-use
+    kind: legal
+    headline: "Terms of Use"
+    body:
+      - "Use of this website is also subject to our Terms of Use."
+    link: { href: "/terms-of-use/", label: "Terms of Use" }
+
+  - id: contact
+    kind: legal
+    headline: "Contact"
+    body:
+      - "Questions about this notice can be sent to contact@caymarservices.com."

@@ -1,0 +1,78 @@
+# About: who is behind a company that is new. studio-copy, 2026-10-22.
+# Binding (brief constraints): never the owner's previous company, its name,
+# its revenue or its history; any line about experience or track record goes
+# to Caymar for approval before it is used. So the opening is a slot for
+# James's own account, and what the page asserts is only what is in
+# brief.proof: the licences, insured, the warranty, houses only, the office.
+# The founding date is not in brief.proof and is not printed.
+title: "About Caymar Roofing | Licensed Roofer in Sanford, FL"
+description: "Who is behind Caymar Roofing in Sanford: the people, the licence, the insurance and the standard we hold ourselves to. Book a free roof inspection."
+nav_key: about
+sections:
+  - id: opening
+    kind: off-grid-editorial
+    headline: "A Sanford roofing company, with its name on every roof."
+    lede: "Caymar Roofing replaces and repairs roofs on houses across seven Central Florida counties, from an office in Sanford."
+    body:
+      - "[Why James started Caymar Roofing, in his own words. To be written with James and approved by Caymar before it is published.]"
+    placeholder: true
+    items:
+      - title: "James, photographed on a Caymar job"
+        placeholder: true
+
+  - id: people
+    kind: layered-frames
+    headline: "The people who come to your house."
+    lede: "Every name here is someone you may speak to or meet on the roof."
+    placeholder: true
+    items:
+      - title: "James [surname to be confirmed]"
+        body: "Founder. [role and one detail, to be approved by James]"
+        placeholder: true
+      - title: "[name to follow]"
+        body: "[role, to follow from Caymar]"
+        placeholder: true
+      - title: "[name to follow]"
+        body: "[role, to follow from Caymar]"
+        placeholder: true
+
+  - id: standard
+    kind: fact-table
+    headline: "How we work, so you can hold us to it."
+    items:
+      - title: "The inspection is free"
+        body: "It commits you to nothing, and the answer is yours whoever does the work."
+      - title: "If the roof is fine, we say so"
+        body: "We do not replace a roof that has years left in it."
+      - title: "Everything is in writing first"
+        body: "The scope, the material, the price and how it gets paid, before any work starts."
+      - title: "Your claim stays yours"
+        body: "We are a roofing contractor, not a public adjuster. We document the damage; your insurer decides."
+      - title: "No surprises on financing"
+        body: "We never ask for credit details on this website. Any application is made on the lender's secure portal."
+      - title: "Houses only"
+        body: "{facts.houses}"
+
+  - id: credentials
+    kind: licence-band
+    headline: "Licensed, insured, and in writing."
+    items:
+      - title: "{facts.licence_kind}"
+        body: "{facts.licence}"
+      - title: "{facts.insured}"
+        body: "[carrier and cover to be confirmed by Caymar]"
+      - title: "{facts.warranty}"
+        body: "{facts.warranty_wording}"
+      - title: "Houses only"
+        body: "{facts.houses}"
+
+  - id: request
+    kind: form-split
+    headline: "Meet us on your roof."
+    lede: "The free inspection is the easiest way to see how we work. First name and phone are all we need."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We agree a time for the free inspection when you are home."
+      - "You get a written answer, and nothing is booked until you say so."
+    cta: inspection

@@ -1,0 +1,88 @@
+# Roofing: the services hub at the indexed /roofing path. studio-copy,
+# 2026-10-22. Order from direction.md: head, services, choose, paid, request.
+# The four services are named by the job the homeowner has, as on the home
+# page, and each says what drives its price. No price is published: the
+# client gave none for publication (brief.proof).
+title: "Roof Replacement, Repair and Inspections | Caymar Roofing"
+description: "Roof replacement, repair, free inspections and storm damage for Central Florida houses. Find the job that fits your roof and get a free inspection."
+nav_key: roofing
+sections:
+  - id: head
+    kind: split-head
+    headline: "Roofing for Central Florida houses, starting with a free inspection."
+    lede: "Replacement, repair, inspections and storm damage, from a licensed and insured Florida contractor."
+    cta: inspection
+    note: "{facts.licence}"
+    image:
+      src: "../../assets/001.webp"
+      alt: "Aerial view of a two storey white house with a standing seam metal roof, solar panels and a pool"
+      caption: "A standing seam metal roof, seen the way an inspection sees it: every slope at once."
+
+  - id: services
+    kind: ruled-index
+    headline: "Four jobs, one first step."
+    lede: "Pick the one that sounds like your roof. If none of them does, the free inspection will tell you."
+    label: "What drives the price"
+    items:
+      - title: "Roof replacement"
+        body: "The old roof comes off down to the decking, and a new one goes on to the county's code, closed out with the final inspection."
+        label: "The size and pitch of the roof, how many layers come off, the state of the decking and the material you choose."
+        href: "/roofing/roof-replacement/"
+        icon: "house-line"
+      - title: "Roof repair"
+        body: "One leak, a lifted section, damaged flashing. We find where the water gets in, then fix that and only that."
+        label: "The size of the damaged area, the roofing material and how far the water has reached."
+        href: "/roofing/roof-repair/"
+        icon: "drop"
+      - title: "Roof inspections"
+        body: "A free look at the whole roof, photographed, with a written answer: repair, replace or leave it alone."
+        label: "Nothing. The inspection is free."
+        href: "/roofing/roof-inspections/"
+        icon: "magnifying-glass"
+      - title: "Storm damage"
+        body: "Wind, hail or a fallen branch. We document the damage for your insurance claim before anything is touched."
+        label: "How much of the roof was hit, and what your policy covers."
+        href: "/roofing/storm-damage/"
+        icon: "cloud-lightning"
+
+  - id: choose
+    kind: fact-table
+    headline: "Repair, replace, or nothing at all."
+    lede: "The honest answer depends on the roof, not on what pays us more. This is how we decide."
+    items:
+      - title: "Nothing needs doing"
+        body: "The covering is sound, the flashing is tight and there is no water inside. We say so, in writing, and leave."
+      - title: "A repair"
+        body: "The damage is in one area, the rest of the roof has life left in it, and the decking underneath is dry."
+      - title: "A replacement"
+        body: "Damage or wear across most slopes, leaks in more than one place, soft decking, or a roof near the end of its life."
+      - title: "A storm claim"
+        body: "Damage a storm caused. Your insurer decides what is covered; we document it so the decision starts from evidence."
+    fine: "Whichever it is, the answer comes with photographs, so you can see what we saw."
+
+  - id: paid
+    kind: path-band
+    headline: "Three ways a roof gets paid for."
+    lede: "The inspection tells you which one is yours."
+    items:
+      - title: "Insurance claim"
+        body: "For storm and hail damage. Your insurer pays what the policy covers, less your deductible."
+        href: "/roofing/storm-damage/"
+        label: "How a claim works with us"
+      - title: "Financing"
+        body: "Pay over time through {facts.lender}, subject to credit approval."
+        href: "/financing/"
+        label: "How financing works"
+      - title: "Cash"
+        body: "You pay Caymar directly, against a written proposal with the price on it."
+
+  - id: request
+    kind: form-split
+    headline: "Tell us about the roof."
+    lede: "First name and phone are all we need. Everything else helps us arrive prepared."
+    label: "What happens next"
+    list:
+      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "We agree a time for the free inspection when you are home."
+      - "You get a written answer, and nothing is booked until you say so."
+    cta: inspection

@@ -1,0 +1,81 @@
+# Terms of use: carried over unchanged from caymarservices.com/terms-of-use
+# (brief must_not_change). Legal wording is the client's, so this is the one
+# page where the old sentences are kept as they were. One section per heading
+# of the old page, in its order; no dashes were present.
+title: "Terms of Use | Caymar Roofing"
+description: "Review the terms that apply when using CaymarServices.com."
+nav_key: terms-of-use
+sections:
+  - id: intro
+    kind: legal-head
+    headline: "Terms of Use"
+    note: "Last updated: September 2026"
+    body:
+      - "These Terms of Use govern your access to and use of CaymarServices.com. By using this website, you agree to use it lawfully and in accordance with these terms."
+
+  - id: website-information
+    kind: legal
+    headline: "Website information"
+    body:
+      - "Caymar provides information about its roofing, construction, remodeling, solar, business-support and related services for general informational and customer-inquiry purposes. Website content may be updated, corrected or changed without prior notice."
+
+  - id: estimates-and-project-requests
+    kind: legal
+    headline: "Estimates and project requests"
+    body:
+      - "Submitting a website form does not create a contract, guarantee service availability, guarantee an inspection date, or establish a final project price. Any scope, pricing, schedule, warranty or other project term is determined separately through the applicable Caymar proposal or agreement."
+
+  - id: storm-damage-and-insurance
+    kind: legal
+    headline: "Storm damage and insurance"
+    body:
+      - "Information on this website about storm damage, inspections or insurance-related project needs is general information only and is not legal, insurance or claims-adjusting advice. Insurance coverage, claim decisions and policy terms are determined by the applicable insurer and policy."
+
+  - id: financing
+    kind: legal
+    headline: "Financing"
+    body:
+      - "Financing information on this website is for inquiry purposes only. Availability, rates, terms and approval are determined by the applicable lender. Financing is subject to credit approval. Do not submit Social Security numbers, dates of birth, banking information, card information or other sensitive credit-application data through Caymar website forms."
+
+  - id: acceptable-use
+    kind: legal
+    headline: "Acceptable use"
+    body:
+      - "You may not misuse this website, attempt unauthorized access, interfere with its operation, submit fraudulent information, transmit malicious code, or use the website in a way that violates applicable law or the rights of others."
+
+  - id: third-party-services-and-links
+    kind: legal
+    headline: "Third-party services and links"
+    body:
+      - "The website may link to or use third-party services, including communications, analytics, advertising, social-media or lending platforms. Those third parties operate under their own terms and privacy practices."
+
+  - id: intellectual-property
+    kind: legal
+    headline: "Intellectual property"
+    body:
+      - "Website content, branding, graphics and project imagery are protected by applicable intellectual-property laws and may not be copied, republished or commercially reused without authorization, except as permitted by law."
+
+  - id: no-warranty
+    kind: legal
+    headline: "No warranty"
+    body:
+      - "Caymar makes reasonable efforts to keep the website available and accurate, but the website is provided on an as-available basis. Caymar does not guarantee that the website will be uninterrupted, error-free or free from every technical issue."
+
+  - id: changes-to-these-terms
+    kind: legal
+    headline: "Changes to these terms"
+    body:
+      - "Caymar may update these Terms of Use from time to time. The updated version will be posted on this page with a revised update date."
+
+  - id: privacy
+    kind: legal
+    headline: "Privacy"
+    body:
+      - "Please review our Privacy Policy for information about how Caymar handles information submitted through the website."
+    link: { href: "/privacy-policy/", label: "Privacy Policy" }
+
+  - id: contact
+    kind: legal
+    headline: "Contact"
+    body:
+      - "Questions about these terms can be sent to contact@caymarservices.com."
