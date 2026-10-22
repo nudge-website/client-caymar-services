@@ -114,9 +114,13 @@ const [first, ...rest] = site.name.split(" ");
     color: var(--color-gold-ink);
   }
 
+  /* min-width: 0 (verify, 2026-10-22): without it the nav, a flex item, grew
+     to its content (419px inside a 390px bar), so the list below never
+     scrolled and About sat off screen, unreachable at 360 to 414px. */
   nav {
     order: 3;
     flex: 1 0 100%;
+    min-width: 0;
     border-top: 1px solid var(--color-border);
   }
 

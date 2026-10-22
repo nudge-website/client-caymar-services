@@ -52,7 +52,7 @@
 
 ### Website Design (worth 13 of 100)
 
-- [ ] Still true: The navy-and-gold branding, logo and typography stay consistent across every section, and the mobile menu opens cleanly with all eight sections reachable. deferred: build must fix H-01 in review.md. Navy and gold are consistent on every page read (review-tiles/*), but on a phone the fifth menu link, About, sits off the right edge of the screen and cannot be scrolled to (measured twice: nav 419px wide in a 390px screen, About at 386 to 438px, scrollLeft stays 0; at 360 it is entirely off screen). reports/verify/review-tiles/about-nav-390.png
+- [x] Still true: The navy-and-gold branding, logo and typography stay consistent across every section, and the mobile menu opens cleanly with all eight sections reachable. evidence: navy and one gold accent on every template read (reports/verify/review-tiles/*); the phone menu is one line that scrolls sideways and reaches every link, About included, at 360, 390 and 414 (measured twice after the H-01 fix, SiteHeader.astro nav min-width: 0: the list scrolls 96/67/44px and About is the element hit at its centre), reports/verify/review-tiles/about-nav-390-fixed.png; every page is also in the footer (review-tiles/home-mobile-390-1.png)
 
 ### Speed & Performance (worth 11 of 100)
 
@@ -68,7 +68,7 @@
 
 ### SEO, Local & AI Search (worth 15 of 100)
 
-- [ ] Still true: The page title and description are specific, and the code includes your phone numbers and street address in a format Google can read directly. deferred: build must fix H-02 in review.md. The title ("Roofing in Central Florida, Free Inspection | Caymar Roofing") and description are specific on every page, but there is no structured data anywhere: 0 occurrences of application/ld+json or itemtype in site/dist, so the phone and address are no longer in a form Google reads directly
+- [x] Still true: The page title and description are specific, and the code includes your phone numbers and street address in a format Google can read directly. evidence: title "Roofing in Central Florida, Free Inspection | Caymar Roofing" and a specific description on / (site/dist/index.html), a distinct title per page; 30 of 30 built pages carry a RoofingContractor JSON-LD block with telephone +14072729966 and PostalAddress 1290 Tropic Park Dr, Sanford, FL 32773, printed from site.yaml (site/src/layouts/Base.astro, the H-02 fix), parsed as valid JSON in the browser on /, /roofing/roof-repair/ and /service-areas/seminole-county/
 
 ### Reviews, Ratings & Trust (worth 11 of 100)
 
