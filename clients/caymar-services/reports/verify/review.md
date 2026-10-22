@@ -1,99 +1,57 @@
 # Verify review: caymar-services
 
-Run 2026-10-22, `node scripts/verify.mjs caymar-services` (grammar multi-page, so no
-`--scroll`). 30 routes served from `site/dist`: 19 pages at their indexed paths plus
-the 11 flat duplicates that `site/vercel.json` 301s to them. Viewports 360, 390, 768,
-1024, 1440, 1920.
+Run 2026-10-22. `node scripts/verify.mjs caymar-services` (multi-page grammar, no `--scroll`):
+30 routes x 6 viewports (360 / 390 / 768 / 1024 / 1440 / 1920), harness totals
+0 high, 0 medium, 57 low, 0 console errors (reports/verify/summary.md). Every
+low is the same item: the harness's `el.focus()` focus sample, reconciled by a
+real Tab walk that found a visible ring on every stop (24 to 58 stops per page,
+0 missing). The 30 routes are 19 pages plus 11 old root addresses
+(`/roof-repair/`, `/orange-county/` ...) that build a copy of the page and are
+301 redirected by `site/vercel.json` on Vercel.
 
-Harness totals: 0 high, 0 medium, 57 low, 0 console errors (`reports/verify/summary.md`).
-The 57 lows are all `focus-visible` samples that the harness's keyboard walk then
-reconciled: every route reports 0 missing rings over 24 to 58 keyboard stops. The
-unringed samples are links inside the sideways-scrolling mobile nav and the closed
-FAQ details, not stops a keyboard reaches without a ring.
+Screenshots read: mobile-390 and desktop-1440 for home, about, contact,
+roofing, roof replacement, storm damage, financing, service areas, Seminole
+County and privacy policy, sliced into readable tiles in
+`reports/verify/review-tiles/`. The other service and county pages share those
+templates (same heights per family in the harness output).
+
+Verdict: **2 High, build must fix them.** Both reproduced on two separate runs.
 
 ## Findings
 
-- High: no structured data on any page. The old site gave Google its phone number and
-  street address in machine-readable code, the client was told this would survive the
-  rebuild ("Keep" criterion, SEO), and `brief.md` line 328 lists it among the seven
-  keeps. Measured twice on the fresh build: 0 `application/ld+json` blocks and 0
-  `itemtype` attributes on `/`, `/roofing/`, `/service-areas/seminole-county/` and
-  `/contact/`; `grep -r "ld+json|schema.org" site/src` returns nothing. Fix at build: one
-  `RoofingContractor` JSON-LD block in the shared layout (name Caymar Roofing,
-  telephone +1-407-272-9966, address 1290 Tropic Park Dr, Sanford, FL 32773, url,
-  areaServed the seven counties), values read from `site/src/content/site/site.yaml`
-  so rule 9 holds. Evidence: `site/dist/index.html`, `reports/verify/criteria.md`.
-- Medium: bracketed "to be confirmed" notes and photo stand-ins are visible on the
-  pages, e.g. "[town to be confirmed]", "[carrier and cover to be confirmed by
-  Caymar]", "[call back time to be confirmed in writing]", "James [surname to be
-  confirmed]", and dashed boxes saying "Not shown on the live site"
-  (`reports/verify/review-crops/home-390-1.png`, `home-390-2.png`,
-  `reports/verify/about/screenshots/desktop-1440.png`). This is deliberate: they are
-  facts and photographs only the client can supply (rule 4, `brief.md` line 112), and
-  the client should see them on the staged site. But nothing in `deploy-check.mjs`
-  looks for them, so they must be cleared, by the client's answers or by removing the
-  line, before production. Not a build defect at this stage.
-- Low: home hero headline is 3 lines at 1440 and 4 at 360/390 ("Find out what your
-  roof needs, and who pays for it."), over the two-line guide. The hero still fits the
-  first viewport with the button and call link visible at every width
-  (`reports/verify/review-crops/home-360-top.png`,
-  `reports/verify/home/screenshots/desktop-1440.png`). Acceptable; a wider measure at
-  desktop would bring it to two lines.
-- Low: at 360 the mobile nav row clips "Service areas" at the edge and About is
-  off screen; the row scrolls sideways (`SiteHeader.astro` `overflow-x: auto`) and
-  every page is in the footer, so nothing is unreachable, but the cut word is the only
-  hint that it scrolls (`reports/verify/review-crops/home-360-top.png`).
-- Low: at 390 the two-line link "The roof is near the end of its life" sits with its
-  underline almost touching the paragraph below (`reports/verify/review-crops/home-390-0.png`,
-  bottom). Spacing, not overlap.
-- Low: home at 1440 transfers 533,248 bytes, because the hero serves the 1600w
-  variant (312,522 bytes) to `sizes="100vw"`. The phone figure is 243,474 bytes,
-  which is what the check measures. Could cap the hero at 1280w on desktop.
+- High: **H-01. On phones the fifth menu link, About, is off the right edge of the screen and cannot be reached.** The nav row is 419px wide inside a 390px screen; About sits at 386 to 438px (4px visible at 390, none at 360, 28px at 414). The row is meant to scroll sideways (`overflow-x: auto`, SiteHeader.astro:123-131) but it never does: `ul.scrollLeft = 200` leaves it at 0 because the `<nav>` is a flex item with `flex: 1 0 100%` and the default `min-width: auto`, so it grows to its content (419px) instead of being held to the bar and letting the list scroll. The bar's `overflow` clips it, which is why the harness saw no page overflow. Breaks the "keep" criterion "the mobile menu opens cleanly with all eight sections reachable". Fix: `min-width: 0` on `nav` (or `max-width: 100%`) in `site/src/components/ui/SiteHeader.astro`, then confirm the row scrolls and About is reachable at 360 and 390; consider a fade edge so the scroll is discoverable. (reports/verify/review-tiles/about-nav-390.png, reports/verify/about/screenshots/mobile-390.png, reports/verify/about/screenshots/mobile-360.png)
+- High: **H-02. No structured data on any page.** 0 occurrences of `application/ld+json` or `itemtype` in `site/dist`. The old site carried the phone and street address as structured data, the client was told that survives ("Keep", SEO, Local & AI Search), and brief.md:328 lists it. Fix: one JSON-LD block in `site/src/layouts/Base.astro` (RoofingContractor: name, telephone +1-407-272-9966, address 1290 Tropic Park Dr, Sanford, FL 32773, areaServed the seven counties, url), printed from `site.yaml` fields, no literal strings (rule 9). (site/dist/index.html)
+- Medium: **M-01. Bracketed placeholders are visible on the built pages.** For example "[carrier and cover to be confirmed by Caymar]", "[final warranty wording to follow from Caymar]", "[call back time to be confirmed in writing]", "[towns to follow from Caymar]", "[town to be confirmed]", "James [surname to be confirmed]", "[Why James started Caymar Roofing ...]". They are deliberate (facts the client owes, rule 4) and say so honestly, and the client reviewing at staging is the right person to fill them, but none may reach production; deploy should not promote while any remain. (reports/verify/review-tiles/home-mobile-390-0.png, about-mobile-390-0.png, service-areas-desktop-1440-0.png)
+- Medium: **M-02. Scope drift on the updates page.** The recommendations report's week 3 says "the updates page" is built, and R-03 promises "a dated post per storm"; brief.pages has no updates page and nothing was built. The dated post itself is legitimately post launch (it needs a storm), and the criterion is deferred on that basis in criteria.md, but the page the client was told about is not in the brief. Precedence says the report wins: either add the page at build (empty of posts until the first storm, or with the first post) or tell the client it arrives with the first post.
+- Low: **L-01. Image stand-ins.** Every photograph slot except the home hero and the metal roof is a labelled stand-in ("Stand in for a photograph from Caymar. Not shown on the live site."), as brief.md:112 requires. Not a defect; listed so deploy and deliver count them. (review-tiles/roofing-roof-replacement-mobile-390-0.png)
+- Low: **L-02. "The roof is near the end of its life" row title wraps to two lines at 390 with its arrow pushed to the far right, away from the text** (other rows keep the arrow on the title line). Cosmetic. (review-tiles/home-mobile-390-0.png, second column)
+- Low: **L-03. The form's selects show an empty first option** with no prompt text at every width. Labels are above each field so it is usable, but "Choose one" would read better. (review-tiles/home-mobile-390-1.png)
+- Low: **L-04. Old root addresses build full duplicate pages** (`dist/roof-repair/index.html` etc.). On Vercel `vercel.json` redirects run before the filesystem so visitors and Google get the 301; deploy should curl one of them and confirm a 308/301, not a 200.
+- Low: **L-05. The home headline runs to 3 lines at 390** (2 at 1440), one over the skill's two line target; the CTA still lands inside the first screen, so it costs nothing measurable. (review-tiles/home-mobile-390-0.png)
+- Low: focus-visible harness sample (57 lows across 30 routes), reconciled: a real Tab walk shows a visible ring on every stop. (reports/verify/summary.json, focusNote per route)
 
 ## Verified
 
-- Zero console errors, zero overflow, zero contrast, label and tap-target findings on
-  30 routes at 6 viewports (`reports/verify/summary.md`, `reports/verify/summary.json`).
-- Focus rings: keyboard walk on every route, 0 stops without a visible ring
-  (`reports/verify/summary.md`, reconciliation note per route).
-- Smoothness: rAF frame intervals while scrolling top to bottom in Chromium, median
-  16.7ms and 0.0% frames over 32ms on `/`, `/roofing/roof-replacement/` and
-  `/service-areas/seminole-county/`, at 1440 and at 390 (measured this run).
-- Contrast: lowest visible text ratio 4.84:1 (gold "FL License" label on light,
-  `/roofing/roof-replacement/`), next 5.06:1; the old site's 2.07:1 gold label is gone.
-- Tap targets at 390: 0 of 39 links and buttons on `/` and 0 of 27 on
-  `/roofing/roof-replacement/` under 24px.
-- Phone weight and paint: 243,474 bytes, LCP 164ms on a local server at 390x844.
-- Sitemap: 19 URLs, every page at its indexed path (`site/dist/sitemap-0.xml`).
-- Hero fits the first viewport with "Get a Free Roof Inspection" and "Call Caymar
-  Roofing" visible at 360, 390 and 1440 (`reports/verify/review-crops/home-360-top.png`,
-  `home-390-0.png`, `reports/verify/home/screenshots/desktop-1440.png`).
-- Nav: one horizontal bar on every page, never wraps; at 390 a single sideways row
-  under the wordmark (`reports/verify/review-crops/*-390-0.png`).
-- One system: navy, one gold, one radius, Libre Franklin and Public Sans, the same
-  stepped-timeline and offset-frame motifs on home, about, contact, financing, a
-  service page and a county page (`reports/verify/*/screenshots/desktop-1440.png`).
-- The close resolves: every page ends on the request form with the primary action
-  before the footer, not a fade (`reports/verify/contact/screenshots/desktop-1440.png`,
-  `reports/verify/service-areas-seminole-county/screenshots/desktop-1440.png`).
-- One label per action: "Get a Free Roof Inspection" identical in header, hero and
-  form submit on every page read.
-- No blank sections or unfired reveals in any screenshot read.
-- Website check: 16 criteria answered in `reports/verify/criteria.md`: 10 met with
-  evidence, 5 deferred to the client (reviews, analytics accounts, mailing tool, dated
-  posts after launch) each already in the recommendations report, 1 not met and owned
-  by build (structured data, above).
+- 0 console errors on 30 routes x 6 viewports (reports/verify/summary.json)
+- No horizontal page overflow at any viewport (harness overflow check, summary.json; document scrollWidth equals the screen at 360/390/414/768)
+- Hero fits the first screen with the action visible: home at 390, the CTA's bottom at about 650px of 844; at 1440 the hero card ends at about 900px with both actions in it; headline on 3 lines at 390, 2 at 1440 (review-tiles/home-mobile-390-0.png, home-desktop-1440-0.png)
+- One label per action: "Get a Free Roof Inspection" and "Call Caymar Roofing" identical in header, heads, request panels and buttons on every page read (review-tiles/*)
+- One system: navy, one gold accent, one radius, one type family and scale across all ten templates read (review-tiles/*)
+- The close resolves on every page: the last screen before the footer is the request form with the primary action (review-tiles/*-1.png)
+- No blank sections; no reveal animations exist (direction dials motion 3); nothing clipped other than H-01
+- Contrast: 0 text nodes below WCAG AA on / at 390 (measured), 0 contrast findings across 30 routes (summary.json)
+- Tap targets: 0 interactive elements under 44px on /, /about/, /roofing/, /service-areas/, /contact/ at 390 (measured)
+- Form: 18 fields, every one labelled; consent checkbox with its text as label (measured on /)
+- Smoothness: scroll from top to bottom over 4s with a rAF frame recorder, /, /roofing/roof-replacement/, /service-areas/seminole-county/, /financing/ at 390 and 1440, twice each: median 16.7ms, 0.0% frames over 32ms in all 16 runs
+- Weight: / transfers 148,843 bytes in total, first contentful paint 160ms on the local server
+- Sitemap: 19 canonical URLs, one per brief page (site/dist/sitemap-0.xml)
+- Website check: every one of the 16 criteria answered in reports/verify/criteria.md (9 ticked with evidence, 4 deferred to the client per the report's needs-you table or to post launch, 2 deferred to build as H-01 and H-02)
 
 ## Not verified
 
-- Real phone video decode, autoplay, Low Power Mode, touch scrolling (no video on
-  the site; scrolling measured with a desktop Chromium only).
-- Real client images: every photograph except the hero house and one aerial job is a
-  labelled stand-in waiting on Caymar.
-- The request form's delivery to the call centre: the endpoint is the client's
-  developer's (brief, "Booking needs Julio's endpoint") and nothing was submitted.
-- Network timing on the deployed host; the 164ms paint is local.
-- The 301s from the flat paths: they live in `vercel.json` and only answer on Vercel;
-  locally the flat paths render the same page, which is why they appear in the
-  harness table. Curl them at deploy.
-- The check score: not re-run here (local server); deliver re-runs it on the live site.
+- Real phone: touch scrolling, iOS Safari rendering of the sideways nav after the H-01 fix, Low Power Mode
+- The form's delivery to Julio's endpoint and the checklist box's mailing tool (neither exists yet)
+- Network timing on a real connection (served from 127.0.0.1, so paint times exclude the network; weight is real)
+- Vercel redirects for the 11 old addresses (only provable on the deployed site)
+- Real client photographs and the logo (stand-ins and a type set wordmark, listed at build)
+- The check score: not re-run here, it is measured at deliver on the deployed site
