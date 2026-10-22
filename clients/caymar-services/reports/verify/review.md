@@ -17,6 +17,14 @@ templates (same heights per family in the harness output).
 
 Verdict: **2 High, build must fix them.** Both reproduced on two separate runs.
 
+Resumed 2026-10-22 after the operator's answer. H-02 (structured data): the operator
+approved "add it and recheck"; still absent in `site/dist` (0 ld+json on `/` and
+`/contact/`), because build has not run since. H-01 reproduced a third time on
+`/about/`: after setting `scrollLeft = 200` on both the `ul` and the `nav`, both
+stay 0, the nav is 419px wide, and About's left edge stays at 385px (360 wide) and
+386px (390 wide). This supersedes the earlier run's Low that read the row as
+scrollable. Both items go to build together; verify then runs again from step 1.
+
 ## Findings
 
 - High: **H-01. On phones the fifth menu link, About, is off the right edge of the screen and cannot be reached.** The nav row is 419px wide inside a 390px screen; About sits at 386 to 438px (4px visible at 390, none at 360, 28px at 414). The row is meant to scroll sideways (`overflow-x: auto`, SiteHeader.astro:123-131) but it never does: `ul.scrollLeft = 200` leaves it at 0 because the `<nav>` is a flex item with `flex: 1 0 100%` and the default `min-width: auto`, so it grows to its content (419px) instead of being held to the bar and letting the list scroll. The bar's `overflow` clips it, which is why the harness saw no page overflow. Breaks the "keep" criterion "the mobile menu opens cleanly with all eight sections reachable". Fix: `min-width: 0` on `nav` (or `max-width: 100%`) in `site/src/components/ui/SiteHeader.astro`, then confirm the row scrolls and About is reachable at 360 and 390; consider a fade edge so the scroll is discoverable. (reports/verify/review-tiles/about-nav-390.png, reports/verify/about/screenshots/mobile-390.png, reports/verify/about/screenshots/mobile-360.png)
