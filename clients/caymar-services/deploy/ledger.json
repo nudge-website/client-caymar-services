@@ -27,7 +27,7 @@
       "owner": "agent",
       "state": "done",
       "needs": [],
-      "why": "Every client carries it, and astro 5 takes ^9. Unpinned it resolves to ^11 and the install fails",
+      "why": "Every client carries it, at the major its astro takes (astro 7 takes ^11). A mismatched pair fails the install on the peer dependency",
       "steps": [],
       "expects": null,
       "paste": null,
@@ -50,7 +50,15 @@
       "expects": null,
       "paste": null,
       "value": {
-        "path": "clients/caymar-services/site/vercel.json"
+        "path": "clients/caymar-services/site/vercel.json",
+        "headers": [
+          "X-Content-Type-Options",
+          "X-Frame-Options",
+          "Referrer-Policy",
+          "Permissions-Policy",
+          "Content-Security-Policy"
+        ],
+        "noindex": "caymar-services-staging.vercel.app"
       },
       "evidence": null,
       "note": null
@@ -98,7 +106,7 @@
       "id": "deploy-check",
       "title": "Check the build is deployable",
       "owner": "agent",
-      "state": "done",
+      "state": "failed",
       "needs": [
         "build"
       ],
@@ -108,7 +116,7 @@
       "paste": null,
       "value": null,
       "evidence": "reports/deploy/deploy-check.json",
-      "note": null
+      "note": "3 problem(s): site/vercel.json sets 'redirects', which is forbidden: two upstream defects are open against generated redirect routes with trailingSlash \"always\". Put a redirect in vercel.json only, and curl it"
     },
     {
       "id": "vercel-project",
@@ -171,7 +179,7 @@
       "id": "staging-deploy",
       "title": "Put the site up for the client to see",
       "owner": "agent",
-      "state": "done",
+      "state": "blocked",
       "needs": [
         "vercel-project",
         "deploy-check",
@@ -192,13 +200,16 @@
         "target": "staging"
       },
       "evidence": "reports/deploy/staging-deploy.json",
-      "note": null
+      "note": "reopened: site/vercel.json predates the security headers",
+      "waiting_on": [
+        "deploy-check"
+      ]
     },
     {
       "id": "staging-smoke",
       "title": "Check the staged routes answer",
       "owner": "agent",
-      "state": "done",
+      "state": "blocked",
       "needs": [
         "staging-deploy"
       ],
@@ -215,28 +226,55 @@
         ]
       },
       "evidence": "reports/deploy/staging-smoke.json",
-      "note": null
+      "note": "reopened: site/vercel.json predates the security headers",
+      "waiting_on": [
+        "staging-deploy"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Check nothing leaks and the site is safe to publish",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "staging-deploy"
+      ],
+      "why": "Secrets, private files, location data in photographs and missing security headers are found by us before anybody else can",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "staging-deploy"
+      ]
     },
     {
       "id": "client-approval",
       "title": "The client has seen the staged site and is happy",
       "owner": "client",
-      "state": "ready",
+      "state": "blocked",
       "needs": [
-        "staging-smoke"
+        "staging-smoke",
+        "security"
       ],
       "why": "Nothing goes public on our say so. No credential covers a client's opinion, so this is theirs",
       "steps": [
         "Send them the staging address from the task above.",
         "If they ask for changes, say so and the build re-opens: the changes are made, the site is",
-        "checked again and re-staged at a new address. Nothing is promoted in between.",
+        "checked again and staged again at the same address. Nothing is promoted in between.",
         "When they are happy, record that here and the site goes live."
       ],
       "expects": "approval",
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null
+      "note": null,
+      "waiting_on": [
+        "staging-smoke",
+        "security"
+      ]
     },
     {
       "id": "production-deploy",
@@ -247,6 +285,7 @@
         "vercel-project",
         "deploy-check",
         "env-vars",
+        "security",
         "client-approval"
       ],
       "why": "The first thing that proves the whole chain, and the first thing the public can reach",
@@ -257,6 +296,8 @@
       "evidence": null,
       "note": null,
       "waiting_on": [
+        "deploy-check",
+        "security",
         "client-approval"
       ]
     },
@@ -277,6 +318,25 @@
       "note": null,
       "waiting_on": [
         "production-deploy"
+      ]
+    },
+    {
+      "id": "security-live",
+      "title": "Check the live site is safe",
+      "owner": "agent",
+      "state": "blocked",
+      "needs": [
+        "smoke"
+      ],
+      "why": "Production is a different host from staging. It has to send the same protection, and must not inherit the staging link's noindex",
+      "steps": [],
+      "expects": null,
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "smoke"
       ]
     },
     {
@@ -354,7 +414,8 @@
       "owner": "agent",
       "state": "blocked",
       "needs": [
-        "smoke"
+        "smoke",
+        "security-live"
       ],
       "why": "The deployed checkpoint is what the board reads as the live link, and it must not disagree with delivery.md",
       "steps": [],
@@ -364,9 +425,10 @@
       "evidence": null,
       "note": null,
       "waiting_on": [
-        "smoke"
+        "smoke",
+        "security-live"
       ]
     }
   ],
-  "updated": "2026-10-21T09:37:58Z"
+  "updated": "2026-10-23T11:32:25Z"
 }

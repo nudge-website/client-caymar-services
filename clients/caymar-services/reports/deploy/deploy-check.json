@@ -1,4 +1,8 @@
 {
-  "ran": "2026-10-21T09:36:45.604Z",
-  "problems": []
+  "ran": "2026-10-23T11:32:25.750Z",
+  "problems": [
+    "site/vercel.json sets 'redirects', which is forbidden: two upstream defects are open against generated redirect routes with trailingSlash \"always\". Put a redirect in vercel.json only, and curl it",
+    "brief.md declares form route '/api/request/' but site/src/pages has no file for it",
+    "brief.md declares form route '/api/checklist/' but site/src/pages has no file for it"
+  ]
 }

@@ -1,51 +1,103 @@
-09:36:43 [content] Syncing content
-09:36:43 [content] Astro config changed
-09:36:43 [content] Clearing content store
-09:36:43 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/reviews"
-09:36:43 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/faqs"
-09:36:43 [content] Synced content
-09:36:43 [types] Generated 519ms
-09:36:43 [build] output: "static"
-09:36:43 [build] mode: "static"
-09:36:43 [build] directory: /home/ubuntu/studio-live/clients-src/caymar-services/clients/caymar-services/site/dist/
-09:36:43 [build] adapter: @astrojs/vercel
-09:36:43 [build] Collecting build info...
-09:36:43 [build] ✓ Completed in 555ms.
-09:36:43 [build] Building static entrypoints...
-09:36:45 [WARN] [astro-icon] Failed to load icons from "src/icons": ENOENT: no such file or directory, scandir 'src/icons/'
-09:36:45 [vite] ✓ built in 1.73s
-09:36:45 [build] ✓ Completed in 1.77s.
+11:32:22 [content] Syncing content
+11:32:22 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/reviews"
+11:32:22 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/faqs"
+11:32:22 [content] Synced content
+11:32:22 [types] Generated 524ms
+11:32:22 [build] output: "static"
+11:32:22 [build] mode: "static"
+11:32:22 [build] directory: /home/ubuntu/studio-live/clients-src/caymar-services/clients/caymar-services/site/dist/
+11:32:22 [build] adapter: @astrojs/vercel
+11:32:22 [build] Collecting build info...
+11:32:22 [build] ✓ Completed in 557ms.
+11:32:22 [build] Building static entrypoints...
+11:32:24 [WARN] [astro-icon] Failed to load icons from "src/icons": ENOENT: no such file or directory, scandir 'src/icons/'
+11:32:25 [vite] ✓ built in 2.34s
+11:32:25 [build] ✓ Completed in 2.38s.
 
  building client (vite) 
-09:36:45 [vite] transforming...
-09:36:45 [vite] ✓ 1 modules transformed.
-09:36:45 [vite] rendering chunks...
-09:36:45 [vite] ✓ built in 15ms
+11:32:25 [vite] transforming...
+11:32:25 [vite] ✓ 1 modules transformed.
+11:32:25 [vite] rendering chunks...
+11:32:25 [vite] ✓ built in 52ms
 
  generating static routes 
-09:36:45 ▶ src/pages/index.astro
-09:36:45   └─ /index.html (+30ms) 
-09:36:45 ▶ src/pages/roof-inspections.astro
-09:36:45   └─ /roof-inspections/index.html (+7ms) 
-09:36:45 ▶ src/pages/storm-damage.astro
-09:36:45   └─ /storm-damage/index.html (+6ms) 
-09:36:45 ✓ Completed in 61ms.
+11:32:25 ▶ src/pages/about.astro
+11:32:25   └─ /about/index.html (+46ms) 
+11:32:25 ▶ src/pages/contact.astro
+11:32:25   └─ /contact/index.html (+12ms) 
+11:32:25 ▶ src/pages/financing.astro
+11:32:25   └─ /financing/index.html (+7ms) 
+11:32:25 ▶ src/pages/flagler-county.astro
+11:32:25   └─ /flagler-county/index.html (+7ms) 
+11:32:25 ▶ src/pages/flagler-county.astro
+11:32:25   └─ /service-areas/flagler-county/index.html (+6ms) 
+11:32:25 ▶ src/pages/index.astro
+11:32:25   └─ /index.html (+14ms) 
+11:32:25 ▶ src/pages/lake-county.astro
+11:32:25   └─ /lake-county/index.html (+7ms) 
+11:32:25 ▶ src/pages/lake-county.astro
+11:32:25   └─ /service-areas/lake-county/index.html (+6ms) 
+11:32:25 ▶ src/pages/orange-county.astro
+11:32:25   └─ /orange-county/index.html (+5ms) 
+11:32:25 ▶ src/pages/orange-county.astro
+11:32:25   └─ /service-areas/orange-county/index.html (+5ms) 
+11:32:25 ▶ src/pages/osceola-county.astro
+11:32:25   └─ /osceola-county/index.html (+8ms) 
+11:32:25 ▶ src/pages/osceola-county.astro
+11:32:25   └─ /service-areas/osceola-county/index.html (+4ms) 
+11:32:25 ▶ src/pages/polk-county.astro
+11:32:25   └─ /polk-county/index.html (+4ms) 
+11:32:25 ▶ src/pages/polk-county.astro
+11:32:25   └─ /service-areas/polk-county/index.html (+9ms) 
+11:32:25 ▶ src/pages/privacy-policy.astro
+11:32:25   └─ /privacy-policy/index.html (+6ms) 
+11:32:25 ▶ src/pages/roof-inspections.astro
+11:32:25   └─ /roof-inspections/index.html (+12ms) 
+11:32:25 ▶ src/pages/roof-inspections.astro
+11:32:25   └─ /roofing/roof-inspections/index.html (+6ms) 
+11:32:25 ▶ src/pages/roof-repair.astro
+11:32:25   └─ /roof-repair/index.html (+5ms) 
+11:32:25 ▶ src/pages/roof-repair.astro
+11:32:25   └─ /roofing/roof-repair/index.html (+5ms) 
+11:32:25 ▶ src/pages/roof-replacement.astro
+11:32:25   └─ /roof-replacement/index.html (+17ms) 
+11:32:25 ▶ src/pages/roof-replacement.astro
+11:32:25   └─ /roofing/roof-replacement/index.html (+5ms) 
+11:32:25 ▶ src/pages/roofing.astro
+11:32:25   └─ /roofing/index.html (+6ms) 
+11:32:25 ▶ src/pages/seminole-county.astro
+11:32:25   └─ /seminole-county/index.html (+4ms) 
+11:32:25 ▶ src/pages/seminole-county.astro
+11:32:25   └─ /service-areas/seminole-county/index.html (+4ms) 
+11:32:25 ▶ src/pages/service-areas.astro
+11:32:25   └─ /service-areas/index.html (+5ms) 
+11:32:25 ▶ src/pages/storm-damage.astro
+11:32:25   └─ /roofing/storm-damage/index.html (+5ms) 
+11:32:25 ▶ src/pages/storm-damage.astro
+11:32:25   └─ /storm-damage/index.html (+6ms) 
+11:32:25 ▶ src/pages/terms-of-use.astro
+11:32:25   └─ /terms-of-use/index.html (+3ms) 
+11:32:25 ▶ src/pages/volusia-county.astro
+11:32:25   └─ /service-areas/volusia-county/index.html (+6ms) 
+11:32:25 ▶ src/pages/volusia-county.astro
+11:32:25   └─ /volusia-county/index.html (+4ms) 
+11:32:25 ✓ Completed in 323ms.
 
  generating optimized images 
-09:36:45   ▶ /_astro/005.DrRuJwMX_1zgKQ9.webp (reused cache entry) (+1ms) (1/10)
-09:36:45   ▶ /_astro/001.l_HZN7d8_6UbTs.webp (reused cache entry) (+1ms) (2/10)
-09:36:45   ▶ /_astro/005.DrRuJwMX_1VHJEA.webp (reused cache entry) (+0ms) (3/10)
-09:36:45   ▶ /_astro/001.l_HZN7d8_yknGm.webp (reused cache entry) (+0ms) (4/10)
-09:36:45   ▶ /_astro/005.DrRuJwMX_Z1VfT6f.webp (reused cache entry) (+0ms) (5/10)
-09:36:45   ▶ /_astro/001.l_HZN7d8_1E0pFx.webp (reused cache entry) (+0ms) (6/10)
-09:36:45   ▶ /_astro/005.DrRuJwMX_ZKq05c.webp (reused cache entry) (+0ms) (7/10)
-09:36:45   ▶ /_astro/001.l_HZN7d8_2hJ0wj.webp (reused cache entry) (+0ms) (8/10)
-09:36:45   ▶ /_astro/001.l_HZN7d8_Z13ukrP.webp (reused cache entry) (+1ms) (9/10)
-09:36:45   ▶ /_astro/001.l_HZN7d8_1N1f9q.webp (reused cache entry) (+0ms) (10/10)
-09:36:45 ✓ Completed in 4ms.
+11:32:25   ▶ /_astro/001.l_HZN7d8_6UbTs.webp (reused cache entry) (+0ms) (1/10)
+11:32:25   ▶ /_astro/001.l_HZN7d8_yknGm.webp (reused cache entry) (+1ms) (2/10)
+11:32:25   ▶ /_astro/005.DrRuJwMX_1zgKQ9.webp (reused cache entry) (+2ms) (3/10)
+11:32:25   ▶ /_astro/005.DrRuJwMX_1VHJEA.webp (reused cache entry) (+0ms) (4/10)
+11:32:25   ▶ /_astro/001.l_HZN7d8_1E0pFx.webp (reused cache entry) (+0ms) (5/10)
+11:32:25   ▶ /_astro/005.DrRuJwMX_Z1VfT6f.webp (reused cache entry) (+0ms) (6/10)
+11:32:25   ▶ /_astro/001.l_HZN7d8_2hJ0wj.webp (reused cache entry) (+0ms) (7/10)
+11:32:25   ▶ /_astro/005.DrRuJwMX_ZKq05c.webp (reused cache entry) (+0ms) (8/10)
+11:32:25   ▶ /_astro/001.l_HZN7d8_Z13ukrP.webp (reused cache entry) (+0ms) (9/10)
+11:32:25   ▶ /_astro/001.l_HZN7d8_1N1f9q.webp (reused cache entry) (+0ms) (10/10)
+11:32:25 ✓ Completed in 4ms.
 
-09:36:45 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
-09:36:45 [@astrojs/vercel] Copying static files to .vercel/output/static
-09:36:45 [build] 3 page(s) built in 2.43s
-09:36:45 [build] Complete!
+11:32:25 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+11:32:25 [@astrojs/vercel] Copying static files to .vercel/output/static
+11:32:25 [build] 30 page(s) built in 3.38s
+11:32:25 [build] Complete!
 
