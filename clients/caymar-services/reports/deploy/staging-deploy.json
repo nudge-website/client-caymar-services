@@ -1,43 +1,45 @@
 {
-  "commit": "3db7f0aa5511416061ec05f770f3986aac4f22a3",
+  "commit": "693890321666f55cae4eada2ce3903f1927aed20",
   "state": "READY",
   "deployment": {
-    "alias": [],
+    "alias": [
+      "caymar-services-git-main-kushalriqs-projects.vercel.app"
+    ],
     "aliasAssigned": true,
     "aliasError": null,
     "automaticAliases": [
       "caymar-services-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1792575444736,
-    "buildingAt": 1792575445656,
+    "bootedAt": 1793192828448,
+    "buildingAt": 1793192829673,
     "buildSkipped": false,
-    "createdAt": 1792575444736,
+    "createdAt": 1793192828448,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1792575445656,
-      "timeToReady": 13523
+      "startTime": 1793192829673,
+      "timeToReady": 27397
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "repoId": 1418740015,
-      "sha": "3db7f0aa5511416061ec05f770f3986aac4f22a3"
+      "sha": "693890321666f55cae4eada2ce3903f1927aed20",
+      "repoId": 1418740015
     },
-    "id": "dpl_9Q3pZTYe8UdFaV3kLtUCGqrgkJXz",
-    "initReadyAt": 1792575459179,
+    "id": "dpl_EyCeq8dofJxzU6srScjfXQGCWhpx",
+    "initReadyAt": 1793192857070,
     "name": "caymar-services",
     "meta": {
       "githubCommitAuthorName": "Nudge studio server",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "deploy: mark the site origin so the staging build is not skipped",
+      "githubCommitMessage": "modifications: form routes for request and checklist, flat duplicate pages dropped instead of vercel.json redirects\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-caymar-services",
-      "githubCommitSha": "3db7f0aa5511416061ec05f770f3986aac4f22a3",
+      "githubCommitSha": "693890321666f55cae4eada2ce3903f1927aed20",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-caymar-services",
@@ -48,7 +50,8 @@
       "githubHost": "github.com",
       "githubCommitAuthorLogin": "kushalriq",
       "githubCommitVerification": "unverified",
-      "branchAlias": "caymar-services-git-main-kushalriqs-projects.vercel.app"
+      "branchAlias": "caymar-services-git-main-kushalriqs-projects.vercel.app",
+      "lambdaRuntimeStats": "{\"nodejs\":1}"
     },
     "originCacheRegion": "iad1",
     "project": {
@@ -57,7 +60,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1792575459179,
+    "ready": 1793192857070,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -71,7 +74,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "caymar-services-353anwhjy-kushalriqs-projects.vercel.app",
+    "url": "caymar-services-b7kh2nm0d-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -83,21 +86,27 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "caymar-services",
       "project_id": "prj_2V6GMDLLIralzi0ZMn9seoyHX2kH",
+      "deployment_id": "dpl_EyCeq8dofJxzU6srScjfXQGCWhpx",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "24.x",
     "lambdas": [
       {
-        "id": "bld_hftg4u2un",
-        "createdAt": 1792575443310,
+        "id": "bld_56jn7m4xz",
+        "createdAt": 1793192826296,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1792575443310,
-        "output": []
+        "readyStateAt": 1793192826296,
+        "output": [
+          {
+            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-1fda621aa2ded5ad69e5506c96b984b389__",
+            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-1fda621aa2ded5ad69e5506c96b984b389"
+          }
+        ]
       }
     ],
-    "aliasAssignedAt": 1792575459315,
+    "aliasAssignedAt": 1793192857270,
     "build": {
       "env": [
         "CI",
@@ -122,11 +131,14 @@
         "VERCEL_GIT_COMMIT_AUTHOR_NAME",
         "VERCEL_GIT_PULL_REQUEST_ID",
         "TURBO_PLATFORM_ENV",
+        "RESEND_API_KEY",
+        "FORMS_FROM",
         "VERCEL_DISCOVER_FOLDER_SIZES",
         "VERCEL_LAMBDA_OUTPUTS_AS_MIDDLEWARE",
         "VERCEL_NEXT_BUNDLED_SERVER",
         "VERCEL_SERVERLESS_FUNCTION_FAILOVER",
         "VERCEL_INVALIDATE_BUILD_CACHE_ON_SIZE_EXCEEDED",
+        "USE_RUST_LAYER_LATEST",
         "VERCEL_ENABLE_BUN_1_4_LAYER_INJECTION",
         "VERCEL_EDGE_FNS_ON_WORKERD",
         "VERCEL_EDGE_FNS_ON_WORKERD_UNBUNDLED_FORMAT",
@@ -161,8 +173,8 @@
         "VERCEL_FUNCTION_VSM_ENV_S3_ONLY",
         "VERCEL_ENABLE_WORKFLOW_CONSUMER_CHECK",
         "VERCEL_ENABLE_BUILD_CONTAINER_SOURCE_PREFETCH",
+        "VERCEL_ENABLE_CACHED_FILE_SIZES",
         "VERCEL_ENABLE_VERCEL_TOML",
-        "VERCEL_IMMUTABLE_STATIC_FILES_ENABLED",
         "VERCEL_USE_HASHED_ISR_CACHE_KEY",
         "VERCEL_ENABLE_STAGED_BUILD_CONTAINER_ROLLOUT",
         "VERCEL_ENABLE_BASIC_BUILD_MACHINES_ROUTING",
@@ -211,6 +223,7 @@
         "VERCEL_PROJECT_PRODUCTION_URL",
         "VERCEL_SKEW_PROTECTION_ENABLED",
         "VERCEL_DEPLOYMENT_KEY",
+        "VERCEL_IMMUTABLE_STATIC_FILES_ENABLED",
         "VERCEL_HASH_SALT",
         "VERCEL_OBSERVABILITY_CLIENT_CONFIG",
         "NEXT_PUBLIC_VERCEL_OBSERVABILITY_CLIENT_CONFIG",
@@ -264,11 +277,14 @@
       "VERCEL_GIT_COMMIT_AUTHOR_NAME",
       "VERCEL_GIT_PULL_REQUEST_ID",
       "TURBO_PLATFORM_ENV",
+      "RESEND_API_KEY",
+      "FORMS_FROM",
       "VERCEL_DISCOVER_FOLDER_SIZES",
       "VERCEL_LAMBDA_OUTPUTS_AS_MIDDLEWARE",
       "VERCEL_NEXT_BUNDLED_SERVER",
       "VERCEL_SERVERLESS_FUNCTION_FAILOVER",
       "VERCEL_INVALIDATE_BUILD_CACHE_ON_SIZE_EXCEEDED",
+      "USE_RUST_LAYER_LATEST",
       "VERCEL_ENABLE_BUN_1_4_LAYER_INJECTION",
       "VERCEL_EDGE_FNS_ON_WORKERD",
       "VERCEL_EDGE_FNS_ON_WORKERD_UNBUNDLED_FORMAT",
@@ -303,8 +319,8 @@
       "VERCEL_FUNCTION_VSM_ENV_S3_ONLY",
       "VERCEL_ENABLE_WORKFLOW_CONSUMER_CHECK",
       "VERCEL_ENABLE_BUILD_CONTAINER_SOURCE_PREFETCH",
+      "VERCEL_ENABLE_CACHED_FILE_SIZES",
       "VERCEL_ENABLE_VERCEL_TOML",
-      "VERCEL_IMMUTABLE_STATIC_FILES_ENABLED",
       "VERCEL_USE_HASHED_ISR_CACHE_KEY",
       "VERCEL_ENABLE_STAGED_BUILD_CONTAINER_ROLLOUT",
       "VERCEL_ENABLE_BASIC_BUILD_MACHINES_ROUTING",
@@ -353,6 +369,7 @@
       "VERCEL_PROJECT_PRODUCTION_URL",
       "VERCEL_SKEW_PROTECTION_ENABLED",
       "VERCEL_DEPLOYMENT_KEY",
+      "VERCEL_IMMUTABLE_STATIC_FILES_ENABLED",
       "VERCEL_HASH_SALT",
       "VERCEL_OBSERVABILITY_CLIENT_CONFIG",
       "NEXT_PUBLIC_VERCEL_OBSERVABILITY_CLIENT_CONFIG",
@@ -380,7 +397,7 @@
       "VERCEL_ENCRYPTED_ENV_FILENAME"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/9Q3pZTYe8UdFaV3kLtUCGqrgkJXz",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/EyCeq8dofJxzU6srScjfXQGCWhpx",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
@@ -391,8 +408,8 @@
         "cores": 4,
         "memory": 8192,
         "defaultPurchaseType": "standard",
-        "purchaseType": "standard",
         "machineSelectionType": "elastic",
+        "purchaseType": "standard",
         "selectionSource": "elastic-algorithm"
       }
     },
@@ -424,9 +441,11 @@
       "resourceConfig": {
         "buildMachine": {
           "defaultPurchaseType": "standard",
-          "purchaseType": "standard",
           "machineSelectionType": "elastic",
-          "selectionSource": "elastic-algorithm"
+          "purchaseType": "standard",
+          "selectionSource": "elastic-algorithm",
+          "cores": 4,
+          "memory": 8192
         },
         "buildQueue": {
           "configuration": "SKIP_NAMESPACE_QUEUE"
@@ -437,8 +456,8 @@
     "checks": {
       "deployment-alias": {
         "state": "succeeded",
-        "startedAt": 1792575444307,
-        "completedAt": 1792575444878
+        "startedAt": 1793192827972,
+        "completedAt": 1793192828623
       }
     }
   }

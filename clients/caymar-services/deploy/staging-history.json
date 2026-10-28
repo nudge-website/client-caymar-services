@@ -1,0 +1,32 @@
+{
+  "slug": "caymar-services",
+  "versions": [
+    {
+      "deployment": "dpl_9Q3pZTYe8UdFaV3kLtUCGqrgkJXz",
+      "url": "https://caymar-services-353anwhjy-kushalriqs-projects.vercel.app",
+      "commit": "3db7f0aa5511416061ec05f770f3986aac4f22a3",
+      "at": "2026-10-21T09:37:55Z",
+      "changes": [
+        "deploy: mark the site origin so the staging build is not skipped",
+        "sample: Planned the ledger and ran the tasks the studio holds credentials for. T",
+        "sample: Built the Caymar Roofing sample (home, storm damage, roof inspections) a"
+      ],
+      "recovered": true
+    },
+    {
+      "at": "2026-10-28T13:07:38Z",
+      "deployment": "dpl_EyCeq8dofJxzU6srScjfXQGCWhpx",
+      "url": "https://caymar-services-b7kh2nm0d-kushalriqs-projects.vercel.app",
+      "commit": "693890321666f55cae4eada2ce3903f1927aed20",
+      "changes": [
+        "modifications: form routes for request and checklist, flat duplicate pages dropped instead of vercel.json redirects",
+        "sample: the client chose the Janney option; the navy and gold sample is removed",
+        "modifications: Re-planned and re-staged the deploy tasks. The pre-deploy check failed o",
+        "verify: With the operator's approval I fixed both High findings directly, as CLA",
+        "lint: The automated lint was clean before and after (0 errors, 0 warnings). Th",
+        "build: Built the 16 missing pages (roofing hub, repair, replacement, service ar",
+        "copy: Wrote the words for the 16 pages the sample had not covered (the roofing"
+      ]
+    }
+  ]
+}

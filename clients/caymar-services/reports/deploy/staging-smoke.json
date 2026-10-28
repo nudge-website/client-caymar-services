@@ -1,6 +1,6 @@
 {
   "url": "https://caymar-services-staging.vercel.app",
-  "ran": "2026-10-21T09:37:53.368Z",
+  "ran": "2026-10-28T13:08:55.438Z",
   "results": [
     {
       "route": "/",
@@ -8,12 +8,92 @@
       "redirect": null
     },
     {
-      "route": "/storm-damage/",
+      "route": "/about/",
       "status": 200,
       "redirect": null
     },
     {
-      "route": "/roof-inspections/",
+      "route": "/contact/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/roofing/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/financing/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/terms-of-use/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/service-areas/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/privacy-policy/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/roofing/roof-repair/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/roofing/storm-damage/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/roofing/roof-inspections/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/roofing/roof-replacement/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/service-areas/lake-county/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/service-areas/polk-county/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/service-areas/orange-county/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/service-areas/flagler-county/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/service-areas/osceola-county/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/service-areas/volusia-county/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/service-areas/seminole-county/",
       "status": 200,
       "redirect": null
     }

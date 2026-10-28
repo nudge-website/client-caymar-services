@@ -106,7 +106,7 @@
       "id": "deploy-check",
       "title": "Check the build is deployable",
       "owner": "agent",
-      "state": "failed",
+      "state": "done",
       "needs": [
         "build"
       ],
@@ -116,7 +116,7 @@
       "paste": null,
       "value": null,
       "evidence": "reports/deploy/deploy-check.json",
-      "note": "3 problem(s): site/vercel.json sets 'redirects', which is forbidden: two upstream defects are open against generated redirect routes with trailingSlash \"always\". Put a redirect in vercel.json only, and curl it"
+      "note": null
     },
     {
       "id": "vercel-project",
@@ -140,7 +140,7 @@
     },
     {
       "id": "env-vars",
-      "title": "Environment variables (none to set)",
+      "title": "Set 2 environment variable(s)",
       "owner": "agent",
       "state": "done",
       "needs": [
@@ -151,10 +151,13 @@
       "expects": null,
       "paste": null,
       "value": {
-        "set": []
+        "set": [
+          "RESEND_API_KEY",
+          "FORMS_FROM"
+        ]
       },
       "evidence": null,
-      "note": "nothing to set, which is the normal case for a static site"
+      "note": null
     },
     {
       "id": "protection",
@@ -179,7 +182,7 @@
       "id": "staging-deploy",
       "title": "Put the site up for the client to see",
       "owner": "agent",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "vercel-project",
         "deploy-check",
@@ -193,23 +196,20 @@
       "value": {
         "url": "https://caymar-services-staging.vercel.app",
         "alias": "caymar-services-staging.vercel.app",
-        "deployment": "dpl_9Q3pZTYe8UdFaV3kLtUCGqrgkJXz",
-        "hashed": "https://caymar-services-353anwhjy-kushalriqs-projects.vercel.app",
-        "commit": "3db7f0aa5511416061ec05f770f3986aac4f22a3",
+        "deployment": "dpl_EyCeq8dofJxzU6srScjfXQGCWhpx",
+        "hashed": "https://caymar-services-b7kh2nm0d-kushalriqs-projects.vercel.app",
+        "commit": "693890321666f55cae4eada2ce3903f1927aed20",
         "state": "READY",
         "target": "staging"
       },
       "evidence": "reports/deploy/staging-deploy.json",
-      "note": "reopened: site/vercel.json predates the security headers",
-      "waiting_on": [
-        "deploy-check"
-      ]
+      "note": null
     },
     {
       "id": "staging-smoke",
       "title": "Check the staged routes answer",
       "owner": "agent",
-      "state": "blocked",
+      "state": "done",
       "needs": [
         "staging-deploy"
       ],
@@ -221,21 +221,34 @@
         "url": "https://caymar-services-staging.vercel.app",
         "routes": [
           "/",
-          "/storm-damage/",
-          "/roof-inspections/"
+          "/about/",
+          "/contact/",
+          "/roofing/",
+          "/financing/",
+          "/terms-of-use/",
+          "/service-areas/",
+          "/privacy-policy/",
+          "/roofing/roof-repair/",
+          "/roofing/storm-damage/",
+          "/roofing/roof-inspections/",
+          "/roofing/roof-replacement/",
+          "/service-areas/lake-county/",
+          "/service-areas/polk-county/",
+          "/service-areas/orange-county/",
+          "/service-areas/flagler-county/",
+          "/service-areas/osceola-county/",
+          "/service-areas/volusia-county/",
+          "/service-areas/seminole-county/"
         ]
       },
       "evidence": "reports/deploy/staging-smoke.json",
-      "note": "reopened: site/vercel.json predates the security headers",
-      "waiting_on": [
-        "staging-deploy"
-      ]
+      "note": null
     },
     {
       "id": "security",
       "title": "Check nothing leaks and the site is safe to publish",
       "owner": "agent",
-      "state": "blocked",
+      "state": "failed",
       "needs": [
         "staging-deploy"
       ],
@@ -243,12 +256,14 @@
       "steps": [],
       "expects": null,
       "paste": null,
-      "value": null,
-      "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "staging-deploy"
-      ]
+      "value": {
+        "url": "https://caymar-services-staging.vercel.app",
+        "mode": "staging",
+        "failing": 1,
+        "advisories": 0
+      },
+      "evidence": "reports/deploy/security-staging.json",
+      "note": "1 problem(s), first: 7 production dependencies have a known high or critical vulnerability: @astrojs/vercel (high), @vercel/routing-utils (high), astro (critical), path-to-regexp (high), sharp (high), zod (high), zod-to-ts (high), and this site has server routes that run them. The rest are defects in the site, which go back to build. The whole list is in reports/deploy/security-staging.md"
     },
     {
       "id": "client-approval",
@@ -272,7 +287,6 @@
       "evidence": null,
       "note": null,
       "waiting_on": [
-        "staging-smoke",
         "security"
       ]
     },
@@ -296,7 +310,6 @@
       "evidence": null,
       "note": null,
       "waiting_on": [
-        "deploy-check",
         "security",
         "client-approval"
       ]
@@ -430,5 +443,5 @@
       ]
     }
   ],
-  "updated": "2026-10-23T11:32:25Z"
+  "updated": "2026-10-28T13:08:57Z"
 }
