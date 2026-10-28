@@ -2,63 +2,6 @@
   "framework": "astro",
   "installCommand": "npm ci",
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- .",
-  "redirects": [
-    {
-      "source": "/roof-replacement/",
-      "destination": "/roofing/roof-replacement/",
-      "permanent": true
-    },
-    {
-      "source": "/roof-repair/",
-      "destination": "/roofing/roof-repair/",
-      "permanent": true
-    },
-    {
-      "source": "/roof-inspections/",
-      "destination": "/roofing/roof-inspections/",
-      "permanent": true
-    },
-    {
-      "source": "/storm-damage/",
-      "destination": "/roofing/storm-damage/",
-      "permanent": true
-    },
-    {
-      "source": "/orange-county/",
-      "destination": "/service-areas/orange-county/",
-      "permanent": true
-    },
-    {
-      "source": "/seminole-county/",
-      "destination": "/service-areas/seminole-county/",
-      "permanent": true
-    },
-    {
-      "source": "/osceola-county/",
-      "destination": "/service-areas/osceola-county/",
-      "permanent": true
-    },
-    {
-      "source": "/volusia-county/",
-      "destination": "/service-areas/volusia-county/",
-      "permanent": true
-    },
-    {
-      "source": "/lake-county/",
-      "destination": "/service-areas/lake-county/",
-      "permanent": true
-    },
-    {
-      "source": "/polk-county/",
-      "destination": "/service-areas/polk-county/",
-      "permanent": true
-    },
-    {
-      "source": "/flagler-county/",
-      "destination": "/service-areas/flagler-county/",
-      "permanent": true
-    }
-  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -44,6 +44,17 @@ function indexedPaths() {
           injectRoute({ pattern: path.replace(/\/$/, ""), entrypoint: `./src/pages/${page}.astro` });
         }
       },
+      // The flat copy of each page (/roof-replacement/) is a by-product of the
+      // flat file layout the studio's tooling needs. vercel.json may not
+      // carry redirects (docs/DEPLOYMENT-STANDARD.md), so rather than 301 the
+      // flat path it is not shipped: only the indexed path answers.
+      "astro:build:generated": async ({ dir }) => {
+        const { rm } = await import("node:fs/promises");
+        const { fileURLToPath } = await import("node:url");
+        for (const flat of FLAT) {
+          await rm(fileURLToPath(new URL(`.${flat}`, dir)), { recursive: true, force: true });
+        }
+      },
     },
   };
 }
