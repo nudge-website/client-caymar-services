@@ -23,83 +23,97 @@ const signup = site.footer.signup;
 ---
 
 <section class="band" id="checklist" aria-labelledby="checklist-title" data-placeholder={s.placeholder ? "true" : undefined}>
-  <div class="wrap band-inner">
-    <div class="band-copy">
-      <h2 id="checklist-title">{t(s.headline)}</h2>
-      <p>{t(s.lede)}</p>
-    </div>
-    <form class="band-form" action="/api/checklist/" method="post">
-      <label for="checklist-email">{signup?.label}</label>
-      <div class="band-row">
-        <input id="checklist-email" type="email" name="email" autocomplete="email" required />
-        <button type="submit" class="band-send">{list.label}</button>
+  <div class="wrap">
+    <div class="band-inner">
+      <div class="band-copy">
+        <h2 id="checklist-title">{t(s.headline)}</h2>
+        <p>{t(s.lede)}</p>
       </div>
-      <p class="band-note">{t(signup?.note)}</p>
-    </form>
+      <form class="band-form" action="/api/checklist/" method="post">
+        <label for="checklist-email">{signup?.label}</label>
+        <div class="band-row">
+          <input id="checklist-email" type="email" name="email" autocomplete="email" required />
+          <button type="submit" class="band-send">{list.label}</button>
+        </div>
+        <p class="band-note">{t(signup?.note)}</p>
+      </form>
+    </div>
   </div>
 </section>
 
 <style>
+  /* Option "janney": the reference's "download our guide" box. A concrete
+     panel under a heavy black outline, the headline in big capitals, and a
+     black button: the checklist is the second action, so it never takes
+     the orange that belongs to the primary. */
+  /* no top padding: it always follows a white section that has its own */
   .band {
-    padding-block: var(--space-2xl);
-    border-block: 1px solid var(--color-border);
-    background: var(--color-card);
+    padding-block: 0 var(--section-y);
   }
 
   .band-inner {
     display: grid;
-    gap: var(--space-lg);
+    gap: var(--space-xl);
     align-items: center;
+    padding: clamp(1.5rem, 1rem + 2.5vw, 3.5rem);
+    background: var(--color-concrete);
+    border: 3px solid var(--color-black);
+    box-shadow: 12px 12px 0 var(--color-orange);
+    margin-right: 12px;
   }
 
   .band h2 {
-    font-size: var(--text-title);
+    font-size: clamp(2.2rem, 1.6rem + 2.6vw, 3.8rem);
   }
 
   .band-copy p {
-    margin-top: 0.4rem;
+    margin-top: var(--space-md);
     color: var(--color-muted-foreground);
-    max-width: 48ch;
+    max-width: 44ch;
   }
 
   .band-form label {
     display: block;
     font-family: var(--font-head);
     font-size: var(--text-small);
-    font-weight: 650;
-    color: var(--color-navy);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-black);
   }
 
   .band-row {
     display: flex;
     flex-wrap: wrap;
     gap: 0.6rem;
-    margin-top: 0.4rem;
+    margin-top: 0.5rem;
   }
 
   .band-row input {
     flex: 1 1 14rem;
-    min-height: 48px;
-    padding: 0.6rem 0.8rem;
-    border: 1px solid #64748b;
-    border-radius: var(--radius);
+    min-width: 0;
+    min-height: 52px;
+    padding: 0.6rem 0.85rem;
+    border: 2px solid var(--color-black);
+    border-radius: 0;
     font: inherit;
     font-size: 1rem;
-    background: var(--color-card);
+    background: var(--color-paper);
   }
 
   .band-send {
-    flex: 0 0 auto;
-    min-height: 48px;
-    padding: 0.6rem 1.1rem;
-    border: 2px solid var(--color-navy);
-    border-radius: var(--radius);
-    background: transparent;
-    color: var(--color-navy);
+    flex: 0 1 auto;
+    min-height: 52px;
+    padding: 0.6rem 1.2rem;
+    border: 2px solid var(--color-black);
+    border-radius: 0;
+    background: var(--color-black);
+    color: #ffffff;
     font-family: var(--font-head);
-    font-size: var(--text-small);
-    font-weight: 700;
-    white-space: nowrap;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
     cursor: pointer;
     transition:
       background-color var(--dur-state) var(--ease-out),
@@ -107,12 +121,11 @@ const signup = site.footer.signup;
   }
 
   .band-send:hover {
-    background: var(--color-navy);
-    color: var(--color-on-navy);
+    background: var(--color-char-2);
   }
 
   .band-note {
-    margin-top: 0.5rem;
+    margin-top: 0.6rem;
     font-size: var(--text-label);
     color: var(--color-muted-foreground);
   }

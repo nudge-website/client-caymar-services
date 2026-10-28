@@ -1,11 +1,14 @@
 ---
 /**
- * Storm damage, section "head" (type-head). Where the Meta ads land after a
- * named storm, on a phone. No photograph of storm damage exists yet, and a
- * stock one is what the client asked us not to use, so the head is type on
- * navy: the headline, one line on what the page holds, the action and the
- * phone, all inside the first screen at 390x844. A different hero from the
- * home page on purpose: this visitor has a problem now, not a choice to make.
+ * Storm damage, section "head" (type-head), option "janney". Where the Meta
+ * ads land after a named storm, on a phone. Type on black, set huge: the
+ * question in white and the instruction after it in orange (the headline is
+ * printed whole from storm-damage.yaml and split at its question mark). The
+ * line, the action and the call sit in a white outlined box beside it at
+ * desktop, under it on a phone, inside the first screen at 390x844. A band
+ * of black and orange caution stripes closes it. No photograph: none of
+ * storm damage exists yet, and a stock one is what the client asked us not
+ * to use.
  */
 import { Icon } from "astro-icon/components";
 import { fact, action, type Site, type Section } from "../../lib/content";
@@ -19,65 +22,121 @@ const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
 const main = action(site, s.cta ?? "inspection");
 const call = action(site, "call");
+const headline = t(s.headline);
+const cut = headline.indexOf("? ");
+const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut + 2)] : [headline, ""];
 ---
 
-<section class="sh on-navy" aria-labelledby="sh-title">
+<section class="sh on-black" aria-labelledby="sh-title">
   <div class="wrap sh-inner">
-    <Icon class="sh-icon" name="ph:cloud-lightning" width="40" height="40" aria-hidden="true" />
-    <h1 id="sh-title">{t(s.headline)}</h1>
-    <p class="lede">{t(s.lede)}</p>
-    <div class="sh-actions">
-      <a class="action" href={main.target}>{main.label}</a>
-      <a class="tel-link" href={call.target}>
-        <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
-        <span>{call.label}</span>
-      </a>
+    <div class="sh-title">
+      <span class="sh-icon rise">
+        <Icon name="ph:cloud-lightning" width="34" height="34" aria-hidden="true" />
+      </span>
+      <h1 id="sh-title" class="rise rise-2">
+        {lead}
+        {tail && <span class="sh-tail">{tail}</span>}
+      </h1>
     </div>
-    <p class="sh-licence">{t("{facts.licence}")}</p>
+    <div class="sh-box rise rise-3">
+      <p class="lede">{t(s.lede)}</p>
+      <div class="sh-actions">
+        <a class="action" href={main.target}>
+          {main.label}
+          <Icon name="ph:arrow-right" width="20" height="20" aria-hidden="true" />
+        </a>
+        <a class="tel-link" href={call.target}>
+          <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+          <span>{call.label}</span>
+        </a>
+      </div>
+      <p class="sh-licence">
+        <Icon name="ph:shield-check" width="20" height="20" aria-hidden="true" />
+        <span>{t("{facts.licence}")}</span>
+      </p>
+    </div>
   </div>
+  <div class="sh-tape" aria-hidden="true"></div>
 </section>
 
 <style>
   .sh {
-    padding-block: clamp(2.5rem, 1.5rem + 4vw, 5.5rem);
-    border-bottom: 6px solid var(--color-gold);
+    position: relative;
+    padding-top: clamp(2rem, 1.2rem + 4vw, 6rem);
+    overflow: hidden;
   }
 
-  .sh-inner :global(.sh-icon) {
-    color: var(--color-gold);
+  .sh-inner {
+    display: grid;
+    gap: var(--space-xl);
+    padding-bottom: clamp(2.25rem, 1.5rem + 4vw, 6rem);
+  }
+
+  .sh-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 3.75rem;
+    height: 3.75rem;
+    background: var(--color-orange);
+    color: var(--color-on-orange);
   }
 
   .sh h1 {
-    margin-top: var(--space-md);
-    font-size: var(--text-display-hero);
-    max-width: 16ch;
+    margin-top: var(--space-lg);
+    font-size: clamp(3rem, 1.4rem + 6.6vw, 7.5rem);
+    line-height: 0.95;
+    letter-spacing: 0;
   }
 
-  .sh .lede {
-    margin-top: var(--space-md);
+  .sh-tail {
+    display: block;
+    color: var(--color-orange);
+  }
+
+  .sh-box .lede {
+    color: #e6e6e6;
   }
 
   .sh-actions {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-sm) var(--space-xl);
+    gap: 0.75rem;
     margin-top: var(--space-xl);
   }
 
-  .sh-actions .tel-link {
-    color: var(--color-on-navy);
-  }
-
-  .sh-actions .tel-link :global(svg),
   .sh-licence {
-    color: var(--color-gold);
-  }
-
-  .sh-licence {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
     margin-top: var(--space-xl);
     font-family: var(--font-head);
     font-size: var(--text-small);
-    font-weight: 650;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-steel);
+  }
+
+  .sh-licence :global(svg) {
+    color: var(--color-orange);
+  }
+
+  /* caution tape: a static band of stripes, drawn with a gradient */
+  .sh-tape {
+    height: 18px;
+    background: repeating-linear-gradient(-45deg, var(--color-orange) 0 18px, var(--color-black) 18px 36px);
+  }
+
+  @media (min-width: 1000px) {
+    .sh-inner {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: var(--space-3xl);
+      align-items: end;
+    }
+
+    .sh-box {
+      padding: var(--space-xl);
+      border: 3px solid #ffffff;
+    }
   }
 </style>

@@ -42,12 +42,14 @@ const id = `fr-${s.id}`;
 </section>
 
 <style>
+  /* Option "janney": each frame on a solid orange block off its corner, the
+     caption under it in condensed capitals. */
   .fr {
     padding-block: var(--section-y);
   }
 
   .fr-tint {
-    background: var(--color-muted);
+    background: var(--color-concrete);
   }
 
   .fr .lede {
@@ -81,22 +83,22 @@ const id = `fr-${s.id}`;
     position: absolute;
     inset: 0.9rem -0.9rem -0.9rem 0.9rem;
     z-index: -1;
-    border-radius: var(--radius);
-    background: var(--color-navy);
+    background: var(--color-orange);
   }
 
-  /* A height, never an aspect ratio: with the stand in's own min-height an
-     aspect ratio becomes a minimum width (14rem tall is 18.7rem wide at 4:3),
-     and three frames at 768px pushed the page to 837px (verify measured). */
   .fr-plate :global(.stand-in) {
     min-height: 13rem;
-    background-color: var(--color-muted);
+    background-color: var(--color-paper);
+    border-color: var(--color-black);
   }
 
   .fr-cap {
-    margin-top: var(--space-md);
-    font-size: var(--text-small);
-    color: var(--color-muted-foreground);
+    margin-top: var(--space-lg);
+    font-family: var(--font-head);
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-black);
   }
 
   @media (min-width: 700px) {

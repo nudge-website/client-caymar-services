@@ -6,7 +6,12 @@
  * after the jobs, because it is the promise; the checklist box before the
  * close; one line naming the other divisions at the very bottom.
  *
- * Layout families, in order: full bleed hero with an off grid panel, ruled
+ * Option "janney" reorders it the way the reference runs: the hero, the
+ * numbered steps straight under it, the black credentials band, the services
+ * as cards, the who pays switch, the work on black, the county tiles, the
+ * checklist box, the form, one line. (The sample's order follows.)
+ *
+ * Layout families, in the sample's order: full bleed hero with an off grid panel, ruled
  * index, segmented switch, layered frames, navy licence band, rhythm line
  * timeline, county split, signup band, form split, one line. Ten sections,
  * ten families, no two adjacent the same, no image and text splits in a row.
@@ -36,11 +41,11 @@ const t = (x: string | undefined) => fact(site, x);
 
 <Base page="home" title={t(page.title)} description={t(page.description)}>
   <HomeHero site={site} s={s.hero} />
+  <HomeProcess site={site} s={s.process} />
+  <HomeCredentials site={site} s={s.credentials} />
   <HomeJobs site={site} s={s.jobs} />
   <HomePaid site={site} s={s.paid} />
   <HomeWork site={site} s={s.work} />
-  <HomeCredentials site={site} s={s.credentials} />
-  <HomeProcess site={site} s={s.process} />
   <HomeAreas site={site} s={s.areas} />
   <HomeChecklist site={site} s={s.checklist} />
   <HomeRequest site={site} s={s.request} />

@@ -1,9 +1,11 @@
 ---
 /**
- * Storm damage, section "documents" (split-standin). What Caymar documents on
- * a storm inspection, as a checked list beside the photograph that will show
- * it. No storm damage photograph exists yet, so the frame is a stand in that
- * says what belongs in it.
+ * Storm damage, section "documents" (split-standin), option "janney". What
+ * Caymar documents on a storm inspection, on the concrete ground: a heavy
+ * ruled list, each line behind a black camera block, beside the frame for
+ * the photograph that will show it. No storm damage photograph exists yet, so
+ * the frame is a stand in that says what belongs in it, set on an orange
+ * block off its corner.
  */
 import { Icon } from "astro-icon/components";
 import { fact, type Site, type Section } from "../../lib/content";
@@ -21,9 +23,6 @@ const frame = s.items[0];
 
 <section class="docs" aria-labelledby="docs-title">
   <div class="wrap docs-inner">
-    <div class="docs-frame">
-      <StandIn site={site} title={t(frame?.title)} tall />
-    </div>
     <div class="docs-copy">
       <h2 id="docs-title">{t(s.headline)}</h2>
       <p class="lede">{t(s.lede)}</p>
@@ -31,12 +30,17 @@ const frame = s.items[0];
         {
           s.list.map((li) => (
             <li>
-              <Icon name="ph:camera" width="22" height="22" aria-hidden="true" />
+              <span class="docs-cam">
+                <Icon name="ph:camera" width="22" height="22" aria-hidden="true" />
+              </span>
               <span>{t(li)}</span>
             </li>
           ))
         }
       </ul>
+    </div>
+    <div class="docs-frame">
+      <StandIn site={site} title={t(frame?.title)} tall />
     </div>
   </div>
 </section>
@@ -44,17 +48,12 @@ const frame = s.items[0];
 <style>
   .docs {
     padding-block: var(--section-y);
-    background: var(--color-muted);
+    background: var(--color-concrete);
   }
 
   .docs-inner {
     display: grid;
     gap: var(--space-2xl);
-  }
-
-  .docs-frame {
-    min-height: 16rem;
-    display: grid;
   }
 
   .docs .lede {
@@ -65,24 +64,52 @@ const frame = s.items[0];
     list-style: none;
     margin: var(--space-xl) 0 0;
     padding: 0;
-    display: grid;
-    gap: var(--space-md);
+    border-top: 3px solid var(--color-black);
   }
 
   .docs-list li {
     display: grid;
     grid-template-columns: auto 1fr;
-    gap: 0.75rem;
+    gap: var(--space-md);
+    align-items: center;
+    padding-block: 0.85rem;
+    border-bottom: 1px solid var(--color-border);
+    font-weight: 500;
   }
 
-  .docs-list :global(svg) {
-    color: var(--color-navy);
-    margin-top: 0.15rem;
+  .docs-cam {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    background: var(--color-black);
+    color: var(--color-orange);
+  }
+
+  .docs-frame {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    min-height: 18rem;
+    margin: 0 1rem 1rem 0;
+  }
+
+  .docs-frame::before {
+    content: "";
+    position: absolute;
+    inset: 1rem -1rem -1rem 1rem;
+    z-index: -1;
+    background: var(--color-orange);
+  }
+
+  .docs-frame :global(.stand-in) {
+    background-color: var(--color-paper);
+    border-color: var(--color-black);
   }
 
   @media (min-width: 900px) {
     .docs-inner {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
       gap: var(--space-3xl);
       align-items: stretch;
     }

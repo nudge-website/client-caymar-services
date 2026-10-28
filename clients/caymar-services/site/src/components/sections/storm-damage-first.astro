@@ -1,9 +1,10 @@
 ---
 /**
- * Storm damage, section "first" (check-list). The first 48 hours, as a list
- * a frightened person can follow on a phone: an icon, a short instruction in
- * bold and one sentence under it. At desktop the list is one ruled column
- * beside the headline: five items in a grid would leave a hole.
+ * Storm damage, section "first" (check-list), option "janney". The first 48
+ * hours as a hard edged grid: six cells joined by heavy black rules, the
+ * headline in the first cell on black and the five things to do in the
+ * other five, each under a numbered tab, so the order reads at a glance on a
+ * frightened person's phone. Three by two at desktop, one column on a phone.
  */
 import { Icon } from "astro-icon/components";
 import { fact, type Site, type Section } from "../../lib/content";
@@ -15,23 +16,25 @@ interface Props {
 
 const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
+const n = (i: number) => String(i + 1).padStart(2, "0");
 ---
 
 <section class="first" aria-labelledby="first-title">
-  <div class="wrap first-inner">
-    <div class="first-head">
-      <h2 id="first-title">{t(s.headline)}</h2>
-      <p class="lede">{t(s.lede)}</p>
-    </div>
-    <ul class="first-list">
+  <div class="wrap">
+    <ul class="first-grid">
+      <li class="first-head on-black">
+        <h2 id="first-title">{t(s.headline)}</h2>
+        <p class="lede">{t(s.lede)}</p>
+      </li>
       {
-        s.items.map((it) => (
-          <li>
-            <Icon name={`ph:${it.icon}`} width="26" height="26" aria-hidden="true" />
-            <div>
-              <h3>{t(it.title)}</h3>
-              <p>{t(it.body)}</p>
+        s.items.map((it, i) => (
+          <li class="first-cell">
+            <div class="first-top">
+              <span class="num-tab" aria-hidden="true">{n(i)}</span>
+              <Icon name={`ph:${it.icon}`} width="30" height="30" aria-hidden="true" />
             </div>
+            <h3>{t(it.title)}</h3>
+            <p>{t(it.body)}</p>
           </li>
         ))
       }
@@ -44,48 +47,61 @@ const t = (x: string | undefined) => fact(site, x);
     padding-block: var(--section-y);
   }
 
-  .first-inner {
-    display: grid;
-    gap: var(--space-2xl);
-  }
-
-  .first .lede {
-    margin-top: var(--space-md);
-  }
-
-  .first-list {
+  .first-grid {
     list-style: none;
     margin: 0;
     padding: 0;
     display: grid;
-    gap: var(--space-xl);
+    gap: 3px;
+    background: var(--color-black);
+    border: 3px solid var(--color-black);
   }
 
-  .first-list li {
+  .first-head,
+  .first-cell {
+    padding: clamp(1.4rem, 1rem + 1.6vw, 2.5rem);
+  }
+
+  .first-head {
     display: grid;
-    grid-template-columns: auto 1fr;
+    align-content: end;
     gap: var(--space-md);
-    padding-top: var(--space-lg);
-    border-top: 1px solid var(--color-border);
   }
 
-  .first-list :global(svg) {
-    color: var(--color-gold-ink);
+  .first-head h2 {
+    font-size: clamp(2.6rem, 1.8rem + 3vw, 4.4rem);
   }
 
-  .first-list h3 {
-    font-size: 1.125rem;
+  .first-cell {
+    display: grid;
+    align-content: start;
+    gap: var(--space-md);
+    background: var(--color-paper);
   }
 
-  .first-list p {
-    margin-top: 0.3rem;
+  .first-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .first-top :global(svg) {
+    color: var(--color-orange-ink);
+  }
+
+  .first-cell p {
     color: var(--color-muted-foreground);
   }
 
-  @media (min-width: 1000px) {
-    .first-inner {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-      gap: var(--space-3xl);
+  @media (min-width: 700px) {
+    .first-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1100px) {
+    .first-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
   }
 </style>

@@ -28,10 +28,13 @@ const id = `tl-${s.id}`;
     <div>
       <ol class="tl-list">
         {
-          s.items.map((it) => (
+          s.items.map((it, i) => (
             <li>
-              <h3>{t(it.title)}</h3>
-              <p>{t(it.body)}</p>
+              <span class="num-tab" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+              <div>
+                <h3>{t(it.title)}</h3>
+                <p>{t(it.body)}</p>
+              </div>
             </li>
           ))
         }
@@ -42,12 +45,15 @@ const id = `tl-${s.id}`;
 </section>
 
 <style>
+  /* Option "janney": the steps hang off one heavy black rule, each behind a
+     black numbered tab, and the headline holds still beside them at
+     desktop. */
   .tl {
     padding-block: var(--section-y);
   }
 
   .tl-tint {
-    background: var(--color-muted);
+    background: var(--color-concrete);
   }
 
   .tl-inner {
@@ -62,34 +68,42 @@ const id = `tl-${s.id}`;
   .tl-list {
     list-style: none;
     margin: 0;
-    padding: 0 0 0 var(--space-xl);
-    border-left: 2px solid var(--color-navy);
+    padding: 0;
     display: grid;
     gap: var(--space-xl);
   }
 
   .tl-list li {
     position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-lg);
   }
 
-  .tl-list li::before {
+  .tl-list li:not(:last-child)::before {
     content: "";
     position: absolute;
-    left: calc(-1 * var(--space-xl) - 1px);
-    top: 0.6em;
-    width: 1.1rem;
-    height: 4px;
-    background: var(--color-gold);
+    left: calc(1.625rem - 1.5px);
+    top: 3.25rem;
+    bottom: calc(-1 * var(--space-xl));
+    width: 3px;
+    background: var(--color-black);
+  }
+
+  .tl-list h3 {
+    padding-top: 0.6rem;
   }
 
   .tl-list p {
-    margin-top: 0.35rem;
+    margin-top: 0.4rem;
     color: var(--color-muted-foreground);
     max-width: 54ch;
   }
 
   .tl-fine {
     margin-top: var(--space-xl);
+    padding-left: var(--space-md);
+    border-left: 4px solid var(--color-orange);
     font-size: var(--text-small);
     color: var(--color-muted-foreground);
     max-width: var(--measure);

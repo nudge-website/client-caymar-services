@@ -1,9 +1,10 @@
 ---
 /**
- * Roof inspections, section "honest" (statement). One sentence, set large,
- * answering the fear the brief names: being pushed into a replacement nobody
- * needed. Navy, centred, nothing else in it. The one centred block on the
- * page, because it is a statement and not a feature.
+ * Roof inspections, section "honest" (statement), option "janney". One
+ * sentence, set as large as the page allows in black capitals on solid
+ * orange, answering the fear the brief names: being pushed into a
+ * replacement nobody needed. Left aligned, with the paragraph under a black
+ * rule. Black on orange is 6.99:1.
  */
 import { fact, type Site, type Section } from "../../lib/content";
 
@@ -16,31 +17,32 @@ const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
 ---
 
-<section class="hon on-navy" aria-labelledby="hon-title">
+<section class="hon" aria-labelledby="hon-title">
   <div class="wrap hon-inner">
     <h2 id="hon-title">{t(s.headline)}</h2>
-    <p class="lede">{t(s.lede)}</p>
+    <p class="hon-lede">{t(s.lede)}</p>
   </div>
 </section>
 
 <style>
   .hon {
     padding-block: var(--section-y);
-    border-top: 6px solid var(--color-gold);
-  }
-
-  .hon-inner {
-    text-align: center;
+    background: var(--color-orange);
+    color: var(--color-black);
   }
 
   .hon h2 {
-    font-size: clamp(2rem, 1.4rem + 2.6vw, 3.4rem);
-    max-width: 20ch;
-    margin-inline: auto;
+    font-size: clamp(2.8rem, 1.4rem + 6vw, 7.5rem);
+    line-height: 0.95;
+    max-width: 14ch;
   }
 
-  .hon .lede {
-    margin: var(--space-lg) auto 0;
+  .hon-lede {
+    margin-top: var(--space-xl);
+    padding-top: var(--space-lg);
     max-width: 48ch;
+    border-top: 4px solid var(--color-black);
+    font-size: clamp(1.125rem, 1rem + 0.5vw, 1.4rem);
+    font-weight: 500;
   }
 </style>

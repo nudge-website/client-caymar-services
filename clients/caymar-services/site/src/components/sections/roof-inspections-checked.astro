@@ -1,10 +1,11 @@
 ---
 /**
- * Roof inspections, section "checked" (bento). What an inspection checks, six
- * things, as a gapless grid divided by hairlines: three by two at desktop,
- * two by three at tablet, one column on a phone. Six cells for six items, so
- * every row fills. The first cell is navy, which is where the eye lands and
- * where most roof trouble starts.
+ * Roof inspections, section "checked" (bento), option "janney". What an
+ * inspection checks, six things, as a hard ruled grid: heavy black rules
+ * between the cells, each with its icon in a black block and a number in the
+ * corner. The first cell is solid orange, which is where the eye lands and
+ * where most roof trouble starts. Three by two at desktop, two by three at
+ * tablet, one column on a phone: six cells, every row full.
  */
 import { Icon } from "astro-icon/components";
 import { fact, type Site, type Section } from "../../lib/content";
@@ -16,6 +17,7 @@ interface Props {
 
 const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
+const n = (i: number) => String(i + 1).padStart(2, "0");
 ---
 
 <section class="chk" aria-labelledby="chk-title">
@@ -24,8 +26,13 @@ const t = (x: string | undefined) => fact(site, x);
     <ul class="chk-grid">
       {
         s.items.map((it, i) => (
-          <li class:list={["chk-cell", { "on-navy": i === 0 }]}>
-            <Icon name={`ph:${it.icon}`} width="30" height="30" aria-hidden="true" />
+          <li class:list={["chk-cell", { "chk-hot": i === 0 }]}>
+            <div class="chk-top">
+              <span class="chk-icon">
+                <Icon name={`ph:${it.icon}`} width="28" height="28" aria-hidden="true" />
+              </span>
+              <span class="chk-n" aria-hidden="true">{n(i)}</span>
+            </div>
             <h3>{t(it.title)}</h3>
             <p>{t(it.body)}</p>
           </li>
@@ -38,7 +45,10 @@ const t = (x: string | undefined) => fact(site, x);
 <style>
   .chk {
     padding-block: var(--section-y);
-    background: var(--color-muted);
+  }
+
+  .chk h2 {
+    font-size: clamp(2.6rem, 1.6rem + 4vw, 5rem);
   }
 
   .chk-grid {
@@ -47,42 +57,62 @@ const t = (x: string | undefined) => fact(site, x);
     padding: 0;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: 1px;
-    background: var(--color-border);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius);
-    overflow: hidden;
+    gap: 3px;
+    background: var(--color-black);
+    border: 3px solid var(--color-black);
   }
 
   .chk-cell {
     display: grid;
     align-content: start;
-    gap: var(--space-sm);
-    padding: var(--space-xl);
-    background: var(--color-card);
+    gap: var(--space-md);
+    padding: clamp(1.4rem, 1rem + 1.4vw, 2.25rem);
+    background: var(--color-paper);
+    transition: background-color var(--dur-state) var(--ease-out);
   }
 
-  /* The scoped .chk-cell background outranks the global .on-navy, so the navy
-     cell restates its own ground (verify measured white on white without it). */
-  .chk-cell.on-navy {
-    background: var(--color-navy);
+  .chk-cell:not(.chk-hot):hover {
+    background: var(--color-concrete);
   }
 
-  .chk-cell :global(svg) {
-    color: var(--color-gold-ink);
+  .chk-hot {
+    background: var(--color-orange);
   }
 
-  .chk-cell.on-navy :global(svg) {
-    color: var(--color-gold);
+  .chk-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: var(--space-sm);
+  }
+
+  .chk-icon {
+    display: grid;
+    place-items: center;
+    width: 3.25rem;
+    height: 3.25rem;
+    background: var(--color-black);
+    color: var(--color-orange);
+  }
+
+  .chk-n {
+    font-family: var(--font-head);
+    font-size: 2.6rem;
+    font-weight: 700;
+    line-height: 0.8;
+    color: var(--color-border);
+  }
+
+  .chk-hot .chk-n {
+    color: var(--color-black);
   }
 
   .chk-cell p {
     color: var(--color-muted-foreground);
-    font-size: var(--text-small);
   }
 
-  .chk-cell.on-navy p {
-    color: var(--color-navy-soft);
+  .chk-hot p {
+    color: var(--color-black);
   }
 
   @media (min-width: 640px) {

@@ -24,10 +24,12 @@ const t = (x: string | undefined) => fact(site, x);
 const [licence, ...rest] = s.items;
 ---
 
-<section class="cred on-navy" aria-labelledby="cred-title">
-  <div class="wrap cred-inner">
-    <div class="cred-lead">
-      <h2 id="cred-title">{t(s.headline)}</h2>
+<section class="cred on-black" aria-labelledby="cred-title">
+  <div class="wrap">
+    <div class="cred-top">
+      <div class="cred-box">
+        <h2 id="cred-title">{t(s.headline)}</h2>
+      </div>
       {
         licence && (
           <p class="cred-licence">
@@ -37,11 +39,13 @@ const [licence, ...rest] = s.items;
         )
       }
     </div>
-    <ul class="cred-list">
+    <ul class="cred-list" style={`--n: ${rest.length}`}>
       {
         rest.map((it) => (
           <li>
-            <Icon name="ph:check-circle" width="24" height="24" aria-hidden="true" />
+            <span class="cred-tick">
+              <Icon name="ph:check-circle" width="24" height="24" aria-hidden="true" />
+            </span>
             <div>
               <h3>{t(it.title)}</h3>
               <p>{t(it.body)}</p>
@@ -54,43 +58,63 @@ const [licence, ...rest] = s.items;
 </section>
 
 <style>
+  /* Option "janney": the reference's boxed claim. The headline sits inside a
+     heavy white outline, the licence number beside it is the biggest type on
+     the band, in orange, and the three promises run under a rule. */
   .cred {
     padding-block: var(--section-y);
+    background:
+      repeating-linear-gradient(135deg, transparent 0 22px, rgb(255 255 255 / 0.025) 22px 23px),
+      var(--color-black);
   }
 
-  .cred-inner {
+  .cred-top {
     display: grid;
-    gap: var(--space-2xl);
+    gap: var(--space-xl);
+    align-items: center;
+  }
+
+  .cred-box {
+    padding: clamp(1.25rem, 1rem + 1.5vw, 2.25rem);
+    border: 3px solid #ffffff;
+  }
+
+  .cred-box h2 {
+    font-size: clamp(2rem, 1.4rem + 2.4vw, 3.4rem);
   }
 
   .cred-licence {
     display: grid;
-    gap: 0.4rem;
-    margin-top: var(--space-xl);
+    gap: 0.6rem;
+    min-width: 0;
   }
 
   .cred-kind {
-    color: var(--color-navy-soft);
-    font-size: var(--text-small);
+    font-family: var(--font-head);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-orange);
   }
 
   .cred-num {
     font-family: var(--font-head);
     font-size: var(--text-licence);
-    font-weight: 750;
-    line-height: 1;
-    letter-spacing: -0.01em;
-    color: var(--color-gold);
+    font-weight: 700;
+    line-height: 0.95;
+    text-transform: uppercase;
+    color: #ffffff;
     overflow-wrap: anywhere;
   }
 
   .cred-list {
     list-style: none;
-    margin: 0;
-    padding: 0;
+    margin: var(--space-2xl) 0 0;
+    padding: var(--space-xl) 0 0;
+    border-top: 1px solid var(--color-rule-dark);
     display: grid;
     gap: var(--space-xl);
-    align-content: center;
   }
 
   .cred-list li {
@@ -99,30 +123,34 @@ const [licence, ...rest] = s.items;
     gap: var(--space-md);
   }
 
-  .cred-list :global(svg) {
-    color: var(--color-gold);
-    margin-top: 0.1rem;
+  .cred-tick {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    background: var(--color-orange);
+    color: var(--color-on-orange);
   }
 
   .cred-list h3 {
-    font-size: 1.125rem;
+    font-size: 1.35rem;
   }
 
   .cred-list p {
-    margin-top: 0.25rem;
-    color: var(--color-navy-soft);
+    margin-top: 0.3rem;
+    color: var(--color-steel);
     font-size: var(--text-small);
   }
 
   @media (min-width: 900px) {
-    .cred-inner {
-      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    .cred-top {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
       gap: var(--space-3xl);
     }
 
     .cred-list {
-      padding-left: var(--space-2xl);
-      border-left: 1px solid rgb(255 255 255 / 0.16);
+      grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+      gap: var(--space-2xl);
     }
   }
 </style>

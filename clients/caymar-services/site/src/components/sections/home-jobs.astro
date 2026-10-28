@@ -1,13 +1,12 @@
 ---
 /**
- * The home page, section "jobs" (ruled-index). The library's "What we do":
- * the four services named by the job the homeowner has, not by our trade
- * names, each with the thing that drives the price. A ruled index rather than
- * cards: the four read top to bottom like a list a careful person would
- * write, and a phone shows them in the same order.
- *
- * Every row links to its service page at the path Google has indexed
- * (/roofing/<service>/); a row without an href prints as plain text.
+ * The home page, section "jobs" (ruled-index), option "janney". The four
+ * services, named by the job the homeowner has, as four heavy white cards on
+ * the concrete ground, the way the reference lays out its services: an
+ * orange icon block, the job in condensed capitals, one sentence, what drives
+ * the price in its own strip, and a black square arrow. The whole card is the
+ * link (the title's link is stretched over it), so the tap target is the
+ * card.
  */
 import { Icon } from "astro-icon/components";
 import { fact, type Site, type Section } from "../../lib/content";
@@ -19,33 +18,35 @@ interface Props {
 
 const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
+const n = (i: number) => String(i + 1).padStart(2, "0");
 ---
 
 <section class="jobs" aria-labelledby="jobs-title">
   <div class="wrap">
     <h2 id="jobs-title">{t(s.headline)}</h2>
-    <ul class="jobs-list">
+    <ul class="jobs-grid">
       {
-        s.items.map((it) => (
+        s.items.map((it, i) => (
           <li class="job">
-            <Icon class="job-icon" name={`ph:${it.icon}`} width="28" height="28" aria-hidden="true" />
-            <div class="job-what">
-              <h3>
-                {it.href ? (
-                  <a href={it.href}>
-                    {t(it.title)}
-                    <Icon name="ph:arrow-right" width="20" height="20" aria-hidden="true" />
-                  </a>
-                ) : (
-                  t(it.title)
-                )}
-              </h3>
-              <p>{t(it.body)}</p>
+            <div class="job-top">
+              <span class="job-icon">
+                <Icon name={`ph:${it.icon}`} width="30" height="30" aria-hidden="true" />
+              </span>
+              <span class="job-n" aria-hidden="true">{n(i)}</span>
             </div>
-            <p class="job-price">
-              <span class="job-price-k">{t(s.label)}</span>
-              <span>{t(it.label)}</span>
-            </p>
+            <h3>{it.href ? <a href={it.href}>{t(it.title)}</a> : t(it.title)}</h3>
+            <p class="job-body">{t(it.body)}</p>
+            <div class="job-foot">
+              <p class="job-price">
+                <span class="job-price-k">{t(s.label)}</span>
+                <span>{t(it.label)}</span>
+              </p>
+              {it.href && (
+                <span class="job-go" aria-hidden="true">
+                  <Icon name="ph:arrow-right" width="22" height="22" />
+                </span>
+              )}
+            </div>
           </li>
         ))
       }
@@ -56,82 +57,140 @@ const t = (x: string | undefined) => fact(site, x);
 <style>
   .jobs {
     padding-block: var(--section-y);
+    background: var(--color-concrete);
   }
 
   .jobs h2 {
-    max-width: 22ch;
+    max-width: 20ch;
   }
 
-  .jobs-list {
+  .jobs-grid {
     list-style: none;
     margin: var(--space-2xl) 0 0;
     padding: 0;
-    border-top: 2px solid var(--color-navy);
+    display: grid;
+    gap: var(--space-lg);
   }
 
   .job {
+    position: relative;
     display: grid;
-    grid-template-columns: auto 1fr;
-    gap: var(--space-sm) var(--space-lg);
-    padding-block: var(--space-xl);
-    border-bottom: 1px solid var(--color-border);
+    grid-template-rows: auto auto 1fr auto;
+    gap: var(--space-md);
+    padding: clamp(1.4rem, 1rem + 1.6vw, 2.25rem);
+    background: var(--color-paper);
+    border-top: 5px solid var(--color-black);
+    transition:
+      transform var(--dur-state) var(--ease-out),
+      box-shadow var(--dur-state) var(--ease-out),
+      border-color var(--dur-state) var(--ease-out);
   }
 
-  .job :global(.job-icon) {
-    color: var(--color-gold-ink);
-    margin-top: 0.1rem;
+  .job:hover {
+    transform: translateY(-4px);
+    border-top-color: var(--color-orange);
+    box-shadow: 0 22px 40px -28px rgb(0 0 0 / 0.45);
   }
 
-  .job-what p {
-    margin-top: 0.4rem;
-    color: var(--color-muted-foreground);
-    max-width: 52ch;
+  .job-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .job-icon {
+    display: grid;
+    place-items: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    background: var(--color-orange);
+    color: var(--color-on-orange);
+  }
+
+  .job-n {
+    font-family: var(--font-head);
+    font-size: 3.25rem;
+    font-weight: 700;
+    line-height: 0.8;
+    color: var(--color-border);
+  }
+
+  .job h3 {
+    font-size: clamp(1.6rem, 1.3rem + 1vw, 2.1rem);
   }
 
   .job h3 a {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    min-height: 44px;
-    margin-block: -0.6rem;
-    color: var(--color-navy);
-    text-decoration: underline;
-    text-decoration-color: var(--color-gold);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.3em;
+    color: inherit;
+    text-decoration: none;
   }
 
-  .job h3 a :global(svg) {
-    transition: transform var(--dur-state) var(--ease-out);
+  /* the title's link covers the card */
+  .job h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
   }
 
-  .job h3 a:hover :global(svg) {
-    transform: translateX(4px);
+  .job h3 a:focus-visible {
+    outline: none;
+  }
+
+  .job:has(a:focus-visible) {
+    outline: 3px solid var(--color-orange-ink);
+    outline-offset: 3px;
+  }
+
+  .job-body {
+    color: var(--color-muted-foreground);
+    max-width: 48ch;
+  }
+
+  .job-foot {
+    display: flex;
+    align-items: stretch;
+    gap: var(--space-md);
+    margin-top: var(--space-sm);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-border);
   }
 
   .job-price {
-    grid-column: 2;
+    flex: 1;
     display: grid;
-    gap: 0.15rem;
+    gap: 0.2rem;
     font-size: var(--text-small);
   }
 
   .job-price-k {
     font-family: var(--font-head);
-    font-weight: 650;
-    color: var(--color-navy);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-orange-ink);
   }
 
-  @media (min-width: 900px) {
-    .job {
-      grid-template-columns: auto minmax(0, 1.4fr) minmax(0, 1fr);
-      column-gap: var(--space-2xl);
-    }
+  .job-go {
+    flex: none;
+    align-self: end;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    background: var(--color-black);
+    color: #ffffff;
+    transition:
+      background-color var(--dur-state) var(--ease-out),
+      color var(--dur-state) var(--ease-out);
+  }
 
-    .job-price {
-      grid-column: 3;
-      padding-left: var(--space-xl);
-      border-left: 1px solid var(--color-border);
+  .job:hover .job-go {
+    background: var(--color-orange);
+    color: var(--color-on-orange);
+  }
+
+  @media (min-width: 760px) {
+    .jobs-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 </style>

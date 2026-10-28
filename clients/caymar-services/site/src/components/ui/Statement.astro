@@ -18,41 +18,45 @@ const t = (x: string | undefined) => fact(site, x);
 const id = `st-${s.id}`;
 ---
 
-<section class="st on-navy" aria-labelledby={id}>
+<section class="st" aria-labelledby={id}>
   <div class="wrap st-inner">
     <h2 id={id}>{t(s.headline)}</h2>
-    <p class="lede">{t(s.lede)}</p>
+    <p class="st-lede">{t(s.lede)}</p>
     {s.fine && <p class="st-fine">{t(s.fine)}</p>}
   </div>
 </section>
 
 <style>
+  /* Option "janney": the statement in black capitals on solid orange, left
+     aligned, the paragraph under a black rule. Black on orange is 6.99:1. */
   .st {
     padding-block: var(--section-y);
-    border-top: 6px solid var(--color-gold);
+    background: var(--color-orange);
+    color: var(--color-black);
   }
 
-  .st-inner {
-    text-align: center;
+  .st :focus-visible {
+    outline-color: var(--color-black);
   }
 
   .st h2 {
-    font-size: clamp(2rem, 1.4rem + 2.6vw, 3.4rem);
-    max-width: 20ch;
-    margin-inline: auto;
+    font-size: clamp(2.6rem, 1.4rem + 5vw, 6.5rem);
+    line-height: 0.96;
+    max-width: 16ch;
   }
 
-  .st .lede {
-    margin: var(--space-lg) auto 0;
+  .st-lede {
+    margin-top: var(--space-xl);
+    padding-top: var(--space-lg);
     max-width: 52ch;
+    border-top: 4px solid var(--color-black);
+    font-size: clamp(1.125rem, 1rem + 0.5vw, 1.4rem);
+    font-weight: 500;
   }
 
   .st-fine {
-    margin: var(--space-xl) auto 0;
-    max-width: 52ch;
-    padding-top: var(--space-md);
-    border-top: 1px solid rgb(255 255 255 / 0.16);
+    margin-top: var(--space-lg);
+    max-width: 60ch;
     font-size: var(--text-small);
-    color: var(--color-navy-soft);
   }
 </style>

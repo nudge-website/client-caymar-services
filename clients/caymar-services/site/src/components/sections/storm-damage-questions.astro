@@ -3,11 +3,11 @@
  * Storm damage, section "questions" (accordion). The questions a homeowner
  * actually asks after a storm, with real answers. Native <details>, so it
  * opens without JavaScript and with the keyboard; the answer fades and rises
- * in (opacity and transform only), and the caret turns. Reduced motion makes
- * both instant (tokens.css).
+ * in (opacity and transform only). Reduced motion makes both instant.
+ * Option "janney": heavy outlined boxes, the open one black, and the headline
+ * held still beside them at desktop with the primary action under it.
  */
-import { Icon } from "astro-icon/components";
-import { fact, type Site, type Section } from "../../lib/content";
+import { fact, action, type Site, type Section } from "../../lib/content";
 
 interface Props {
   site: Site;
@@ -16,18 +16,22 @@ interface Props {
 
 const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
+const main = action(site, "inspection");
 ---
 
 <section class="qs" aria-labelledby="qs-title">
   <div class="wrap qs-inner">
-    <h2 id="qs-title">{t(s.headline)}</h2>
-    <div class="qs-list">
+    <div class="qs-head">
+      <h2 id="qs-title">{t(s.headline)}</h2>
+      <a class="action" href={main.target}>{main.label}</a>
+    </div>
+    <div class="ac-list">
       {
         s.items.map((it) => (
           <details>
             <summary>
               <span>{t(it.title)}</span>
-              <Icon name="ph:caret-down" width="22" height="22" aria-hidden="true" />
+              <span class="ac-sign" aria-hidden="true" />
             </summary>
             <p>{t(it.body)}</p>
           </details>
@@ -47,12 +51,24 @@ const t = (x: string | undefined) => fact(site, x);
     gap: var(--space-2xl);
   }
 
-  .qs-list {
-    border-top: 2px solid var(--color-navy);
+  .qs-head {
+    display: grid;
+    justify-items: start;
+    gap: var(--space-xl);
+  }
+
+  .qs-head h2 {
+    font-size: clamp(2.4rem, 1.6rem + 3vw, 4.2rem);
+  }
+
+  .ac-list {
+    display: grid;
+    gap: 0.75rem;
   }
 
   details {
-    border-bottom: 1px solid var(--color-border);
+    border: 3px solid var(--color-black);
+    background: var(--color-paper);
   }
 
   summary {
@@ -60,46 +76,80 @@ const t = (x: string | undefined) => fact(site, x);
     align-items: center;
     justify-content: space-between;
     gap: var(--space-md);
-    min-height: 56px;
-    padding-block: var(--space-md);
+    min-height: 60px;
+    padding: 0.75rem 0.75rem 0.75rem var(--space-lg);
     font-family: var(--font-head);
-    font-size: 1.125rem;
-    font-weight: 650;
-    color: var(--color-navy);
+    font-size: clamp(1.1rem, 1rem + 0.4vw, 1.35rem);
+    font-weight: 600;
+    line-height: 1.2;
+    text-transform: uppercase;
+    color: var(--color-black);
     cursor: pointer;
     list-style: none;
+    transition:
+      background-color var(--dur-state) var(--ease-out),
+      color var(--dur-state) var(--ease-out);
   }
 
   summary::-webkit-details-marker {
     display: none;
   }
 
-  summary :global(svg) {
+  summary:hover {
+    background: var(--color-concrete);
+  }
+
+  details[open] summary {
+    background: var(--color-black);
+    color: #ffffff;
+  }
+
+  /* a plus drawn in an orange square, turned to a cross when open */
+  .ac-sign {
+    position: relative;
     flex: none;
-    color: var(--color-gold-ink);
+    width: 2.75rem;
+    height: 2.75rem;
+    background: var(--color-orange);
     transition: transform var(--dur-state) var(--ease-out);
   }
 
-  details[open] summary :global(svg) {
-    transform: rotate(180deg);
+  .ac-sign::before,
+  .ac-sign::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 16px;
+    height: 3px;
+    margin: -1.5px 0 0 -8px;
+    background: var(--color-black);
+  }
+
+  .ac-sign::after {
+    transform: rotate(90deg);
+  }
+
+  details[open] .ac-sign {
+    transform: rotate(45deg);
   }
 
   details p {
-    padding-bottom: var(--space-lg);
+    padding: var(--space-lg);
     max-width: var(--measure);
-    color: var(--color-muted-foreground);
+    color: var(--color-foreground);
   }
 
   @media (prefers-reduced-motion: no-preference) {
     details[open] p {
-      animation: qs-in var(--dur-swap) var(--ease-out);
+      animation: ac-in var(--dur-swap) var(--ease-out);
     }
   }
 
-  @keyframes qs-in {
+  @keyframes ac-in {
     from {
       opacity: 0;
-      transform: translateY(-4px);
+      transform: translateY(-6px);
     }
     to {
       opacity: 1;
@@ -109,8 +159,14 @@ const t = (x: string | undefined) => fact(site, x);
 
   @media (min-width: 900px) {
     .qs-inner {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
       gap: var(--space-3xl);
+      align-items: start;
+    }
+
+    .qs-head {
+      position: sticky;
+      top: calc(var(--rail-h) + var(--space-xl));
     }
   }
 </style>

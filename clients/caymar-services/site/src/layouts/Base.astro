@@ -2,18 +2,20 @@
 /**
  * The one layout. Every page takes it, so the bar and the footer are identical
  * everywhere. It owns <html lang>, the meta pair, the canonical, the skip
- * link, the tokens and the two self hosted families (Libre Franklin for
- * headings, Public Sans for reading; direction.md says why not the system's
- * EB Garamond).
+ * link, the tokens and the two self hosted families (Oswald, condensed and
+ * set in capitals, for headings; Archivo for reading), and, from 1024px, the
+ * orange side tab that carries the primary action on every page from 1360px (the
+ * reference's "instant estimate" tab, here the one primary action).
  *
  * No client framework and no motion library. At motion 3 the vocabulary is
  * hover, focus, the who pays switch and the questions opening, all CSS.
  */
-import "@fontsource-variable/libre-franklin/wght.css";
-import "@fontsource-variable/public-sans/wght.css";
+import "@fontsource-variable/oswald/wght.css";
+import "@fontsource-variable/archivo/wght.css";
 import "../styles/tokens.css";
 import SiteHeader from "../components/ui/SiteHeader.astro";
 import SiteFooter from "../components/ui/SiteFooter.astro";
+import { primaryAction } from "../lib/content";
 import { INDEXED } from "../lib/routes.mjs";
 import { getEntry } from "astro:content";
 
@@ -40,6 +42,7 @@ const canonical = Astro.site ? new URL(path, Astro.site).href : path;
 // printed from site.yaml; the address is split from its one field, in the
 // "street, city, ST zip" shape that field holds.
 const site = (await getEntry("site", "site"))!.data;
+const main = primaryAction(site);
 const [street, city, stateZip = ""] = site.address.split(",").map((x: string) => x.trim());
 const [region, postalCode] = stateZip.split(/\s+/);
 const ld = {
@@ -72,7 +75,7 @@ const ld = {
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta name="theme-color" content="#0b1f3a" />
+    <meta name="theme-color" content="#0e0e0e" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
@@ -85,6 +88,7 @@ const ld = {
       <slot />
     </main>
     <SiteFooter />
+    <a class="side-tab" href={main.target}><span>{main.label}</span></a>
 
     <style>
       .skip {
@@ -110,6 +114,39 @@ const ld = {
 
       main:focus {
         outline: none;
+      }
+
+      /* The side tab: fixed to the right edge, turned on its side, only
+         where it clears the content column (1360px and up). */
+      .side-tab {
+        display: none;
+      }
+
+      @media (min-width: 1360px) {
+        .side-tab {
+          position: fixed;
+          right: 0;
+          top: 50%;
+          z-index: 35;
+          display: block;
+          padding: 1.1rem 0.7rem;
+          background: var(--color-orange);
+          color: var(--color-on-orange);
+          font-family: var(--font-head);
+          font-size: 0.95rem;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          text-transform: uppercase;
+          text-decoration: none;
+          writing-mode: vertical-rl;
+          transform: translateY(-50%) rotate(180deg);
+          box-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.5);
+          transition: background-color var(--dur-state) var(--ease-out);
+        }
+
+        .side-tab:hover {
+          background: var(--color-orange-hot);
+        }
       }
     </style>
   </body>

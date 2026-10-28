@@ -1,6 +1,7 @@
 ---
 /**
- * The footer, on every page. The practical block a local business owes a
+ * The footer, on every page. Option "janney": black, an orange rule on top,
+ * the wordmark large, the number set big enough to read across a room. The practical block a local business owes a
  * visitor: the one roofing number as a tap to call link, the address, the
  * email, the licence printed the same way it is printed everywhere else
  * (site.facts.licence, a check "keep" line), and the pages.
@@ -20,17 +21,20 @@ const tel = site.phone;
 const mail = site.email;
 ---
 
-<footer class="foot on-navy">
+<footer class="foot on-black">
   <div class="wrap foot-grid">
     <div class="foot-who">
-      <p class="foot-name">{site.name}</p>
+      <p class="foot-name">
+        <span class="foot-a">{site.name.split(" ")[0]}</span>
+        <span class="foot-b">{site.name.split(" ").slice(1).join(" ")}</span>
+      </p>
       <p class="foot-line">{t(site.footer.line)}</p>
       <p class="foot-licence">{t("{facts.licence}")}</p>
     </div>
 
     <div class="foot-reach">
-      <a class="foot-row" href={call.target}>
-        <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+      <a class="foot-tel" href={call.target}>
+        <Icon name="ph:phone" width="26" height="26" aria-hidden="true" />
         <span>{tel}</span>
       </a>
       <a class="foot-row" href={`mailto:${mail}`}>
@@ -63,6 +67,7 @@ const mail = site.email;
 <style>
   .foot {
     background: var(--color-navy-deep);
+    border-top: 6px solid var(--color-orange);
     padding-block: var(--space-3xl) var(--space-xl);
     font-size: var(--text-small);
   }
@@ -73,29 +78,73 @@ const mail = site.email;
   }
 
   .foot-name {
+    display: grid;
     font-family: var(--font-head);
-    font-size: 1.35rem;
-    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 0.95;
+  }
+
+  .foot-a {
+    font-size: 2.6rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  .foot-b {
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.5em;
+    color: var(--color-orange);
   }
 
   .foot-line {
-    margin-top: 0.6rem;
-    max-width: 38ch;
-    color: var(--color-navy-soft);
+    margin-top: var(--space-lg);
+    max-width: 40ch;
+    color: var(--color-steel);
   }
 
   .foot-licence {
-    margin-top: 1rem;
-    color: var(--color-gold);
+    display: inline-block;
+    margin-top: var(--space-lg);
+    padding: 0.45rem 0.8rem;
+    border: 2px solid var(--color-orange);
+    color: #ffffff;
     font-family: var(--font-head);
-    font-weight: 650;
-    letter-spacing: 0.02em;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
   }
 
   .foot-reach {
     display: grid;
     align-content: start;
     gap: 0.25rem;
+    padding-top: var(--space-md);
+    border-top: 3px solid var(--color-orange);
+  }
+
+  .foot-tel {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 56px;
+    color: #ffffff;
+    font-family: var(--font-head);
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    transition: color var(--dur-state) var(--ease-out);
+  }
+
+  .foot-tel:hover {
+    color: var(--color-orange);
+  }
+
+  .foot-tel :global(svg),
+  .foot-row :global(svg) {
+    flex: none;
+    color: var(--color-orange);
   }
 
   .foot-row {
@@ -103,18 +152,20 @@ const mail = site.email;
     align-items: center;
     gap: 0.6rem;
     min-height: 44px;
-    color: var(--color-on-navy);
+    color: #ffffff;
     text-decoration: none;
+    overflow-wrap: anywhere;
   }
 
   a.foot-row:hover span {
     text-decoration: underline;
+    text-decoration-color: var(--color-orange);
     text-underline-offset: 0.25em;
   }
 
-  .foot-row :global(svg) {
-    flex: none;
-    color: var(--color-gold);
+  .foot-pages {
+    padding-top: var(--space-md);
+    border-top: 3px solid var(--color-orange);
   }
 
   .foot-pages ul {
@@ -122,7 +173,8 @@ const mail = site.email;
     margin: 0;
     padding: 0;
     display: grid;
-    gap: 0.25rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-lg);
   }
 
   .foot-pages a {
@@ -130,26 +182,27 @@ const mail = site.email;
     align-items: center;
     min-height: 44px;
     min-width: 44px;
-    color: var(--color-on-navy);
+    color: #ffffff;
     text-decoration: none;
+    transition: color var(--dur-state) var(--ease-out);
   }
 
   .foot-pages a:hover {
-    text-decoration: underline;
-    text-underline-offset: 0.25em;
+    color: var(--color-orange);
   }
 
   .foot-fine {
     margin-top: var(--space-2xl);
     padding-top: var(--space-lg);
-    border-top: 1px solid rgb(255 255 255 / 0.14);
-    color: var(--color-navy-soft);
+    border-top: 1px solid var(--color-rule-dark);
+    color: var(--color-steel);
     font-size: var(--text-label);
   }
 
-  @media (min-width: 768px) {
+  @media (min-width: 900px) {
     .foot-grid {
-      grid-template-columns: 1.4fr 1fr 0.8fr;
+      grid-template-columns: 1.3fr 1fr 1.1fr;
+      gap: var(--space-3xl);
     }
   }
 </style>

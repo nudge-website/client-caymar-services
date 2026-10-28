@@ -1,15 +1,11 @@
 ---
 /**
- * The home page, section "areas" (county-split). The library's "Areas
- * covered": named, no guessing. The seven counties from brief.proof as a two
- * column index, beside the Sanford office. No map: no static map image has
- * been made and an embedded map would be the site's only third party request
- * (the check praised it for having none). The priority towns are still to
- * come from Caymar, and the slot says so.
- *
- * Each county links to its page at /service-areas/<county>-county/, the paths
- * Google has indexed (studio-build). The row is the link, so the whole ruled
- * line is the tap target, with the arrow nudge the jobs index uses.
+ * The home page, section "areas" (county-split), option "janney". The seven
+ * counties as heavy outlined tiles, each a link to its county page at the
+ * path Google has indexed, and the Sanford office as the eighth tile in
+ * black: eight cells, so four by two at desktop and two by four on a phone,
+ * every row full. A tile fills orange on hover. No map: an embedded map would
+ * be the site's only third party request.
  */
 import { Icon } from "astro-icon/components";
 import { fact, type Site, type Section } from "../../lib/content";
@@ -24,135 +20,143 @@ const t = (x: string | undefined) => fact(site, x);
 ---
 
 <section class="areas" id="areas" aria-labelledby="areas-title">
-  <div class="wrap areas-inner">
-    <div>
+  <div class="wrap">
+    <div class="areas-head">
       <h2 id="areas-title">{t(s.headline)}</h2>
       <p class="lede">{t(s.lede)}</p>
-      <ul class="areas-list">
-        {
-          s.items.map((c) => (
-            <li>
-              {c.href ? (
-                <a href={c.href}>
-                  <span>{t(c.title)}</span>
-                  <Icon name="ph:arrow-right" width="20" height="20" aria-hidden="true" />
-                </a>
-              ) : (
-                <span class="areas-plain">{t(c.title)}</span>
-              )}
-            </li>
-          ))
-        }
-      </ul>
-      <p class="areas-note">{t(s.note)}</p>
     </div>
-    <aside class="areas-office" aria-label={t(s.label)}>
-      <Icon name="ph:map-pin" width="28" height="28" aria-hidden="true" />
-      <h3>{t(s.label)}</h3>
-      <p>{site.address}</p>
-      <p class="areas-houses">{t("{facts.houses}")}</p>
-    </aside>
+    <ul class="areas-grid">
+      {
+        s.items.map((c) => (
+          <li>
+            {c.href ? (
+              <a class="tile" href={c.href}>
+                <span>{t(c.title)}</span>
+                <Icon name="ph:arrow-right" width="22" height="22" aria-hidden="true" />
+              </a>
+            ) : (
+              <span class="tile">{t(c.title)}</span>
+            )}
+          </li>
+        ))
+      }
+      <li class="areas-office on-black">
+        <Icon name="ph:map-pin" width="26" height="26" aria-hidden="true" />
+        <h3>{t(s.label)}</h3>
+        <p>{site.address}</p>
+      </li>
+    </ul>
+    <div class="areas-notes">
+      <p>{t("{facts.houses}")}</p>
+      <p>{t(s.note)}</p>
+    </div>
   </div>
 </section>
 
 <style>
   .areas {
     padding-block: var(--section-y);
-    background: var(--color-muted);
   }
 
-  .areas-inner {
+  .areas-head {
     display: grid;
-    gap: var(--space-2xl);
+    gap: var(--space-md);
   }
 
-  .areas .lede {
-    margin-top: var(--space-md);
-  }
-
-  .areas-list {
+  .areas-grid {
     list-style: none;
-    margin: var(--space-xl) 0 0;
+    margin: var(--space-2xl) 0 0;
     padding: 0;
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    border-top: 2px solid var(--color-navy);
-    max-width: 30rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
   }
 
-  .areas-list li {
-    border-bottom: 1px solid var(--color-border);
-    font-family: var(--font-head);
-    font-size: 1.125rem;
-    font-weight: 650;
-    color: var(--color-navy);
-  }
-
-  .areas-list a,
-  .areas-plain {
+  .tile {
     display: flex;
-    align-items: center;
+    flex-direction: column;
     justify-content: space-between;
-    gap: var(--space-md);
-    min-height: 48px;
-    padding-block: 0.4rem;
-    color: var(--color-navy);
+    gap: var(--space-lg);
+    height: 100%;
+    min-height: 7.5rem;
+    box-sizing: border-box;
+    padding: var(--space-md) var(--space-md) var(--space-md);
+    border: 3px solid var(--color-black);
+    color: var(--color-black);
+    font-family: var(--font-head);
+    font-size: clamp(1.15rem, 1rem + 0.8vw, 1.6rem);
+    font-weight: 600;
+    line-height: 1.05;
+    text-transform: uppercase;
     text-decoration: none;
+    transition:
+      background-color var(--dur-state) var(--ease-out),
+      border-color var(--dur-state) var(--ease-out);
   }
 
-  .areas-list a :global(svg) {
-    flex: none;
-    color: var(--color-gold-ink);
+  .tile :global(svg) {
+    align-self: flex-end;
+    color: var(--color-orange-ink);
     transition: transform var(--dur-state) var(--ease-out);
   }
 
-  .areas-list a:hover span {
-    text-decoration: underline;
-    text-decoration-color: var(--color-gold);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.3em;
+  a.tile:hover {
+    background: var(--color-orange);
+    border-color: var(--color-orange);
   }
 
-  .areas-list a:hover :global(svg) {
+  a.tile:hover :global(svg) {
+    color: var(--color-black);
     transform: translateX(4px);
   }
 
-  .areas-note {
+  .areas-office {
+    display: grid;
+    align-content: start;
+    gap: 0.35rem;
+    padding: var(--space-md);
+    font-size: var(--text-small);
+  }
+
+  .areas-office :global(svg) {
+    color: var(--color-orange);
+  }
+
+  .areas-office h3 {
+    font-size: 1.3rem;
+  }
+
+  .areas-office p {
+    color: var(--color-steel);
+  }
+
+  .areas-notes {
+    display: grid;
+    gap: 0.35rem;
     margin-top: var(--space-lg);
     font-size: var(--text-small);
     color: var(--color-muted-foreground);
   }
 
-  .areas-office {
-    align-self: start;
-    padding: var(--space-xl);
-    border-radius: var(--radius);
-    background: var(--color-card);
-    border-left: 4px solid var(--color-gold);
-  }
-
-  .areas-office :global(svg) {
-    color: var(--color-gold-ink);
-  }
-
-  .areas-office h3 {
-    margin-top: var(--space-sm);
-  }
-
-  .areas-office p {
-    margin-top: var(--space-sm);
-  }
-
-  .areas-houses {
-    color: var(--color-muted-foreground);
-    font-size: var(--text-small);
-  }
-
   @media (min-width: 900px) {
-    .areas-inner {
-      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-      gap: var(--space-3xl);
+    .areas-head {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       align-items: end;
+      gap: var(--space-3xl);
+    }
+
+    .areas-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .tile {
+      min-height: 10rem;
+      padding: var(--space-lg);
+    }
+
+    .areas-office {
+      padding: var(--space-lg);
     }
   }
 </style>

@@ -21,9 +21,11 @@ const call = action(site, "call");
 const id = `th-${s.id}`;
 ---
 
-<section class="th on-navy" aria-labelledby={id}>
+<section class="th on-black" aria-labelledby={id}>
   <div class="wrap">
-    <Icon class="th-icon" name={`ph:${icon}`} width="40" height="40" aria-hidden="true" />
+    <span class="th-icon-box">
+      <Icon name={`ph:${icon}`} width="34" height="34" aria-hidden="true" />
+    </span>
     <h1 id={id}>{t(s.headline)}</h1>
     <p class="lede">{t(s.lede)}</p>
     <div class="th-actions">
@@ -38,46 +40,51 @@ const id = `th-${s.id}`;
 </section>
 
 <style>
+  /* Option "janney": type on black, set huge, the icon in an orange block,
+     a heavy orange rule to close it. */
   .th {
-    padding-block: clamp(2.5rem, 1.5rem + 4vw, 5.5rem);
-    border-bottom: 6px solid var(--color-gold);
+    padding-block: clamp(2.5rem, 1.5rem + 4vw, 6rem);
+    border-bottom: 8px solid var(--color-orange);
   }
 
-  .th :global(.th-icon) {
-    color: var(--color-gold);
+  .th-icon-box {
+    display: inline-grid;
+    place-items: center;
+    width: 3.75rem;
+    height: 3.75rem;
+    background: var(--color-orange);
+    color: var(--color-on-orange);
   }
 
   .th h1 {
-    margin-top: var(--space-md);
-    font-size: var(--text-display-hero);
-    max-width: 18ch;
+    margin-top: var(--space-lg);
+    font-size: clamp(2.8rem, 1.5rem + 5vw, 6.5rem);
+    line-height: 0.96;
+    letter-spacing: 0;
+    max-width: 16ch;
   }
 
   .th .lede {
-    margin-top: var(--space-md);
+    margin-top: var(--space-lg);
+    color: #e6e6e6;
   }
 
   .th-actions {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-sm) var(--space-xl);
+    gap: 0.75rem;
     margin-top: var(--space-xl);
-  }
-
-  .th-actions .tel-link {
-    color: var(--color-on-navy);
-  }
-
-  .th-actions .tel-link :global(svg),
-  .th-licence {
-    color: var(--color-gold);
   }
 
   .th-licence {
     margin-top: var(--space-xl);
+    padding-left: 0.75rem;
+    border-left: 3px solid var(--color-orange);
     font-family: var(--font-head);
     font-size: var(--text-small);
-    font-weight: 650;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-steel);
   }
 </style>

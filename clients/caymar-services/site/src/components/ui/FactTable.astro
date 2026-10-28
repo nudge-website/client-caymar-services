@@ -42,12 +42,14 @@ const id = `ft-${s.id}`;
 </section>
 
 <style>
+  /* Option "janney": a ruled table under a heavy black rule, each term in
+     orange capitals, its answer beside it. */
   .ft {
     padding-block: var(--section-y);
   }
 
   .ft-tint {
-    background: var(--color-muted);
+    background: var(--color-concrete);
   }
 
   .ft-inner {
@@ -61,20 +63,27 @@ const id = `ft-${s.id}`;
 
   .ft-list {
     margin: 0;
-    border-top: 2px solid var(--color-navy);
+    border-top: 4px solid var(--color-black);
   }
 
   .ft-row {
     display: grid;
-    gap: 0.25rem;
-    padding-block: var(--space-md);
+    gap: 0.3rem;
+    padding-block: var(--space-lg);
     border-bottom: 1px solid var(--color-border);
+  }
+
+  .ft-tint .ft-row {
+    border-bottom-color: #cfcbc2;
   }
 
   dt {
     font-family: var(--font-head);
-    font-weight: 650;
-    color: var(--color-navy);
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-black);
   }
 
   dd {
@@ -85,6 +94,8 @@ const id = `ft-${s.id}`;
 
   .ft-fine {
     margin-top: var(--space-lg);
+    padding-left: var(--space-md);
+    border-left: 4px solid var(--color-orange);
     font-size: var(--text-small);
     color: var(--color-muted-foreground);
     max-width: var(--measure);
@@ -94,6 +105,7 @@ const id = `ft-${s.id}`;
     .ft-row {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
       gap: var(--space-xl);
+      align-items: baseline;
     }
   }
 
@@ -101,6 +113,7 @@ const id = `ft-${s.id}`;
     .ft-inner {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
       gap: var(--space-3xl);
+      align-items: start;
     }
   }
 </style>

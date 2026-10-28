@@ -19,14 +19,15 @@ const t = (x: string | undefined) => fact(site, x);
 const id = `pb-${s.id}`;
 ---
 
-<section class="pb on-navy" aria-labelledby={id}>
+<section class="pb on-black" aria-labelledby={id}>
   <div class="wrap">
     <h2 id={id}>{t(s.headline)}</h2>
     {s.lede && <p class="lede">{t(s.lede)}</p>}
     <ol class="pb-path" style={`--n: ${s.items.length}`}>
       {
-        s.items.map((it) => (
+        s.items.map((it, i) => (
           <li>
+            <span class="num-tab" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
             <h3>{t(it.title)}</h3>
             <p>{t(it.body)}</p>
             {it.href && (
@@ -44,6 +45,8 @@ const id = `pb-${s.id}`;
 </section>
 
 <style>
+  /* Option "janney": on black, each move in an outlined box under an orange
+     numbered tab. */
   .pb {
     padding-block: var(--section-y);
   }
@@ -57,17 +60,24 @@ const id = `pb-${s.id}`;
     margin: var(--space-2xl) 0 0;
     padding: 0;
     display: grid;
-    gap: var(--space-xl);
+    gap: var(--space-md);
   }
 
   .pb-path li {
-    padding: var(--space-lg) 0 0;
-    border-top: 3px solid var(--color-gold);
+    display: grid;
+    align-content: start;
+    gap: var(--space-sm);
+    padding: var(--space-lg);
+    border: 2px solid rgb(255 255 255 / 0.35);
+  }
+
+  .pb-path .num-tab {
+    justify-self: start;
+    margin-bottom: var(--space-sm);
   }
 
   .pb-path p {
-    margin-top: 0.4rem;
-    color: var(--color-navy-soft);
+    color: var(--color-steel);
   }
 
   .pb-link {
@@ -76,17 +86,15 @@ const id = `pb-${s.id}`;
     gap: 0.5rem;
     min-height: 44px;
     margin-top: var(--space-sm);
-    color: var(--color-on-navy);
+    color: var(--color-orange);
     font-family: var(--font-head);
-    font-weight: 650;
-    text-decoration: underline;
-    text-decoration-color: var(--color-gold);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.3em;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
   }
 
   .pb-link :global(svg) {
-    color: var(--color-gold);
     transition: transform var(--dur-state) var(--ease-out);
   }
 
@@ -97,8 +105,10 @@ const id = `pb-${s.id}`;
   .pb-fine {
     margin-top: var(--space-2xl);
     max-width: var(--measure);
+    padding-left: var(--space-md);
+    border-left: 4px solid var(--color-orange);
     font-size: var(--text-small);
-    color: var(--color-navy-soft);
+    color: var(--color-steel);
   }
 
   @media (min-width: 900px) {

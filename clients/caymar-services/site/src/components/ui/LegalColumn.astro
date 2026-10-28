@@ -23,7 +23,7 @@ const t = (x: string | undefined) => fact(site, x);
 
 {
   head ? (
-    <section class="lg lg-head" aria-labelledby="lg-title">
+    <section class="lg lg-head on-black" aria-labelledby="lg-title">
       <div class="wrap">
         <div class="lg-col">
           <h1 id="lg-title">{t(head.headline)}</h1>
@@ -60,9 +60,18 @@ const t = (x: string | undefined) => fact(site, x);
 }
 
 <style>
+  /* Option "janney": the head on black, the reading column on white with each
+     heading in capitals under a heavy black rule. */
   .lg-head {
-    padding-block: clamp(2rem, 1.2rem + 3.5vw, 4.5rem) var(--space-2xl);
-    border-bottom: 1px solid var(--color-border);
+    padding-block: clamp(2rem, 1.2rem + 3.5vw, 5rem);
+    background: var(--color-black);
+    color: #ffffff;
+    border-bottom: 6px solid var(--color-orange);
+  }
+
+  .lg-head h1 {
+    color: #ffffff;
+    font-size: clamp(2.6rem, 1.5rem + 4vw, 5rem);
   }
 
   .lg-body {
@@ -73,21 +82,20 @@ const t = (x: string | undefined) => fact(site, x);
     max-width: var(--measure);
   }
 
-  .lg-head h1 {
-    font-size: var(--text-display-hero);
-  }
-
   .lg-updated {
-    margin-top: var(--space-sm);
+    margin-top: var(--space-md);
     font-family: var(--font-head);
     font-size: var(--text-small);
-    font-weight: 650;
-    color: var(--color-gold-ink);
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-orange);
   }
 
   .lg-head .lede {
     margin-top: var(--space-lg);
     max-width: none;
+    color: #e6e6e6;
   }
 
   .lg-part + .lg-part {
@@ -97,7 +105,7 @@ const t = (x: string | undefined) => fact(site, x);
   .lg-part h2 {
     font-size: var(--text-title);
     padding-top: var(--space-md);
-    border-top: 2px solid var(--color-navy);
+    border-top: 4px solid var(--color-black);
     scroll-margin-top: calc(var(--rail-h) + var(--space-md));
   }
 
@@ -109,11 +117,11 @@ const t = (x: string | undefined) => fact(site, x);
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    color: var(--color-navy);
+    color: var(--color-black);
     font-weight: 600;
     text-decoration: underline;
-    text-decoration-color: var(--color-gold);
-    text-decoration-thickness: 2px;
+    text-decoration-color: var(--color-orange);
+    text-decoration-thickness: 3px;
     text-underline-offset: 0.3em;
   }
 </style>

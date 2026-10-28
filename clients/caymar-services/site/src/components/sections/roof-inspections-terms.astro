@@ -1,9 +1,10 @@
 ---
 /**
- * Roof inspections, section "terms" (fact-table). The plain terms of the
- * inspection: what it costs, what it commits you to, how long it takes, who
- * comes. A definition list under the headline, ruled, with the bracketed
- * slots left visible where Caymar has not said yet.
+ * Roof inspections, section "terms" (fact-table), option "janney". The plain
+ * terms of the inspection on black: the headline set huge on the left, and
+ * the terms as a ruled table on the right, each question in orange capitals
+ * and its answer large in white. Bracketed slots stay visible where Caymar
+ * has not said yet.
  */
 import { fact, type Site, type Section } from "../../lib/content";
 
@@ -16,7 +17,7 @@ const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
 ---
 
-<section class="terms" aria-labelledby="terms-title">
+<section class="terms on-black" aria-labelledby="terms-title">
   <div class="wrap terms-inner">
     <h2 id="terms-title">{t(s.headline)}</h2>
     <dl class="terms-list">
@@ -42,33 +43,44 @@ const t = (x: string | undefined) => fact(site, x);
     gap: var(--space-2xl);
   }
 
+  .terms h2 {
+    font-size: clamp(2.6rem, 1.6rem + 4vw, 5rem);
+    max-width: 10ch;
+  }
+
   .terms-list {
     margin: 0;
-    border-top: 2px solid var(--color-navy);
+    border-top: 3px solid var(--color-orange);
   }
 
   .terms-row {
     display: grid;
-    gap: 0.25rem;
-    padding-block: var(--space-md);
-    border-bottom: 1px solid var(--color-border);
+    gap: 0.35rem;
+    padding-block: var(--space-lg);
+    border-bottom: 1px solid var(--color-rule-dark);
   }
 
   dt {
     font-family: var(--font-head);
-    font-weight: 650;
-    color: var(--color-navy);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-orange);
   }
 
   dd {
     margin: 0;
-    color: var(--color-foreground);
+    font-size: clamp(1.1rem, 1rem + 0.5vw, 1.4rem);
+    color: #ffffff;
+    overflow-wrap: anywhere;
   }
 
   @media (min-width: 700px) {
     .terms-row {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
       gap: var(--space-xl);
+      align-items: baseline;
     }
   }
 
@@ -76,6 +88,7 @@ const t = (x: string | undefined) => fact(site, x);
     .terms-inner {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
       gap: var(--space-3xl);
+      align-items: start;
     }
   }
 </style>

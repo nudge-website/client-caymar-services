@@ -17,15 +17,31 @@ const t = (x: string | undefined) => fact(site, x);
 ---
 
 <section class="div-line" aria-label={site.name}>
-  <div class="wrap">
+  <div class="wrap div-inner">
     {s.body.map((p) => <p>{t(p)}</p>)}
   </div>
 </section>
 
 <style>
   .div-line {
-    padding-block: var(--space-xl);
+    padding-block: var(--space-lg);
+    background: var(--color-concrete);
+    border-top: 1px solid var(--color-border);
     font-size: var(--text-small);
     color: var(--color-muted-foreground);
+  }
+
+  .div-inner {
+    display: flex;
+    gap: var(--space-md);
+    align-items: baseline;
+  }
+
+  .div-inner::before {
+    content: "";
+    flex: none;
+    width: 10px;
+    height: 10px;
+    background: var(--color-orange);
   }
 </style>

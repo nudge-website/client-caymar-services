@@ -93,9 +93,12 @@ const icons = ["shield-check", "bank", "money"];
 </section>
 
 <style>
+  /* Option "janney": the switch is a row of square chips like the
+     reference's gallery filter (black outline, black fill when chosen), and
+     the chosen route opens in a black panel with orange numbered steps. */
   .paid {
     padding-block: var(--section-y);
-    background: var(--color-muted);
+    background: var(--color-paper);
   }
 
   .paid h2 {
@@ -111,10 +114,6 @@ const icons = ["shield-check", "bank", "money"];
     margin-top: var(--space-xl);
   }
 
-  /* The radios are the real controls and the labels are what a finger
-     touches. Each radio keeps a 44px box (so nothing measures as a tiny
-     target), sits invisibly under the first tab and lets the pointer through
-     to the labels. */
   .paid-radio {
     position: absolute;
     top: 0;
@@ -126,16 +125,11 @@ const icons = ["shield-check", "bank", "money"];
     pointer-events: none;
   }
 
-  /* the segmented control */
   .paid-switch {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 4px;
-    padding: 4px;
-    border-radius: calc(var(--radius) + 4px);
-    background: var(--color-card);
-    border: 1px solid var(--color-border);
-    max-width: 40rem;
+    gap: 0.5rem;
+    max-width: 44rem;
   }
 
   .paid-tab {
@@ -144,14 +138,17 @@ const icons = ["shield-check", "bank", "money"];
     align-items: center;
     justify-content: center;
     gap: 0.3rem;
-    min-height: 56px;
+    min-height: 60px;
     padding: 0.5rem;
-    border-radius: var(--radius);
-    color: var(--color-navy);
+    border: 3px solid var(--color-black);
+    color: var(--color-black);
     font-family: var(--font-head);
-    font-size: var(--text-small);
-    font-weight: 650;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
     text-align: center;
+    line-height: 1.1;
     cursor: pointer;
     transition:
       background-color var(--dur-state) var(--ease-out),
@@ -159,51 +156,50 @@ const icons = ["shield-check", "bank", "money"];
   }
 
   .paid-tab:hover {
-    background: var(--color-muted);
+    background: var(--color-concrete);
   }
 
   .paid-tab :global(svg) {
-    color: var(--color-gold-ink);
+    color: var(--color-orange-ink);
     transition: color var(--dur-state) var(--ease-out);
   }
 
   #paid-r1:checked ~ .paid-switch .paid-t1,
   #paid-r2:checked ~ .paid-switch .paid-t2,
   #paid-r3:checked ~ .paid-switch .paid-t3 {
-    background: var(--color-navy);
-    color: var(--color-on-navy);
+    background: var(--color-black);
+    color: #ffffff;
   }
 
   #paid-r1:checked ~ .paid-switch .paid-t1 :global(svg),
   #paid-r2:checked ~ .paid-switch .paid-t2 :global(svg),
   #paid-r3:checked ~ .paid-switch .paid-t3 :global(svg) {
-    color: var(--color-gold);
+    color: var(--color-orange);
   }
 
   #paid-r1:focus-visible ~ .paid-switch .paid-t1,
   #paid-r2:focus-visible ~ .paid-switch .paid-t2,
   #paid-r3:focus-visible ~ .paid-switch .paid-t3 {
-    outline: 3px solid var(--color-ring);
-    outline-offset: 2px;
+    outline: 3px solid var(--color-orange-ink);
+    outline-offset: 3px;
   }
 
-  /* the three panels share one cell, so the section never jumps */
   .paid-panels {
     display: grid;
-    margin-top: var(--space-lg);
+    margin-top: 0.75rem;
   }
 
   .paid-panel {
     grid-area: 1 / 1;
     display: grid;
-    gap: var(--space-lg) var(--space-2xl);
-    padding: clamp(1.4rem, 1rem + 2vw, 2.5rem);
-    border-radius: var(--radius);
-    background: var(--color-card);
-    border-top: 4px solid var(--color-gold);
+    gap: var(--space-xl) var(--space-3xl);
+    padding: clamp(1.5rem, 1rem + 2.5vw, 3.25rem);
+    background: var(--color-black);
+    color: #ffffff;
+    border-left: 8px solid var(--color-orange);
     opacity: 0;
     visibility: hidden;
-    transform: translateY(6px);
+    transform: translateY(8px);
     transition:
       opacity var(--dur-swap) var(--ease-out),
       transform var(--dur-swap) var(--ease-out),
@@ -222,56 +218,66 @@ const icons = ["shield-check", "bank", "money"];
       visibility 0s;
   }
 
+  .paid-intro h3 {
+    color: #ffffff;
+    font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+  }
+
   .paid-intro p {
-    margin-top: 0.6rem;
-    color: var(--color-muted-foreground);
+    margin-top: 0.75rem;
+    color: var(--color-steel);
     max-width: 48ch;
   }
 
   .paid-intro .paid-who {
-    color: var(--color-navy);
-    font-weight: 600;
+    color: var(--color-orange);
+    font-family: var(--font-head);
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
   }
 
   .paid-steps {
     list-style: none;
     margin: 0;
     padding: 0;
-    counter-reset: none;
+    counter-reset: step;
     display: grid;
     gap: var(--space-md);
   }
 
   .paid-steps li {
-    position: relative;
-    padding-left: 1.6rem;
+    counter-increment: step;
+    display: grid;
+    grid-template-columns: 2.75rem 1fr;
+    gap: var(--space-md);
+    align-items: start;
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--color-rule-dark);
   }
 
   .paid-steps li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0.55em;
-    width: 0.6rem;
-    height: 0.6rem;
-    border: 2px solid var(--color-gold-ink);
-    border-radius: 50%;
+    content: counter(step, decimal-leading-zero);
+    display: grid;
+    place-items: center;
+    height: 2.75rem;
+    background: var(--color-orange);
+    color: var(--color-on-orange);
+    font-family: var(--font-head);
+    font-size: 1.25rem;
+    font-weight: 700;
   }
 
-  .paid-steps li:not(:last-child)::after {
-    content: "";
-    position: absolute;
-    left: calc(0.3rem);
-    top: calc(0.55em + 0.85rem);
-    bottom: calc(-1 * var(--space-md) + 0.1rem);
-    width: 2px;
-    background: var(--color-border);
+  .paid-steps li:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
   }
 
   .paid-fine {
     font-size: var(--text-label);
-    color: var(--color-muted-foreground);
-    border-top: 1px solid var(--color-border);
+    color: var(--color-steel);
+    border-top: 1px solid var(--color-rule-dark);
     padding-top: var(--space-md);
   }
 
@@ -286,7 +292,7 @@ const icons = ["shield-check", "bank", "money"];
 
     .paid-tab {
       flex-direction: row;
-      gap: 0.5rem;
+      gap: 0.6rem;
     }
   }
 </style>

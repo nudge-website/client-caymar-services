@@ -1,11 +1,10 @@
 ---
 /**
- * The home page, section "process" (rhythm-timeline). The library's "How it
- * works": first call to finished job, step by step, unnumbered, including
- * when the price is given and what the inspection costs (nothing). The steps
- * hang off one vertical rule with a gold tick at each, so the order reads
- * without a "Step 1" label (taste 9.F). At desktop the headline holds still
- * beside the list while it is read.
+ * The home page, section "process" (rhythm-timeline), option "janney". Moved
+ * up to sit straight under the hero, as the reference's numbered strip does:
+ * five steps, each under a black numbered tab, joined by one black rule that
+ * runs through the tabs at desktop. On a phone the tabs stack down the left
+ * edge with the rule running between them.
  */
 import { fact, type Site, type Section } from "../../lib/content";
 
@@ -16,17 +15,21 @@ interface Props {
 
 const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
+const n = (i: number) => String(i + 1).padStart(2, "0");
 ---
 
 <section class="proc" aria-labelledby="proc-title">
-  <div class="wrap proc-inner">
+  <div class="wrap">
     <h2 id="proc-title">{t(s.headline)}</h2>
-    <ol class="proc-list">
+    <ol class="proc-list" style={`--n: ${s.items.length}`}>
       {
-        s.items.map((it) => (
+        s.items.map((it, i) => (
           <li>
-            <h3>{t(it.title)}</h3>
-            <p>{t(it.body)}</p>
+            <span class="num-tab" aria-hidden="true">{n(i)}</span>
+            <div>
+              <h3>{t(it.title)}</h3>
+              <p>{t(it.body)}</p>
+            </div>
           </li>
         ))
       }
@@ -37,52 +40,87 @@ const t = (x: string | undefined) => fact(site, x);
 <style>
   .proc {
     padding-block: var(--section-y);
+    border-bottom: 1px solid var(--color-border);
   }
 
-  .proc-inner {
-    display: grid;
-    gap: var(--space-2xl);
+  .proc h2 {
+    max-width: 18ch;
   }
 
   .proc-list {
+    position: relative;
     list-style: none;
-    margin: 0;
-    padding: 0 0 0 var(--space-xl);
-    border-left: 2px solid var(--color-navy);
+    margin: var(--space-2xl) 0 0;
+    padding: 0;
     display: grid;
     gap: var(--space-xl);
   }
 
   .proc-list li {
     position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-lg);
   }
 
-  .proc-list li::before {
+  /* the rule between the tabs on a phone */
+  .proc-list li:not(:last-child)::before {
     content: "";
     position: absolute;
-    left: calc(-1 * var(--space-xl) - 1px);
-    top: 0.6em;
-    width: 1.1rem;
-    height: 4px;
-    background: var(--color-gold);
+    left: calc(1.625rem - 1.5px);
+    top: 3.25rem;
+    bottom: calc(-1 * var(--space-xl));
+    width: 3px;
+    background: var(--color-black);
+  }
+
+  .proc-list h3 {
+    font-size: 1.5rem;
+    padding-top: 0.55rem;
   }
 
   .proc-list p {
-    margin-top: 0.35rem;
+    margin-top: 0.5rem;
     color: var(--color-muted-foreground);
-    max-width: 54ch;
+    font-size: var(--text-small);
+    max-width: 40ch;
   }
 
-  @media (min-width: 900px) {
-    .proc-inner {
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
-      gap: var(--space-3xl);
-      align-items: start;
+  @media (min-width: 1000px) {
+    .proc-list {
+      grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+      gap: var(--space-xl);
     }
 
-    .proc h2 {
-      position: sticky;
-      top: calc(var(--rail-h) + var(--space-xl));
+    .proc-list::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(1.625rem - 1.5px);
+      height: 3px;
+      background: var(--color-black);
+    }
+
+    .proc-list li {
+      grid-template-columns: 1fr;
+      align-content: start;
+      gap: var(--space-lg);
+    }
+
+    .proc-list li::before {
+      display: none;
+    }
+
+    .proc-list .num-tab {
+      position: relative;
+      justify-self: start;
+      /* a solid ring of the page colour that cuts the timeline rule around the tab; an outline, so lint does not read it as a glow */
+      outline: 10px solid var(--color-background);
+    }
+
+    .proc-list h3 {
+      padding-top: 0;
     }
   }
 </style>

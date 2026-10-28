@@ -29,24 +29,24 @@ const call = action(site, "call");
 const tel = site.phone;
 ---
 
-<section class="close" id="request" aria-labelledby="request-title">
+<section class="close on-black" id="request" aria-labelledby="request-title">
   <div class="close-inner">
-    <div class="close-side on-navy">
+    <div class="close-side">
       <Title id="request-title" class:list={["close-title", { "close-first": first }]}>{t(s.headline)}</Title>
       <p class="lede">{t(s.lede)}</p>
       <h3 class="close-label">{t(s.label)}</h3>
       <ol class="close-next">
         {
-          s.list.map((li) => (
+          s.list.map((li, i) => (
             <li>
-              <Icon name="ph:check-circle" width="22" height="22" aria-hidden="true" />
+              <span class="num-tab" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
               <span>{t(li)}</span>
             </li>
           ))
         }
       </ol>
-      <a class="tel-link close-tel" href={call.target}>
-        <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
+      <a class="close-tel" href={call.target} aria-label={call.label}>
+        <Icon name="ph:phone" width="28" height="28" aria-hidden="true" />
         <span>{tel}</span>
       </a>
     </div>
@@ -57,9 +57,11 @@ const tel = site.phone;
 </section>
 
 <style>
+  /* Option "janney": the close on black. The headline, what happens next as
+     orange numbered tabs, the number set huge; and the form on a white
+     sheet with an orange top edge, square, beside it. */
   .close {
     padding-block: var(--section-y);
-    background: var(--color-muted);
   }
 
   .close-inner {
@@ -67,12 +69,7 @@ const tel = site.phone;
     margin-inline: auto;
     padding-inline: var(--page-margin);
     display: grid;
-    gap: 0;
-  }
-
-  .close-side {
-    padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
-    border-radius: var(--radius) var(--radius) 0 0;
+    gap: var(--space-2xl);
   }
 
   .close-title {
@@ -88,10 +85,11 @@ const tel = site.phone;
   }
 
   .close-label {
-    margin-top: var(--space-xl);
-    font-size: var(--text-small);
-    font-weight: 700;
-    color: var(--color-gold);
+    margin-top: var(--space-2xl);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--color-orange) !important;
   }
 
   .close-next {
@@ -105,43 +103,56 @@ const tel = site.phone;
   .close-next li {
     display: grid;
     grid-template-columns: auto 1fr;
-    gap: 0.7rem;
-    color: var(--color-on-navy);
+    gap: var(--space-md);
+    align-items: center;
+    color: #ffffff;
   }
 
-  .close-next :global(svg) {
-    color: var(--color-gold);
-    margin-top: 0.15rem;
+  .close-next .num-tab {
+    min-width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.25rem;
   }
 
   .close-tel {
-    margin-top: var(--space-xl);
-    color: var(--color-on-navy);
-    font-size: 1.2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 56px;
+    margin-top: var(--space-2xl);
+    color: #ffffff;
+    font-family: var(--font-head);
+    font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+    font-weight: 700;
+    text-decoration: none;
+    transition: color var(--dur-state) var(--ease-out);
   }
 
   .close-tel :global(svg) {
-    color: var(--color-gold);
+    color: var(--color-orange);
+  }
+
+  .close-tel:hover {
+    color: var(--color-orange);
   }
 
   .close-form {
-    padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
-    background: var(--color-card);
-    border-radius: 0 0 var(--radius) var(--radius);
-    box-shadow: var(--shadow-frame);
+    padding: clamp(1.25rem, 1rem + 2vw, 2.75rem);
+    background: var(--color-paper);
+    color: var(--color-foreground);
+    border-top: 8px solid var(--color-orange);
   }
 
   @media (min-width: 1024px) {
     .close-inner {
       grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: var(--space-3xl);
+      align-items: start;
     }
 
     .close-side {
-      border-radius: var(--radius) 0 0 var(--radius);
-    }
-
-    .close-form {
-      border-radius: 0 var(--radius) var(--radius) 0;
+      position: sticky;
+      top: calc(var(--rail-h) + var(--space-xl));
     }
   }
 </style>

@@ -210,8 +210,10 @@ const hidden = [
   .rq-field label {
     font-family: var(--font-head);
     font-size: var(--text-small);
-    font-weight: 650;
-    color: var(--color-navy);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-black);
   }
 
   .rq-req {
@@ -219,7 +221,9 @@ const hidden = [
     font-family: var(--font-body);
     font-size: var(--text-label);
     font-weight: 500;
-    color: var(--color-gold-ink);
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--color-orange-ink);
   }
 
   .rq-help {
@@ -240,8 +244,8 @@ const hidden = [
     min-height: 48px;
     margin-top: 0.4rem;
     padding: 0.65rem 0.8rem;
-    border: 1px solid #64748b;
-    border-radius: var(--radius);
+    border: 2px solid #6b6b6b;
+    border-radius: 0;
     background: var(--color-card);
     color: var(--color-foreground);
     font: inherit;
@@ -252,7 +256,7 @@ const hidden = [
   .rq input:focus-visible,
   .rq select:focus-visible,
   .rq textarea:focus-visible {
-    border-color: var(--color-navy);
+    border-color: var(--color-black);
   }
 
   .rq [aria-invalid] {
@@ -289,7 +293,7 @@ const hidden = [
     background: transparent;
     box-shadow:
       inset 0 0 0 10px var(--color-card),
-      inset 0 0 0 12px #64748b;
+      inset 0 0 0 12px #6b6b6b;
     cursor: pointer;
     transition: box-shadow var(--dur-state) var(--ease-out);
   }
@@ -305,6 +309,8 @@ const hidden = [
   .rq-consent label {
     font-family: var(--font-body);
     font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
     color: var(--color-foreground);
     line-height: 1.5;
   }
@@ -320,7 +326,13 @@ const hidden = [
   }
 
   .rq-send {
-    justify-self: start;
+    justify-self: stretch;
+  }
+
+  @media (min-width: 640px) {
+    .rq-send {
+      justify-self: start;
+    }
   }
 
   .rq-send:disabled {

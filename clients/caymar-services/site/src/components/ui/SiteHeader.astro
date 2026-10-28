@@ -1,8 +1,9 @@
 ---
 /**
  * The bar. A horizontal bar across the top of every page, always (CLAUDE.md).
- * Opaque white with a hairline beneath it: the hero photograph is bright sky
- * and palms, and a translucent bar over it would lose the wordmark.
+ * Option "janney": solid black, white links, the call as an orange outlined
+ * box and the primary action as the orange fill, the way the reference's bar
+ * carries its two buttons. A 3px orange rule under it at every width.
  *
  * At 1024px and up it is one line, 72px: the wordmark, the links, the phone
  * (as a number from 1100px) and the primary action in gold. Below 1024px it
@@ -61,7 +62,7 @@ const [first, ...rest] = site.name.split(" ");
         <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
         <span class="bar-tel-num">{tel}</span>
       </a>
-      <a class="action bar-action" href={main.target}>{main.label}</a>
+      <a class="bar-action" href={main.target}>{main.label}</a>
     </div>
   </div>
 </header>
@@ -72,13 +73,14 @@ const [first, ...rest] = site.name.split(" ");
     inset: 0 0 auto 0;
     z-index: 40;
     height: var(--rail-h);
-    background: var(--color-card);
-    border-bottom: 1px solid var(--color-border);
+    background: var(--color-black);
+    border-bottom: 3px solid var(--color-orange);
+    box-sizing: border-box;
   }
 
   .bar-inner {
     height: 100%;
-    max-width: var(--wide);
+    max-width: calc(var(--wide) + 8rem);
     margin-inline: auto;
     padding-inline: var(--page-margin);
     display: flex;
@@ -90,50 +92,44 @@ const [first, ...rest] = site.name.split(" ");
 
   .mark {
     order: 1;
-    display: inline-flex;
-    align-items: baseline;
-    gap: 0.35rem;
-    min-height: 52px;
-    align-items: center;
-    color: var(--color-navy);
+    display: inline-grid;
+    align-content: center;
+    min-height: 56px;
+    color: #ffffff;
     text-decoration: none;
     font-family: var(--font-head);
-    line-height: 1;
+    line-height: 0.95;
+    text-transform: uppercase;
     white-space: nowrap;
   }
 
   .mark-a {
-    font-size: 1.35rem;
-    font-weight: 800;
-    letter-spacing: 0.02em;
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
   }
 
   .mark-b {
-    font-size: 1.35rem;
-    font-weight: 400;
-    color: var(--color-gold-ink);
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.42em;
+    color: var(--color-orange);
   }
 
-  /* min-width: 0 (verify, 2026-10-22): without it the nav, a flex item, grew
-     to its content (419px inside a 390px bar), so the list below never
-     scrolled and About sat off screen, unreachable at 360 to 414px. */
   nav {
     order: 3;
     flex: 1 0 100%;
     min-width: 0;
-    border-top: 1px solid var(--color-border);
+    border-top: 1px solid rgb(255 255 255 / 0.12);
   }
 
-  /* Five links since build. Under about 400px they are wider than the
-     screen, so the row scrolls sideways (centred when it fits, start
-     aligned when it does not) rather than clipping a label or wrapping it. */
   nav ul {
     display: flex;
     justify-content: safe center;
     flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
-    gap: 0.15rem;
+    gap: 0.1rem;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -143,19 +139,25 @@ const [first, ...rest] = site.name.split(" ");
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    padding-inline: 0.4rem;
-    color: var(--color-foreground);
-    font-size: var(--text-label);
-    font-weight: 600;
+    padding-inline: 0.32rem;
+    color: #ffffff;
+    font-size: 0.8125rem;
+    font-weight: 500;
     text-decoration: none;
     white-space: nowrap;
-    border-bottom: 2px solid transparent;
-    transition: border-color var(--dur-state) var(--ease-out);
+    box-shadow: inset 0 -3px 0 transparent;
+    transition:
+      box-shadow var(--dur-state) var(--ease-out),
+      color var(--dur-state) var(--ease-out);
   }
 
-  nav a:hover,
+  nav a:hover {
+    color: var(--color-orange);
+  }
+
   nav a[aria-current="page"] {
-    border-bottom-color: var(--color-gold);
+    color: var(--color-orange);
+    box-shadow: inset 0 -3px 0 var(--color-orange);
   }
 
   .bar-actions {
@@ -163,28 +165,46 @@ const [first, ...rest] = site.name.split(" ");
     margin-inline-start: auto;
     display: flex;
     align-items: center;
-    gap: 1.1rem;
+    gap: 0.6rem;
   }
 
-  .bar-tel {
+  .bar-tel,
+  .bar-action {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 0.45rem;
-    min-width: 44px;
-    min-height: 44px;
-    border-radius: var(--radius);
-    background: var(--color-navy);
-    color: var(--color-on-navy);
+    min-width: 48px;
+    min-height: 48px;
+    box-sizing: border-box;
     font-family: var(--font-head);
-    font-weight: 650;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
     text-decoration: none;
     white-space: nowrap;
-    transition: background-color var(--dur-state) var(--ease-out);
+    transition:
+      background-color var(--dur-state) var(--ease-out),
+      color var(--dur-state) var(--ease-out);
+  }
+
+  .bar-tel {
+    border: 2px solid var(--color-orange);
+    color: #ffffff;
+  }
+
+  .bar-tel :global(svg) {
+    color: var(--color-orange);
   }
 
   .bar-tel:hover {
-    background: #16325a;
+    background: var(--color-orange);
+    color: var(--color-on-orange);
+  }
+
+  .bar-tel:hover :global(svg) {
+    color: var(--color-on-orange);
   }
 
   .bar-tel-num {
@@ -193,55 +213,56 @@ const [first, ...rest] = site.name.split(" ");
 
   .bar-action {
     display: none;
+    padding: 0.5rem 1rem;
+    background: var(--color-orange);
+    color: var(--color-on-orange);
+    border: 2px solid var(--color-orange);
   }
 
-  /* From 640px the primary action fits on the first line of the masthead. */
+  .bar-action:hover {
+    background: var(--color-orange-hot);
+  }
+
   @media (min-width: 640px) {
     .bar-action {
       display: inline-flex;
-      min-height: 44px;
-      padding: 0.55rem 1rem;
-      font-size: var(--text-small);
     }
   }
 
-  /* From 1024px everything sits on one 72px line. */
   @media (min-width: 1024px) {
     .bar-inner {
       flex-wrap: nowrap;
-      column-gap: 1.75rem;
+      column-gap: 2rem;
     }
 
     nav {
       order: 2;
-      flex: 0 1 auto;
+      flex: 1 1 auto;
       border-top: 0;
     }
 
     nav ul {
-      gap: 1rem;
+      justify-content: flex-end;
+      gap: 1.1rem;
     }
 
     nav a {
-      font-size: var(--text-small);
-      padding-inline: 0.15rem;
+      font-size: 1rem;
+      font-weight: 500;
+      padding-inline: 0.1rem;
+      min-height: 84px;
+      box-sizing: border-box;
     }
 
     .bar-actions {
       order: 3;
+      margin-inline-start: 0;
     }
   }
 
-  @media (min-width: 1100px) {
+  @media (min-width: 1180px) {
     .bar-tel {
-      background: transparent;
-      color: var(--color-navy);
-      min-width: 0;
-    }
-
-    .bar-tel:hover {
-      background: transparent;
-      color: var(--color-secondary);
+      padding-inline: 0.9rem;
     }
 
     .bar-tel-num {

@@ -1,230 +1,94 @@
 # Design System Master File
 
-> **LOGIC:** When building a specific page, first check `design-system/pages/[page-name].md`.
-> If that file exists, its rules **override** this Master file.
-> If not, strictly follow the rules below.
-
----
-
 **Project:** caymar-services
-**Generated:** 2026-10-21 06:50:16
-**Category:** Legal Services
-**Design Dials:** Variance 4/10 (Balanced / Modern) | Motion 3/10 (Subtle) | Density 4/10 (Standard)
+**Option:** janney, chosen by the client on 2026-10-28 (staged at caymar-option-janney.vercel.app)
+**Replaces:** the generated "Legal Services" system (authority navy and trust gold, 2026-10-21), removed at the client's choice
+**Design Dials:** Variance 5/10 | Motion 3/10 (Subtle) | Density 4/10 (Standard)
+
+The feel is taken from the client's "Bold" reference, Janney Roofing: near black
+grounds, one loud orange, tall condensed capitals, square edges, numbered black
+tabs and hard section changes between black, white and a warm concrete grey.
+Nothing of theirs is copied but the attitude.
+
+The live values are in `site/src/styles/tokens.css`. This file says what they
+are and the rules for using them.
 
 ---
 
-## Global Rules
+## Colour
 
-### Color Palette
+| Role | Hex | CSS variable | Use |
+|------|-----|--------------|-----|
+| Black | `#0E0E0E` | `--color-black` | grounds, headings on light, the primary button's text |
+| Char | `#161616` | `--color-char` | raised panels on black |
+| Char 2 | `#222222` | `--color-char-2` | a second step on black |
+| Orange | `#F07C1B` | `--color-orange` | the primary fill; text on black |
+| Orange hot | `#FF8F33` | `--color-orange-hot` | hover on the orange fill |
+| Orange ink | `#B84A08` | `--color-orange-ink` | orange as text on white or concrete; the focus ring |
+| Steel | `#B8B8B8` | `--color-steel` | secondary text on black |
+| Concrete | `#F3F2EF` | `--color-concrete` | the light alternate ground |
+| White | `#FFFFFF` | `--color-background` | the page |
+| Foreground | `#141414` | `--color-foreground` | body text |
+| Muted text | `#555555` | `--color-muted-foreground` | secondary text on light |
+| Border | `#D9D6CF` | `--color-border` | rules on light |
+| Rule on dark | `rgb(255 255 255 / 0.14)` | `--color-rule-dark` | rules on black |
+| Destructive | `#B91C1C` | `--color-destructive` | form errors |
 
-| Role | Hex | CSS Variable |
-|------|-----|--------------|
-| Primary | `#1E3A8A` | `--color-primary` |
-| On Primary | `#FFFFFF` | `--color-on-primary` |
-| Secondary | `#1E40AF` | `--color-secondary` |
-| On Secondary | `#FFFFFF` | `--color-on-secondary` |
-| Accent/CTA | `#B45309` | `--color-accent` |
-| On Accent/CTA | `#FFFFFF` | `--color-on-accent` |
-| Background | `#F8FAFC` | `--color-background` |
-| Foreground | `#0F172A` | `--color-foreground` |
-| Card | `#FFFFFF` | `--color-card` |
-| Card Foreground | `#0F172A` | `--color-card-foreground` |
-| Muted | `#E9EEF5` | `--color-muted` |
-| Muted Foreground | `#475569` | `--color-muted-foreground` |
-| Border | `#CBD5E1` | `--color-border` |
-| Destructive | `#DC2626` | `--color-destructive` |
-| On Destructive | `#FFFFFF` | `--color-on-destructive` |
-| Ring | `#1E3A8A` | `--color-ring` |
+Contrast, measured (WCAG 2.x):
 
-**Color Notes:** Authority navy + trust gold
+| Pair | Ratio |
+|------|-------|
+| orange on black, black on orange | 6.99:1 |
+| orange ink on white | 5.22:1 |
+| orange ink on concrete | 4.66:1 |
+| steel on char | 9.12:1 |
+| muted on concrete | 6.66:1 |
+| white on orange | 2.76:1, never used |
 
-### Typography
+The old role names stay as aliases so nothing that asks for them breaks:
+navy is black, gold is orange, gold-ink is orange ink, navy-soft is steel.
 
-- **Heading Font:** EB Garamond
-- **Body Font:** Lato
-- **Mood:** legal, professional, traditional, trustworthy, formal, authoritative
-- **Google Fonts:** [EB Garamond + Lato](https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap)
+## Typography
 
-**CSS Import:**
-```css
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap');
-```
+| Role | Family | Notes |
+|------|--------|-------|
+| Headings | Oswald Variable | condensed, always set in capitals, line height 1.04 |
+| Body | Archivo Variable | 1.0625rem, line height 1.6, measure 65ch |
 
-### Spacing Variables
+Self hosted with `@fontsource-variable/oswald` and `@fontsource-variable/archivo`.
+No Google Fonts link.
 
-*Density: 4/10 — Standard*
+Scale: hero `clamp(2.6rem, 1.4rem + 5.2vw, 6rem)`, display
+`clamp(2.1rem, 1.5rem + 2.6vw, 3.6rem)`, title `clamp(1.3rem, 1.15rem + 0.6vw, 1.65rem)`,
+small 0.9375rem, label 0.875rem, the licence `clamp(2.4rem, 1.2rem + 4.6vw, 5.5rem)`.
 
-| Token | Value | Usage |
-|-------|-------|-------|
-| `--space-xs` | `4px` / `0.25rem` | Tight gaps |
-| `--space-sm` | `8px` / `0.5rem` | Icon gaps, inline spacing |
-| `--space-md` | `16px` / `1rem` | Standard padding |
-| `--space-lg` | `24px` / `1.5rem` | Section padding |
-| `--space-xl` | `32px` / `2rem` | Large gaps |
-| `--space-2xl` | `48px` / `3rem` | Section margins |
-| `--space-3xl` | `64px` / `4rem` | Hero padding |
+## Space and shape
 
-### Shadow Depths
+xs 4px, sm 8px, md 16px, lg 24px, xl 32px, 2xl 48px, 3xl 72px. Section padding
+`clamp(3.75rem, 2.5rem + 5vw, 7.5rem)`, page margin `clamp(1rem, 0.4rem + 2.6vw, 3rem)`,
+content width 1280px.
 
-| Level | Value | Usage |
-|-------|-------|-------|
-| `--shadow-sm` | `0 1px 2px rgba(0,0,0,0.05)` | Subtle lift |
-| `--shadow-md` | `0 4px 6px rgba(0,0,0,0.1)` | Cards, buttons |
-| `--shadow-lg` | `0 10px 15px rgba(0,0,0,0.1)` | Modals, dropdowns |
-| `--shadow-xl` | `0 20px 25px rgba(0,0,0,0.15)` | Hero images, featured cards |
-
----
-
-## Component Specs
-
-### Buttons
-
-```css
-/* Primary Button */
-.btn-primary {
-  background: #B45309;
-  color: white;
-  padding: 12px 24px;
-  border-radius: 8px;
-  font-weight: 600;
-  transition: all 200ms ease;
-  cursor: pointer;
-}
-
-.btn-primary:hover {
-  opacity: 0.9;
-  transform: translateY(-1px);
-}
-
-/* Secondary Button */
-.btn-secondary {
-  background: transparent;
-  color: #1E3A8A;
-  border: 2px solid #1E3A8A;
-  padding: 12px 24px;
-  border-radius: 8px;
-  font-weight: 600;
-  transition: all 200ms ease;
-  cursor: pointer;
-}
-```
-
-### Cards
-
-```css
-.card {
-  background: #F8FAFC;
-  border-radius: 12px;
-  padding: 24px;
-  box-shadow: var(--shadow-md);
-  transition: all 200ms ease;
-  cursor: pointer;
-}
-
-.card:hover {
-  box-shadow: var(--shadow-lg);
-  transform: translateY(-2px);
-}
-```
-
-### Inputs
-
-```css
-.input {
-  padding: 12px 16px;
-  border: 1px solid #E2E8F0;
-  border-radius: 8px;
-  font-size: 16px;
-  transition: border-color 200ms ease;
-}
-
-.input:focus {
-  border-color: #1E3A8A;
-  outline: none;
-  box-shadow: 0 0 0 3px #1E3A8A20;
-}
-```
-
-### Modals
-
-```css
-.modal-overlay {
-  background: rgba(0, 0, 0, 0.5);
-  backdrop-filter: blur(4px);
-}
-
-.modal {
-  background: white;
-  border-radius: 16px;
-  padding: 32px;
-  box-shadow: var(--shadow-xl);
-  max-width: 500px;
-  width: 90%;
-}
-```
-
----
-
-## Style Guidelines
-
-**Style:** Minimalism
-
-**Key Effects:** Practice area reveal + Attorney profile animations
-
-### Page Pattern
-
-**Pattern Name:** Trust & Authority + Conversion
-
-- **Conversion Strategy:** Security badges. Case studies. Transparent pricing. Low-friction form. Provide pause/stop and stop the logo carousel on focus, hover, and reduced motion. Previous/next controls provide the keyboard equivalent; pause offscreen/hidden and render a static logo set under reduced motion.
-- **CTA Placement:** Contact Sales / Get Quote (primary) + Nav
-- **Section Order:** Hero (mission/credibility) > Proof (logos, certs, stats) > Solution overview > Clear CTA path
-
----
+One radius, 0px: every control, frame and tab is square. One shadow, on framed
+photographs only: `0 24px 48px -28px rgb(0 0 0 / 0.55)`.
 
 ## Motion
 
-**Scroll Reveal** (Subtle) — Trigger: scroll (viewport enter) | Duration: 300-400ms | Easing: `power1.out`
+State changes 160ms, the who pays swap 260ms, easing `cubic-bezier(0.22, 1, 0.36, 1)`.
+A short rise on the hero's lines on load; nothing reveals on scroll. Only
+transform and opacity animate. Reduced motion makes everything instant.
 
-```js
-gsap.from(el, { opacity: 0, y: 12, duration: 0.35, ease: 'power1.out', scrollTrigger: { trigger: el, start: 'top 90%', toggleActions: 'play none none reverse' } });
-```
+## Components
 
-**Framework notes:** Requires the ScrollTrigger plugin registered once via gsap.registerPlugin(ScrollTrigger); Use matchMedia('(prefers-reduced-motion: reduce)') to skip non-essential motion and render the final state immediately
+- **The bar:** solid black, white links, the call as an orange outlined box, the primary as the orange fill, a 3px orange rule under it.
+- **Hero:** black ground, the photograph bleeding in from the right and dissolving into the black under the type; the headline's last clause in orange.
+- **Numbered tabs:** black squares with the step number, joined by one black rule.
+- **Licence band:** black, the licence number in oversized type.
+- **Primary button:** orange fill, black text, square, an arrow; orange hot on hover.
 
-- ✅ Keep the y offset small (8-16px) so it reads as a fade, not a slide
-- ❌ Don't reveal below-the-fold content needed for SEO/crawlers as invisible-by-default without a no-JS fallback
-- ⚡ toggleActions 'play none none reverse' avoids re-triggering on every scroll direction change
+## Avoid
 
----
-
-## Anti-Patterns (Do NOT Use)
-
-- ❌ Outdated design
-- ❌ Hidden credentials
-- ❌ AI purple/pink gradients
-
-### Additional Forbidden Patterns
-
-- ❌ **Emojis as icons** — Use SVG icons (Heroicons, Lucide, Simple Icons)
-- ❌ **Missing cursor:pointer** — All clickable elements must have cursor:pointer
-- ❌ **Layout-shifting hovers** — Avoid scale transforms that shift layout
-- ❌ **Low contrast text** — Maintain 4.5:1 minimum contrast ratio
-- ❌ **Instant state changes** — Always use transitions (150-300ms)
-- ❌ **Invisible focus states** — Focus states must be visible for a11y
-
----
-
-## Pre-Delivery Checklist
-
-Before delivering any UI code, verify:
-
-- [ ] No emojis used as icons (use SVG instead)
-- [ ] All icons from consistent icon set (Heroicons/Lucide)
-- [ ] `cursor-pointer` on all clickable elements
-- [ ] Hover states with smooth transitions (150-300ms)
-- [ ] Light mode: text contrast 4.5:1 minimum
-- [ ] Focus states visible for keyboard navigation
-- [ ] `prefers-reduced-motion` respected
-- [ ] Responsive: 375px, 768px, 1024px, 1440px
-- [ ] No content hidden behind fixed navbars
-- [ ] No horizontal scroll on mobile
+- White text on the orange.
+- Orange as text on a light ground in anything but orange ink.
+- Rounded corners, soft pastel grounds, gradients other than the hero's photograph fade.
+- `filter` animation, `transition: all`, scroll listeners.
+- Emoji icons, hidden credentials, text under 4.5:1, invisible focus.

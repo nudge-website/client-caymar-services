@@ -1,97 +1,111 @@
 /*
- * Caymar Roofing. Every colour, type size and space the site uses, once.
+ * Caymar Roofing, option "janney": Storm Black and Signal Orange.
  *
- * Colour roles are design-system/caymar-services/MASTER.md ("Authority navy +
- * trust gold", contrast adjusted), with the client's own navy and gold in the
- * two places a visitor recognises them. The brief's must_not_change list keeps
- * the navy and gold, and the old site's app.css declares them as
- * --navy #0B1F3A and --gold #D4A72C, so those two hex values replace the
- * system's primary (#1E3A8A) and accent (#B45309). Every other role is the
- * system's.
+ * The feel is taken from the client's "Bold" reference (Janney Roofing):
+ * near black grounds, one loud orange, tall condensed capitals, square
+ * edges, numbered black tabs and hard section changes between black, white
+ * and a warm concrete grey. Nothing of theirs is copied but the attitude.
  *
- * Gold is a fill, never small text on a light ground: #D4A72C on #F8FAFC is
- * about 2.1:1, which is the check finding ("darkening that gold label
- * colour"). Where gold has to be text on a light ground it is gold-ink,
- * #8A6A12, measured at 4.8:1 on the page colour. Navy on gold is 7.4:1, so the
- * primary button is navy type on a gold fill.
+ * Contrast, measured (WCAG 2.x relative luminance):
+ *   orange #F07C1B on black #0E0E0E     6.99:1  (text and fills on black)
+ *   black #0E0E0E on orange #F07C1B     6.99:1  (the primary button)
+ *   orange ink #B84A08 on white         5.22:1  (orange as text on light)
+ *   orange ink #B84A08 on concrete      4.66:1
+ *   steel #B8B8B8 on char #161616       9.12:1  (secondary text on black)
+ *   muted #555555 on concrete           6.66:1
+ * White type on the orange is 2.76:1, so the orange never carries white text.
+ *
+ * The old role names (navy, gold, gold-ink, navy-soft) are kept as aliases so
+ * every page that still asks for them picks up the new system.
  */
 
 @import "tailwindcss";
 
 :root {
   /* colour roles */
-  --color-navy: #0b1f3a; /* brand primary, replaces MASTER #1E3A8A */
-  --color-navy-deep: #071529; /* the footer, one step under the bar's navy */
-  --color-on-navy: #ffffff;
-  --color-navy-soft: #c9d3e1; /* secondary text on navy, 10.9:1 */
-  --color-secondary: #1e40af; /* MASTER secondary: link hover on light */
-  --color-gold: #d4a72c; /* brand accent, fills only, replaces MASTER #B45309 */
-  --color-gold-ink: #8a6a12; /* gold as text on light, 4.8:1 */
-  --color-on-gold: #0b1f3a;
-  --color-background: #f8fafc;
-  --color-foreground: #0f172a;
-  --color-card: #ffffff;
-  --color-muted: #e9eef5;
-  --color-muted-foreground: #475569;
-  --color-border: #cbd5e1;
-  --color-destructive: #b91c1c; /* MASTER #DC2626 darkened one step for 5.9:1 error text on white */
-  --color-ring: #1e40af;
+  --color-black: #0e0e0e;
+  --color-char: #161616; /* raised panels on black */
+  --color-char-2: #222222;
+  --color-orange: #f07c1b;
+  --color-orange-hot: #ff8f33; /* hover on the orange fill */
+  --color-orange-ink: #b84a08; /* orange as text on light grounds */
+  --color-on-orange: #0e0e0e;
+  --color-steel: #b8b8b8; /* secondary text on black */
+  --color-concrete: #f3f2ef; /* the light alternate ground */
+  --color-paper: #ffffff;
 
-  /* type */
-  --font-head: "Libre Franklin Variable", "Libre Franklin", ui-sans-serif, sans-serif;
-  --font-body: "Public Sans Variable", "Public Sans", ui-sans-serif, sans-serif;
-  --text-display-hero: clamp(2.15rem, 1.5rem + 2.6vw, 3.6rem);
-  --text-display: clamp(1.75rem, 1.3rem + 1.7vw, 2.6rem);
-  --text-title: clamp(1.2rem, 1.1rem + 0.4vw, 1.4rem);
+  --color-background: #ffffff;
+  --color-foreground: #141414;
+  --color-card: #ffffff;
+  --color-muted: #f3f2ef;
+  --color-muted-foreground: #555555;
+  --color-border: #d9d6cf;
+  --color-rule-dark: rgb(255 255 255 / 0.14);
+  --color-destructive: #b91c1c;
+  --color-ring: #b84a08;
+
+  /* aliases for the old role names */
+  --color-navy: var(--color-black);
+  --color-navy-deep: #080808;
+  --color-on-navy: #ffffff;
+  --color-navy-soft: var(--color-steel);
+  --color-secondary: var(--color-orange-ink);
+  --color-gold: var(--color-orange);
+  --color-gold-ink: var(--color-orange-ink);
+  --color-on-gold: var(--color-on-orange);
+
+  /* type: Oswald (condensed, set in capitals) for everything that shouts,
+     Archivo for reading */
+  --font-head: "Oswald Variable", "Oswald", "Arial Narrow", sans-serif;
+  --font-body: "Archivo Variable", "Archivo", ui-sans-serif, sans-serif;
+  --text-display-hero: clamp(2.6rem, 1.4rem + 5.2vw, 6rem);
+  --text-display: clamp(2.1rem, 1.5rem + 2.6vw, 3.6rem);
+  --text-title: clamp(1.3rem, 1.15rem + 0.6vw, 1.65rem);
   --text-body: 1.0625rem;
   --text-small: 0.9375rem;
   --text-label: 0.875rem;
-  --text-licence: clamp(2rem, 1.2rem + 3.4vw, 4.25rem);
+  --text-licence: clamp(2.4rem, 1.2rem + 4.6vw, 5.5rem);
 
-  /* space, MASTER density 4 */
+  /* space */
   --space-xs: 0.25rem;
   --space-sm: 0.5rem;
   --space-md: 1rem;
   --space-lg: 1.5rem;
   --space-xl: 2rem;
   --space-2xl: 3rem;
-  --space-3xl: 4rem;
-  --section-y: clamp(3.5rem, 2.5rem + 4vw, 6.5rem);
-  --page-margin: clamp(1.15rem, 0.6rem + 2.4vw, 2.5rem);
+  --space-3xl: 4.5rem;
+  --section-y: clamp(3.75rem, 2.5rem + 5vw, 7.5rem);
+  --page-margin: clamp(1rem, 0.4rem + 2.6vw, 3rem);
   --measure: 65ch;
-  --wide: 1200px;
+  --wide: 1280px;
 
-  /* shape: one radius for every control and frame */
-  --radius: 4px;
+  /* shape: square. The reference's edges are hard, and so are these. */
+  --radius: 0px;
 
   /* the bar */
-  --rail-h: 104px;
+  --rail-h: 112px;
 
-  /* motion, dial 3: hover, focus and the one switch */
-  --dur-state: 180ms;
-  --dur-swap: 240ms;
+  /* motion */
+  --dur-state: 160ms;
+  --dur-swap: 260ms;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 
-  --shadow-frame: 0 18px 40px -24px rgb(11 31 58 / 0.45);
+  --shadow-frame: 0 24px 48px -28px rgb(0 0 0 / 0.55);
 }
 
 @media (min-width: 1024px) {
   :root {
-    --rail-h: 72px;
+    --rail-h: 84px;
   }
 }
 
 @theme {
-  --color-navy: #0b1f3a;
-  --color-gold: #d4a72c;
-  --color-gold-ink: #8a6a12;
-  --color-paper: #f8fafc;
-  --color-ink: #0f172a;
-  --color-muted: #e9eef5;
-  --color-muted-ink: #475569;
-  --color-rule: #cbd5e1;
-  --font-head: "Libre Franklin Variable", ui-sans-serif, sans-serif;
-  --font-body: "Public Sans Variable", ui-sans-serif, sans-serif;
+  --color-black: #0e0e0e;
+  --color-orange: #f07c1b;
+  --color-orange-ink: #b84a08;
+  --color-concrete: #f3f2ef;
+  --font-head: "Oswald Variable", sans-serif;
+  --font-body: "Archivo Variable", ui-sans-serif, sans-serif;
 }
 
 /* ---------- base ---------- */
@@ -109,6 +123,7 @@ body {
   font-size: var(--text-body);
   line-height: 1.6;
   text-rendering: optimizeLegibility;
+  overflow-x: clip;
 }
 
 h1,
@@ -116,15 +131,16 @@ h2,
 h3,
 h4 {
   font-family: var(--font-head);
-  color: var(--color-navy);
-  line-height: 1.12;
-  letter-spacing: -0.015em;
+  color: var(--color-black);
+  line-height: 1.04;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
   margin: 0;
   text-wrap: balance;
 }
 
 h1 {
-  font-weight: 750;
+  font-weight: 700;
 }
 
 h2 {
@@ -134,7 +150,8 @@ h2 {
 
 h3 {
   font-size: var(--text-title);
-  font-weight: 650;
+  font-weight: 600;
+  line-height: 1.1;
 }
 
 p {
@@ -154,12 +171,13 @@ img {
 }
 
 :focus-visible {
-  outline: 3px solid var(--color-ring);
+  outline: 3px solid var(--color-orange-ink);
   outline-offset: 3px;
 }
 
-.on-navy :focus-visible {
-  outline-color: var(--color-gold);
+.on-navy :focus-visible,
+.on-black :focus-visible {
+  outline-color: var(--color-orange);
 }
 
 .wrap {
@@ -169,24 +187,76 @@ img {
 }
 
 .lede {
-  font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.2rem);
+  font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
   color: var(--color-muted-foreground);
-  max-width: 52ch;
+  max-width: 54ch;
 }
 
-.on-navy {
-  background: var(--color-navy);
-  color: var(--color-on-navy);
+/* the black ground (the old "on-navy" class keeps working) */
+.on-navy,
+.on-black {
+  background: var(--color-black);
+  color: #ffffff;
 }
 
 .on-navy h1,
 .on-navy h2,
-.on-navy h3 {
-  color: var(--color-on-navy);
+.on-navy h3,
+.on-black h1,
+.on-black h2,
+.on-black h3 {
+  color: #ffffff;
 }
 
-.on-navy .lede {
-  color: var(--color-navy-soft);
+.on-navy .lede,
+.on-black .lede {
+  color: var(--color-steel);
+}
+
+/* a small capital label, orange: the reference's "BUILT ON" line */
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-head);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-orange-ink);
+}
+
+.kicker::before {
+  content: "";
+  width: 2rem;
+  height: 3px;
+  background: currentColor;
+}
+
+.on-navy .kicker,
+.on-black .kicker {
+  color: var(--color-orange);
+}
+
+/* the numbered black tab: 01, 02, 03 */
+.num-tab {
+  display: inline-grid;
+  place-items: center;
+  min-width: 3.25rem;
+  height: 3.25rem;
+  padding-inline: 0.5rem;
+  background: var(--color-black);
+  color: #ffffff;
+  font-family: var(--font-head);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.on-navy .num-tab,
+.on-black .num-tab {
+  background: var(--color-orange);
+  color: var(--color-on-orange);
 }
 
 /* ---------- the two controls every page uses ---------- */
@@ -196,48 +266,82 @@ img {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  min-height: 48px;
-  padding: 0.7rem 1.35rem;
-  border: 0;
+  min-height: 52px;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--color-orange);
   border-radius: var(--radius);
-  background: var(--color-gold);
-  color: var(--color-on-gold);
+  background: var(--color-orange);
+  color: var(--color-on-orange);
   font-family: var(--font-head);
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.2;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.1;
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
   transition:
     background-color var(--dur-state) var(--ease-out),
+    border-color var(--dur-state) var(--ease-out),
     transform var(--dur-state) var(--ease-out);
 }
 
 .action:hover {
-  background: #e2b843;
+  background: var(--color-orange-hot);
+  border-color: var(--color-orange-hot);
 }
 
 .action:active {
   transform: translateY(1px);
 }
 
+@media (max-width: 420px) {
+  .action {
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* the call, as a square outlined button (the reference's phone box) */
 .tel-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  min-height: 48px;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 52px;
+  padding: 0.7rem 1.25rem;
+  border: 2px solid currentColor;
+  color: var(--color-black);
   font-family: var(--font-head);
-  font-weight: 650;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.3em;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
   white-space: nowrap;
-  transition: text-decoration-color var(--dur-state) var(--ease-out);
+  transition:
+    background-color var(--dur-state) var(--ease-out),
+    color var(--dur-state) var(--ease-out),
+    border-color var(--dur-state) var(--ease-out);
 }
 
 .tel-link:hover {
-  text-decoration-color: var(--color-gold);
+  border-color: var(--color-orange);
+}
+
+.on-navy .tel-link,
+.on-black .tel-link {
+  color: #ffffff;
+}
+
+.tel-link svg {
+  color: var(--color-orange-ink);
+}
+
+.on-navy .tel-link svg,
+.on-black .tel-link svg {
+  color: var(--color-orange);
 }
 
 /* A stand-in for a photograph the client has not sent yet. It says so in
@@ -248,20 +352,19 @@ img {
   gap: 0.6rem;
   min-height: 14rem;
   padding: 1.5rem;
-  border: 1px dashed var(--color-muted-foreground);
+  border: 2px dashed #8a8a8a;
   border-radius: var(--radius);
   background:
-    repeating-linear-gradient(135deg, transparent 0 14px, rgb(11 31 58 / 0.04) 14px 15px),
-    var(--color-muted);
+    repeating-linear-gradient(135deg, transparent 0 14px, rgb(0 0 0 / 0.045) 14px 15px),
+    var(--color-concrete);
   color: var(--color-muted-foreground);
   font-size: var(--text-small);
   text-align: center;
 }
 
-.stand-in :global(svg),
 .stand-in svg {
   margin-inline: auto;
-  color: var(--color-navy);
+  color: var(--color-orange-ink);
 }
 
 .visually-hidden {
@@ -274,6 +377,36 @@ img {
   clip: rect(0 0 0 0);
   white-space: nowrap;
   border: 0;
+}
+
+/* one entrance, transform and opacity only, and only with motion allowed */
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 700ms var(--ease-out) both;
+  }
+
+  .rise-2 {
+    animation-delay: 90ms;
+  }
+
+  .rise-3 {
+    animation-delay: 180ms;
+  }
+
+  .rise-4 {
+    animation-delay: 270ms;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

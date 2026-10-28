@@ -1,46 +1,51 @@
 ---
 slug: "caymar-services"
 signed_off_on: ""
-name: "Licensed, in writing"
-read: "A calm, navy and gold roofing site that answers a wary homeowner's two questions, what does my roof need and who pays, before it asks for anything."
-design_read: "Reading this as: a local trades site for Central Florida homeowners after a storm or near the end of a roof, with a serious, calm, classic language, leaning toward Swiss rational discipline in the client's own navy and gold."
+name: "Storm black, in writing"
+read: "A bold, black and orange roofing site in tall condensed capitals that answers a wary homeowner's two questions, what does my roof need and who pays, before it asks for anything."
+design_read: "Reading this as: a local trades site for Central Florida homeowners after a storm or near the end of a roof, in a loud, confident, square edged language taken from the client's Bold reference (Janney Roofing), chosen by Caymar on 2026-10-28."
+client_choice:
+  date: "2026-10-28"
+  option: "janney"
+  staged_at: "https://caymar-option-janney.vercel.app/"
+  replaces: "Licensed, in writing (navy and gold, Libre Franklin and Public Sans)"
 dials:
-  variance: 4
+  variance: 5
   motion: 3
   density: 4
 theme: light
 stack: astro
 grammar: multi-page
-pattern: "Trades contractor home (site library), with the who pays switch after the jobs"
+pattern: "Trades contractor home (site library), process and licence straight under the hero, the who pays switch after the jobs"
 pattern_source: studio-overlay
 typography:
-  heading: "Libre Franklin"
-  body: "Public Sans"
-  character: "Swiss rational sans with very strong hierarchy"
+  heading: "Oswald"
+  body: "Archivo"
+  character: "Condensed industrial capitals over a plain grotesque"
   font_override: true
-  font_override_reason: "The design system returned EB Garamond and Lato, its law firm pairing. Taste 4.1 allows a serif only for editorial, luxury or heritage briefs with a stated reason, and a roofer is none of those; EB Garamond was also the last serif this studio shipped (alder-inn). Libre Franklin is the American gothic of signs and newspapers, serious and classic without dressing a contractor as a lawyer, and Public Sans is plain-spoken body type built for public information. Both are on Google Fonts and self hosted through fontsource."
+  font_override_reason: "Set by the client's pick of the Janney option: tall condensed capitals are the reference's attitude. Oswald for everything that shouts, Archivo for reading. Both self hosted through fontsource."
 palette:
-  family: "authority navy + trust gold, on slate white"
-  source: "brand"
+  family: "storm black + signal orange, on white and concrete"
+  source: "client"
 variation:
-  theme_paradigm: "Pristine Light Mode"
-  background: "Pure solid field with soft ambient gradient depth"
-  hero_architecture: "Massive Image-First Hero with restrained text"
-  section_system: "Swiss grid discipline"
+  theme_paradigm: "Hard banded light and dark"
+  background: "Pure solid fields, hard section changes between black, white and concrete grey"
+  hero_architecture: "Black ground, photograph bleeding in from the right, huge condensed headline"
+  section_system: "Square edged grid with numbered black tabs"
   signature_components:
-    - "Off-Grid Editorial Layout"
+    - "Numbered Tab Strip"
     - "Layered Image Crop Frames"
-    - "Vertical Rhythm Lines"
+    - "Black Licence Band in oversized type"
     - "Pristine Gapless Bento Grid"
   motion_languages:
     - "cinematic fade-through energy"
     - "smooth accordion expansion energy"
 fingerprint:
-  pattern: "Library trades home with the promise in the middle: hero, jobs, who pays, work, credentials, process, areas, checklist, request, divisions"
-  nav: "Opaque white bar with a hairline, 72px on one line from 1024px (wordmark, four links, phone, gold primary); below that a 104px masthead with a navy call button and the links on a second row"
-  hero: "Full bleed photograph of the house the client built, with a solid navy copy panel overlapping its lower edge off the grid, gold primary and the call link"
-  sections: "Ruled index, segmented switch, layered photo frames, navy licence band in oversized gold type, rhythm-line timeline, county list beside the office, email band, form split"
-  close: "Every page ends at the full request form on white beside a navy column of what happens next and the one phone number, at #request"
+  pattern: "Library trades home with the promise in the middle: hero, process, credentials, jobs, who pays, work, areas, checklist, request, divisions"
+  nav: "Solid black bar with a 3px orange rule under it, 72px on one line from 1024px (wordmark, links, the call as an orange outlined box, the primary as the orange fill); below that a 104px masthead"
+  hero: "Black ground, the client's house photograph dissolving into the black under the type, the headline in huge condensed capitals with its last clause in orange"
+  sections: "Numbered tab strip, black licence band, ruled index, segmented switch, layered photo frames, county grid, email band, form split"
+  close: "Every page ends at the full request form beside a black column of what happens next and the one phone number, at #request"
   signature: "Who pays: a three way switch (insurance claim, financing, cash) that fades through to that route's path with Caymar, built from native radios and no JavaScript"
 ---
 
@@ -48,115 +53,106 @@ fingerprint:
 
 ## What this direction is
 
-Licensed, in writing: a calm, navy and gold roofing site that answers a wary
-homeowner's two questions, what does my roof need and who pays, before it asks
-for anything.
+Storm black, in writing: a bold, black and orange roofing site that answers a
+wary homeowner's two questions, what does my roof need and who pays, before it
+asks for anything.
+
+**Chosen by the client on 2026-10-28.** Caymar's form named their own site
+rather than one of the four inspirations, so four options were built on the
+same words and photographs, one per inspiration, and staged for them to see.
+They picked the one after their "Bold" reference, Janney Roofing
+(caymar-option-janney.vercel.app). It replaces the first direction, "Licensed,
+in writing" (navy and gold, Libre Franklin and Public Sans). Their brief listed
+the old navy and gold as must not change; this pick is their decision on that
+and overrides it (precedence: the client decides). The words, the pages, the
+actions and the photographs did not change.
 
 It speaks to a Central Florida homeowner on a phone, often straight from an ad
 after a named storm, who is afraid of being taken in by a roofer who vanishes or
-a claim that goes wrong. What it does that a default roofing site does not: it
-puts the money question in the middle of the home page as something you can
-operate (the who pays switch), and it sets the licence number as the biggest
-type after the headline, because that is what a careful person looks for.
+a claim that goes wrong. It still puts the money question in the middle of the
+home page as something you can operate (the who pays switch), and sets the
+licence number as the biggest type after the headline.
 
 ## Design read
 
-Reading this as: a local trades site for Central Florida homeowners after a
-storm or near the end of a roof, with a serious, calm, classic language, leaning
-toward Swiss rational discipline in the client's own navy and gold.
-
-Calm because the visitor arrives anxious and a loud site reads as a storm
-chaser. Classic and Swiss because the content is facts (licences, counties, a
-form with sixteen fields) and a strict grid makes facts look checked.
+Reading this as: a local trades site with a loud, confident, square edged
+language. Black grounds, one orange, tall condensed capitals, numbered black
+tabs and hard changes between black, white and a warm concrete grey. Nothing of
+Janney's is copied but the attitude.
 
 ## Dials and why
 
-| Dial | Value | Reason from brief |
-|------|-------|-------------------|
-| variance | 4 | local-service, trust-first preset is 4-6; range editorial takes 1 off; redesign-overhaul treats visuals as greenfield. A wary audience wants a page that looks orderly. |
-| motion | 3 | preset 3-5, editorial takes 1 off. experience_level 3. Hover, focus, the switch and the questions only; no scroll reveals, so the ad visitor on a phone never waits for content to arrive. |
-| density | 4 | preset 3-4, editorial would take 1 off; put back by 1 because the brief reads "rich over minimal on proof" and every section carries a fact a homeowner checks. |
+| Dial | Value | Reason |
+|------|-------|--------|
+| variance | 5 | up one from 4: hard banding and the off grid hero photograph are part of the reference's attitude. |
+| motion | 3 | unchanged. Hover, focus, a short rise on the hero, the switch and the questions; no scroll reveals. |
+| density | 4 | unchanged. Every section carries a fact a homeowner checks. |
 
 ## Design system
 
-`design-system/caymar-services/MASTER.md`, generated as "Legal Services", which
-returned the "Authority navy + trust gold" palette: the only system palette
-whose two hues are the client's. A first run as Hyperlocal Services returned
-green and orange and was discarded (re-run with `--force`).
+Tokens live once in `site/src/styles/tokens.css`, rewritten for this option.
+The old role names (navy, gold, gold-ink, navy-soft) are kept as aliases of the
+new colours, so a component that asks for "navy" gets black and "gold" gets
+orange. `design-system/caymar-services/MASTER.md` describes this system; the
+generated navy and gold one it replaced was removed.
 
-- **Accepted:** every colour role except two (background #F8FAFC, foreground
-  #0F172A, card #FFFFFF, muted #E9EEF5, muted foreground #475569, border
-  #CBD5E1, secondary #1E40AF, ring), the spacing scale at density 4, the subtle
-  scroll and hover timings (200 to 250ms), the AVOID list.
-- **Overridden, by the client:** primary #1E3A8A becomes the client's navy
-  #0B1F3A and accent #B45309 becomes the client's gold #D4A72C, both from the
-  old site's `app.css` and both on the brief's must_not_change list. Gold is a
-  fill only (navy on gold 7.4:1); gold as text on a light ground is gold-ink
-  #8A6A12 (4.8:1), which answers the check's accessibility line about the gold
-  label. Destructive darkened one step to #B91C1C for error text on white.
-- **Overridden, by taste:** the fonts (below); the MASTER button's
-  `transition: all` (lint bans it); the card hover lift (cards here are not
-  clickable, so they do not move).
-- **Not used:** the GSAP scroll reveal. At motion 3 there are no scroll reveals.
-- Tokens live once in `site/src/styles/tokens.css`. One radius, 4px, for every
-  control and frame. Off-black #0F172A, never #000.
+- Black #0E0E0E (grounds), char #161616 and #222222 (raised panels on black).
+- Orange #F07C1B as a fill and as text on black (6.99:1 both ways). On light
+  grounds orange text is the ink #B84A08 (5.22:1 on white, 4.66:1 on
+  concrete). White type never sits on the orange (2.76:1).
+- Steel #B8B8B8 for secondary text on black (9.12:1), concrete #F3F2EF as the
+  light alternate ground, muted text #555555 (6.66:1 on concrete).
+- Square edges: one radius, 0px.
 
 ## Typography decision
 
-Libre Franklin (headings, 650 to 800) with Public Sans (body, 400 to 600). Swiss
-rational character: hierarchy from weight and colour, not from scale alone.
-`font_override: true`, reason in the frontmatter. Serif discipline: no serif at
-all; not Fraunces, not Instrument Serif, and not the system's EB Garamond.
+Oswald Variable (headings, set in capitals) with Archivo Variable (body).
+Condensed industrial character: hierarchy from size and case. No serif.
 Self hosted through `@fontsource-variable/*`, no Google Fonts link.
 
 ## Variation commitments
 
-- Theme paradigm: Pristine Light Mode (slate white page, navy bands for weight).
-- Background: Pure solid field with soft ambient depth (flat fields, one tinted
-  shadow on framed things, no texture).
-- Typography: Swiss rational sans with very strong hierarchy.
-- Hero: Massive Image-First Hero with restrained text (the client's own house,
-  their reference pick).
-- Section system: Swiss grid discipline (one 1200px grid, ruled lists, hairline
-  tables).
-- Signature components: Off-Grid Editorial Layout (the hero panel overlapping
-  the photograph), Layered Image Crop Frames (photographs set off a navy or gold
-  plate), Vertical Rhythm Lines (the process timeline), Pristine Gapless Bento
-  Grid (what an inspection checks).
+- Theme paradigm: hard banded light and dark.
+- Background: pure solid fields, no gradient but the hero photograph's fade.
+- Typography: condensed industrial capitals over a plain grotesque.
+- Hero: black ground, photograph bleeding in from the right.
+- Section system: square edged grid, numbered black tabs.
+- Signature components: the numbered tab strip (the process, straight under
+  the hero), layered image crop frames, the black licence band in oversized
+  type, the gapless bento of what an inspection checks.
 - Motion: cinematic fade-through (the who pays panels), smooth accordion
   expansion (the questions).
 
 ## Signature move
 
 **Who pays.** On the home page at `#paid`, under the headline "Three ways a roof
-gets paid for.", a segmented control of
-three options: Insurance claim, Financing, Cash (Phosphor shield-check, bank,
-money). Each option is a native radio (`name="paid-route"`, the first checked),
-its label styled as a segment; the chosen segment is navy with gold icon. Below
-it three panels stacked in one grid cell (so the section never changes height),
-each with the route name, who pays in one bold line, a sentence on who it suits,
-the three step path with Caymar on a ticked vertical line, and that route's small
-print across the foot. The chosen panel fades through: opacity 0 to 1 and a 6px
-rise over 240ms, others `visibility: hidden` after the fade. Arrow keys move
-between options; focus draws a ring on the segment. Reduced motion makes the
-swap instant. No JavaScript. Content in `src/content/items/route-*.yaml`; the
-financing panel carries the client's wording and no rate, term or amount.
+gets paid for.", a segmented control of three options: Insurance claim,
+Financing, Cash. Each option is a native radio (`name="paid-route"`, the first
+checked), its label styled as a square segment; the chosen segment is black
+with an orange icon. Below it three panels stacked in one grid cell, each with
+the route name, who pays, who it suits, the path with Caymar on numbered tabs,
+and that route's small print. The chosen panel fades through (opacity and a
+6px rise, 240ms). Arrow keys move between options. Reduced motion makes the
+swap instant. No JavaScript. Content in `src/content/items/route-*.yaml`.
 
 ## Fingerprint gate
 
 | Dimension | This direction |
 |---|---|
-| pattern | Library trades home, with the who pays switch after the jobs |
-| nav | Opaque white bar, hairline, one line from 1024px, masthead below |
-| hero | Full bleed client photograph, navy panel off the grid |
-| sections | Ruled index, switch, layered frames, licence band, timeline, county split, email band, form split |
+| pattern | Library trades home, process and licence under the hero, who pays after the jobs |
+| nav | Solid black bar, 3px orange rule, one line from 1024px, masthead below |
+| hero | Black ground, client photograph dissolving into it, huge condensed headline |
+| sections | Numbered tabs, licence band, ruled index, switch, layered frames, county grid, email band, form split |
 | close | The full request form at #request on every page |
 | signature | Who pays switch, no JavaScript |
 
-The cross client registry (`registry/FINGERPRINTS.md`) was removed on
-2026-10-02, so there is no row to compare against. Result: all six filled.
+Result: all six filled.
 
 ## Page specs
+
+Where a layout family below says "navy" read black, and "gold" read orange:
+the specs were written for the first direction and the tokens alias the old
+names onto the new colours.
 
 Motion at dial 3 everywhere: hover and focus states (180ms), no scroll reveals.
 "Stand in" is the labelled frame of `components/ui/StandIn.astro`, never
@@ -168,13 +164,13 @@ build moves them under `/roofing/` with no other change.
 ### home
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
-| 1 | hero | full bleed photo, navy panel off grid | promise headline, 20 word lede, Get a Free Roof Inspection, Call Caymar Roofing | 005 (the house, client's reference) | none |
-| 2 | reviews | quote strip | 4 or 5 real reviews with names and stars, only once they exist (check criterion); renders nothing until `reviews/` has entries | none | none |
-| 3 | jobs | ruled index | the four services by the homeowner's job, each with what drives the price; links to their pages | none (Phosphor) | arrow nudge on hover |
-| 4 | paid | segmented switch | insurance, financing, cash: who pays, the path, the small print | none | fade-through 240ms |
-| 5 | work | layered frames | finished roofs with job and town captions below | 001, then `--tag roof` from the crew's photographs; stand ins until then | none |
-| 6 | credentials | navy licence band | CGC licence in oversized gold, insured, warranty, houses only; CCC licence when its number arrives | none | none |
-| 7 | process | rhythm-line timeline | first call to final inspection, unnumbered, inspection free | none | none |
+| 1 | hero | black ground, photo bleeding in from the right, huge condensed headline | promise headline, 20 word lede, Get a Free Roof Inspection, Call Caymar Roofing | 005 (the house, client's reference) | none |
+| 2 | process | numbered tab strip | first call to final inspection, five numbered tabs on one rule, inspection free | none | none |
+| 3 | credentials | black licence band | CGC licence in oversized type, insured, warranty, houses only; CCC licence when its number arrives | none | none |
+| 4 | reviews | quote strip | 4 or 5 real reviews with names and stars, only once they exist (check criterion); renders nothing until `reviews/` has entries | none | none |
+| 5 | jobs | ruled index | the four services by the homeowner's job, each with what drives the price; links to their pages | none (Phosphor) | arrow nudge on hover |
+| 6 | paid | segmented switch | insurance, financing, cash: who pays, the path, the small print | none | fade-through 240ms |
+| 7 | work | layered frames | finished roofs with job and town captions below | 001, then `--tag roof` from the crew's photographs; stand ins until then | none |
 | 8 | areas | county split | seven counties linking to their pages, the Sanford office, priority towns when sent | none | none |
 | 9 | checklist | signup band | the storm-damage checklist email box | none | button fill on hover |
 | 10 | request | form split | the full request form, what happens next, the phone | none | none |
@@ -323,8 +319,8 @@ The taste bans that bite hardest here:
 - No number without a source in brief.proof: no years in business, no jobs counted, no "24 hours" until it is in writing, no rates or amounts near financing.
 - No em or en dashes anywhere.
 - No two labels for one action; the phone is 407-272-9966 and nothing else.
-- No small gold text on a light ground; gold is a fill.
-- No three identical cards in a row; no eyebrows; no section numbers or "Step 1" labels; no scroll cues; no decorative dots.
+- No light orange text on a light ground: orange as text on white or concrete is the ink #B84A08; no white type on the orange.
+- No three identical cards in a row; no eyebrows; numbers only on the process and path tabs, where they are an order; no scroll cues; no decorative dots.
 - No `filter` animation, no `transition: all`, no scroll listeners.
 - No hamburger: the links fit, and a menu you open is a step between the visitor and the form.
 
