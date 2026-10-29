@@ -1,5 +1,5 @@
 {
-  "commit": "af1c6d0ebc985a679c1ae34d6656413f56b22bce",
+  "commit": "8d8282f2992646a2f25c26c7ce9c54a1fafe1afd",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,36 +10,36 @@
     "automaticAliases": [
       "caymar-services-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1793259651420,
-    "buildingAt": 1793259652520,
+    "bootedAt": 1793262779555,
+    "buildingAt": 1793262780518,
     "buildSkipped": false,
-    "createdAt": 1793259651420,
+    "createdAt": 1793262779555,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1793259652520,
-      "timeToReady": 13350
+      "startTime": 1793262780518,
+      "timeToReady": 13890
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "af1c6d0ebc985a679c1ae34d6656413f56b22bce",
+      "sha": "8d8282f2992646a2f25c26c7ce9c54a1fafe1afd",
       "repoId": 1418740015
     },
-    "id": "dpl_7sFUqrib6f48ae4eZbhqDsYh8eHp",
-    "initReadyAt": 1793259665870,
+    "id": "dpl_8TBoLs1go66FJx2AeRc8LZoLyz6U",
+    "initReadyAt": 1793262794408,
     "name": "caymar-services",
     "meta": {
-      "githubCommitAuthorName": "Nudge studio server",
+      "githubCommitAuthorName": "kushal",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "modifications: front end only, form routes are static placeholders until the lead destination is connected\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+      "githubCommitMessage": "verify: With the operator's approval, removed the rule that hid the focus outlin (studio server, kushal)",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-caymar-services",
-      "githubCommitSha": "af1c6d0ebc985a679c1ae34d6656413f56b22bce",
+      "githubCommitSha": "8d8282f2992646a2f25c26c7ce9c54a1fafe1afd",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-caymar-services",
@@ -59,7 +59,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1793259665870,
+    "ready": 1793262794408,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -73,7 +73,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "caymar-services-hbyiq8a25-kushalriqs-projects.vercel.app",
+    "url": "caymar-services-7jzolk0bo-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -85,22 +85,22 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "caymar-services",
       "project_id": "prj_2V6GMDLLIralzi0ZMn9seoyHX2kH",
-      "deployment_id": "dpl_7sFUqrib6f48ae4eZbhqDsYh8eHp",
+      "deployment_id": "dpl_8TBoLs1go66FJx2AeRc8LZoLyz6U",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "24.x",
     "lambdas": [
       {
-        "id": "bld_m350xot16",
-        "createdAt": 1793259649282,
+        "id": "bld_70di0if9n",
+        "createdAt": 1793262777681,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1793259649282,
+        "readyStateAt": 1793262777681,
         "output": []
       }
     ],
-    "aliasAssignedAt": 1793259666068,
+    "aliasAssignedAt": 1793262794607,
     "build": {
       "env": [
         "CI",
@@ -393,7 +393,7 @@
       "VERCEL_ENCRYPTED_ENV_FILENAME"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/7sFUqrib6f48ae4eZbhqDsYh8eHp",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/8TBoLs1go66FJx2AeRc8LZoLyz6U",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
@@ -452,8 +452,8 @@
     "checks": {
       "deployment-alias": {
         "state": "succeeded",
-        "startedAt": 1793259650971,
-        "completedAt": 1793259651602
+        "startedAt": 1793262779085,
+        "completedAt": 1793262779728
       }
     }
   }
