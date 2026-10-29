@@ -9,6 +9,7 @@
 # Measured 2026-10-22 on the local build (site/dist served on 127.0.0.1). The
 # check tool itself is not re-run here: it cannot reach a local server, and the
 # after score is measured at deliver on the deployed site.
+# Re-checked 2026-10-29 against the black and orange build; changed lines say so.
 
 ## Fix: what they were told the new site would do
 
@@ -33,9 +34,9 @@
 
 ### Accessibility (worth 4 of 100)
 
-- [x] Darkening that gold label colour, or adding a darker background behind it, is a one-line style change. evidence: measured every text node on / at 390: 0 below WCAG AA (4.5:1 body, 3:1 large); gold text on light ground uses the darker gold ink token (SiteHeader.astro:114 var(--color-gold-ink)), bright gold only on navy; harness contrast check 0 findings across 30 routes x 6 viewports (reports/verify/summary.json)
+- [x] Darkening that gold label colour, or adding a darker background behind it, is a one-line style change. evidence: measured every text node on / at 390: 0 below WCAG AA (4.5:1 body, 3:1 large); gold text on light ground uses the darker gold ink token (SiteHeader.astro:114 var(--color-gold-ink)), bright gold only on navy; harness contrast check 0 findings across 30 routes x 6 viewports (reports/verify/summary.json). Re-run 2026-10-29 after the black and orange restyle: the gold is now the orange ink #B84A08, 5.22:1 on white and 4.66:1 on concrete (direction.md:101), and 'MORE FROM CAYMAR' no longer exists; the approximate sampler flags about 9 of 120 nodes on / as medium, carried in review.md for build to confirm
       was: Several section labels are hard to read against their background. The worst case, the gold 'MORE FROM CAYMAR' text, measured a contrast ratio of 2.07 to 1 against its background, where plain readable text generally needs at least 4.5 to 1.
-- [x] The main call-to-action buttons already look fine. This is mostly the smaller text links, like the 'Explore' arrows and the footer menu, which could use a slightly larger tap area even if the visible text stays the same size. evidence: measured at 390x844 with touch: 0 of 59 tappable elements on / under 44px tall, and 0 under 44px on /about/, /roofing/, /service-areas/, /contact/ (checkbox excluded, its label is the target); nav links min-height 44px (SiteHeader.astro:141); footer links spaced 47px (reports/verify/review-tiles/home-mobile-390-1.png)
+- [x] The main call-to-action buttons already look fine. This is mostly the smaller text links, like the 'Explore' arrows and the footer menu, which could use a slightly larger tap area even if the visible text stays the same size. evidence: measured at 390x844 with touch: 0 of 59 tappable elements on / under 44px tall, and 0 under 44px on /about/, /roofing/, /service-areas/, /contact/ (checkbox excluded, its label is the target); nav links min-height 44px (SiteHeader.astro:141); footer links spaced 47px (reports/verify/review-tiles/home-mobile-390-1.png). Re-run 2026-10-29: 1 target under 44px on / at 390 (reports/verify/home/report.md), carried in review.md
       was: 31 of the 45 tappable elements on the phone layout are smaller than a comfortable thumb target.
 
 ### Repeat Customers & Follow-up (worth 5 of 100)
@@ -52,7 +53,7 @@
 
 ### Website Design (worth 13 of 100)
 
-- [x] Still true: The navy-and-gold branding, logo and typography stay consistent across every section, and the mobile menu opens cleanly with all eight sections reachable. evidence: navy and one gold accent on every template read (reports/verify/review-tiles/*); the phone menu is one line that scrolls sideways and reaches every link, About included, at 360, 390 and 414 (measured twice after the H-01 fix, SiteHeader.astro nav min-width: 0: the list scrolls 96/67/44px and About is the element hit at its centre), reports/verify/review-tiles/about-nav-390-fixed.png; every page is also in the footer (review-tiles/home-mobile-390-1.png)
+- [ ] Still true: The navy-and-gold branding, logo and typography stay consistent across every section, and the mobile menu opens cleanly with all eight sections reachable. deferred: the client's decision replaced the navy and gold. They picked the black and orange "janney" option over the first direction (direction.md:9-11, 64-66), and the precedence rule is that the client decides. The consistency half still holds in black and one orange on every route (reports/verify/home/screenshots/desktop-1440.png, mobile-390.png). The menu half: the phone menu is one line that scrolls sideways and reaches every link, About included, at 360, 390 and 414 (measured twice after the H-01 fix, SiteHeader.astro nav min-width: 0: the list scrolls 96/67/44px and About is the element hit at its centre), reports/verify/review-tiles/about-nav-390-fixed.png; every page is also in the footer (review-tiles/home-mobile-390-1.png)
 
 ### Speed & Performance (worth 11 of 100)
 

@@ -5,10 +5,46 @@
     {
       "severity": "high",
       "check": "focus-visible",
-      "message": "1/24 sampled interactive elements show no visible focus indicator.",
+      "message": "2/25 sampled interactive elements show no visible focus indicator.",
       "viewports": [
         "mobile-360",
         "mobile-390"
+      ]
+    },
+    {
+      "severity": "high",
+      "check": "focus-visible",
+      "message": "1/25 sampled interactive elements show no visible focus indicator.",
+      "viewports": [
+        "tablet-768",
+        "laptop-1024"
+      ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~5/78 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "mobile-360",
+        "mobile-390"
+      ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~5/79 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "tablet-768",
+        "laptop-1024"
+      ]
+    },
+    {
+      "severity": "medium",
+      "check": "contrast",
+      "message": "~5/81 sampled text nodes below WCAG AA contrast (approximate).",
+      "viewports": [
+        "desktop-1440",
+        "wide-1920"
       ]
     }
   ]
