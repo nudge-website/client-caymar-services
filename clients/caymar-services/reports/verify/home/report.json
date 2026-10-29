@@ -5,21 +5,10 @@
     {
       "severity": "high",
       "check": "focus-visible",
-      "message": "5/25 sampled interactive elements show no visible focus indicator.",
+      "message": "1/25 sampled interactive elements show no visible focus indicator.",
       "viewports": [
         "mobile-360",
         "mobile-390"
-      ]
-    },
-    {
-      "severity": "high",
-      "check": "focus-visible",
-      "message": "4/25 sampled interactive elements show no visible focus indicator.",
-      "viewports": [
-        "tablet-768",
-        "laptop-1024",
-        "desktop-1440",
-        "wide-1920"
       ]
     },
     {

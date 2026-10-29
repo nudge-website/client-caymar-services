@@ -2,11 +2,11 @@
 
 Served `clients/caymar-services/site/.vercel/output/static` · viewports 360 / 390 / 768 / 1024 / 1440 / 1920 px
 
-**Totals:** 2 high · 25 medium · 36 low · 0 console errors
+**Totals:** 0 high · 25 medium · 37 low · 0 console errors
 
 | Route | High | Medium | Low | Console | Report |
 |---|---|---|---|---|---|
-| / | 2 | 2 | 0 | 0 | reports/verify/home/report.md |
+| / | 0 | 2 | 1 | 0 | reports/verify/home/report.md |
 | /about/ | 0 | 1 | 2 | 0 | reports/verify/about/report.md |
 | /contact/ | 0 | 1 | 2 | 0 | reports/verify/contact/report.md |
 | /roofing/ | 0 | 1 | 2 | 0 | reports/verify/roofing/report.md |
@@ -25,9 +25,5 @@ Served `clients/caymar-services/site/.vercel/output/static` · viewports 360 / 3
 | /service-areas/osceola-county/ | 0 | 1 | 2 | 0 | reports/verify/service-areas-osceola-county/report.md |
 | /service-areas/volusia-county/ | 0 | 1 | 2 | 0 | reports/verify/service-areas-volusia-county/report.md |
 | /service-areas/seminole-county/ | 0 | 1 | 2 | 0 | reports/verify/service-areas-seminole-county/report.md |
-
-## /: high
-- **focus-visible** 5/25 sampled interactive elements show no visible focus indicator. (mobile-360, mobile-390)
-- **focus-visible** 4/25 sampled interactive elements show no visible focus indicator. (tablet-768, laptop-1024, desktop-1440, wide-1920)
 
 Screenshots: each route directory holds `screenshots/<viewport>.png`. Read the 390 and 1440 frames for every route; the harness cannot judge composition.

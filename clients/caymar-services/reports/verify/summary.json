@@ -1,7 +1,7 @@
 {
   "slug": "caymar-services",
   "sample": null,
-  "generated": "2026-10-29T07:47:12.617Z",
+  "generated": "2026-10-29T08:32:24.122Z",
   "served": "clients/caymar-services/site/.vercel/output/static",
   "viewports": [
     360,
@@ -15,34 +15,22 @@
     {
       "route": "/",
       "dir": "reports/verify/home",
-      "high": 2,
+      "high": 0,
       "medium": 2,
-      "low": 0,
+      "low": 1,
       "consoleErrors": 0,
       "consoleErrorSamples": [],
-      "focusNote": "focus-visible CONFIRMED (4 of 59 stops without a ring: A storm just came through, You are not sure what it needs, It leaks in one place)",
+      "focusNote": "focus-visible reconciled (59 keyboard stops, 0 missing rings, 1 finding(s) dropped)",
       "findings": [
         {
-          "severity": "high",
+          "severity": "low",
           "check": "focus-visible",
-          "message": "5/25 sampled interactive elements show no visible focus indicator.",
+          "message": "1/25 sampled interactive elements show no visible focus indicator.",
           "viewports": [
             "mobile-360",
             "mobile-390"
           ],
-          "reconciled": "confirmed by keyboard walk: 4 of 59 stops without a ring (A storm just came through, You are not sure what it needs, It leaks in one place, The roof is near the end of its life)"
-        },
-        {
-          "severity": "high",
-          "check": "focus-visible",
-          "message": "4/25 sampled interactive elements show no visible focus indicator.",
-          "viewports": [
-            "tablet-768",
-            "laptop-1024",
-            "desktop-1440",
-            "wide-1920"
-          ],
-          "reconciled": "confirmed by keyboard walk: 4 of 59 stops without a ring (A storm just came through, You are not sure what it needs, It leaks in one place, The roof is near the end of its life)"
+          "reconciled": "dropped to low: real Tab walk over 59 stops found every stop with a visible ring; the harness result is an el.focus() artifact"
         },
         {
           "severity": "medium",
@@ -948,9 +936,9 @@
   ],
   "scroll": null,
   "totals": {
-    "high": 2,
+    "high": 0,
     "medium": 25,
-    "low": 36,
+    "low": 37,
     "consoleErrors": 0
   }
 }

@@ -131,10 +131,10 @@ const n = (i: number) => String(i + 1).padStart(2, "0");
     inset: 0;
   }
 
-  .job h3 a:focus-visible {
-    outline: none;
-  }
-
+  /* verify 2026-10-29 (H-01, operator approved): the link used to set
+     outline: none and rely on the card ring below; the keyboard walk found
+     no ring on the focused link for 4 of 59 stops. The link now keeps the
+     global :focus-visible ring (tokens.css), and the card ring stays. */
   .job:has(a:focus-visible) {
     outline: 3px solid var(--color-orange-ink);
     outline-offset: 3px;
