@@ -27,6 +27,15 @@
         "build: Built the 16 missing pages (roofing hub, repair, replacement, service ar",
         "copy: Wrote the words for the 16 pages the sample had not covered (the roofing"
       ]
+    },
+    {
+      "at": "2026-10-29T07:41:09Z",
+      "deployment": "dpl_7sFUqrib6f48ae4eZbhqDsYh8eHp",
+      "url": "https://caymar-services-hbyiq8a25-kushalriqs-projects.vercel.app",
+      "commit": "af1c6d0ebc985a679c1ae34d6656413f56b22bce",
+      "changes": [
+        "modifications: front end only, form routes are static placeholders until the lead destination is connected"
+      ]
     }
   ]
 }

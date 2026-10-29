@@ -2,7 +2,8 @@
   "slug": "caymar-services",
   "created": "2026-10-21T07:09:16Z",
   "credentials": {
-    "vercel": true
+    "vercel": true,
+    "cloudflare": false
   },
   "tasks": [
     {
@@ -140,7 +141,7 @@
     },
     {
       "id": "env-vars",
-      "title": "Set 2 environment variable(s)",
+      "title": "Environment variables (none to set)",
       "owner": "agent",
       "state": "done",
       "needs": [
@@ -196,9 +197,9 @@
       "value": {
         "url": "https://caymar-services-staging.vercel.app",
         "alias": "caymar-services-staging.vercel.app",
-        "deployment": "dpl_EyCeq8dofJxzU6srScjfXQGCWhpx",
-        "hashed": "https://caymar-services-b7kh2nm0d-kushalriqs-projects.vercel.app",
-        "commit": "693890321666f55cae4eada2ce3903f1927aed20",
+        "deployment": "dpl_7sFUqrib6f48ae4eZbhqDsYh8eHp",
+        "hashed": "https://caymar-services-hbyiq8a25-kushalriqs-projects.vercel.app",
+        "commit": "af1c6d0ebc985a679c1ae34d6656413f56b22bce",
         "state": "READY",
         "target": "staging"
       },
@@ -248,7 +249,7 @@
       "id": "security",
       "title": "Check nothing leaks and the site is safe to publish",
       "owner": "agent",
-      "state": "failed",
+      "state": "done",
       "needs": [
         "staging-deploy"
       ],
@@ -259,17 +260,17 @@
       "value": {
         "url": "https://caymar-services-staging.vercel.app",
         "mode": "staging",
-        "failing": 1,
-        "advisories": 0
+        "failing": 0,
+        "advisories": 1
       },
       "evidence": "reports/deploy/security-staging.json",
-      "note": "1 problem(s), first: 7 production dependencies have a known high or critical vulnerability: @astrojs/vercel (high), @vercel/routing-utils (high), astro (critical), path-to-regexp (high), sharp (high), zod (high), zod-to-ts (high), and this site has server routes that run them. The rest are defects in the site, which go back to build. The whole list is in reports/deploy/security-staging.md"
+      "note": null
     },
     {
       "id": "client-approval",
       "title": "The client has seen the staged site and is happy",
       "owner": "client",
-      "state": "blocked",
+      "state": "ready",
       "needs": [
         "staging-smoke",
         "security"
@@ -285,10 +286,7 @@
       "paste": null,
       "value": null,
       "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "security"
-      ]
+      "note": null
     },
     {
       "id": "production-deploy",
@@ -310,7 +308,6 @@
       "evidence": null,
       "note": null,
       "waiting_on": [
-        "security",
         "client-approval"
       ]
     },
@@ -372,23 +369,45 @@
       ]
     },
     {
-      "id": "dns",
-      "title": "Add the DNS records at the registrar",
+      "id": "dns-zone",
+      "title": "Set the domain up in Cloudflare, with every record it has today",
+      "owner": "operator",
+      "state": "ready",
+      "needs": [],
+      "why": "Changing the nameservers replaces the whole address book, so the email and the old site have to be in the new one first",
+      "steps": [
+        "In Nudge's Cloudflare account: Add a domain, caymarservices.com, Free plan, and let it import the",
+        "existing records.",
+        "Turn every record to DNS only (grey cloud). Cloudflare defaults some to Proxied.",
+        "Open the DNS page at the provider that holds the domain today and check every record",
+        "there is in Cloudflare too, the MX and TXT records above all: those are the email.",
+        "Change nothing at the current provider yet.",
+        "",
+        "Paste the two nameservers Cloudflare assigned (they end in .ns.cloudflare.com)."
+      ],
+      "expects": "text",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "nameservers",
+      "title": "Change the nameservers to Cloudflare's",
       "owner": "client",
       "state": "blocked",
       "needs": [
-        "custom-domain"
+        "dns-zone"
       ],
-      "why": "The domain does not resolve to the site until these exist, and only the domain owner can add them",
+      "why": "Only the domain's owner can change its nameservers, and this is the one time they are asked to",
       "steps": [
-        "This points caymarservices.com at the new site. The moment it takes effect the old",
-        "site stops being what visitors see, so it happens after the client has signed off.",
+        "This moves the address book for caymarservices.com to Cloudflare. Nothing visitors see changes:",
+        "every record it holds today, the website and the email, has been copied across first,",
+        "so the old site stays up and email keeps arriving. The new site goes live later, as a",
+        "separate step, once the client has approved it. This can be done any time before then,",
+        "and earlier is better: it can take up to 48 hours to take effect.",
         "",
-        "Add records. Do NOT change the nameservers, and do not accept an offer to transfer",
-        "the domain: those replace the whole zone and the mail records go with it, which takes",
-        "down the client's email. Adding the records below leaves email untouched.",
-        "",
-        "I will paste the exact records here once the domain is attached to the project."
+        "I will put the two nameservers here once the zone exists in Cloudflare."
       ],
       "expects": "confirm",
       "paste": null,
@@ -396,7 +415,38 @@
       "evidence": null,
       "note": null,
       "waiting_on": [
-        "custom-domain"
+        "dns-zone"
+      ]
+    },
+    {
+      "id": "dns",
+      "title": "Point the domain at the new site",
+      "owner": "operator",
+      "state": "blocked",
+      "needs": [
+        "custom-domain",
+        "nameservers"
+      ],
+      "why": "The cutover: the moment the client's address shows the new site. It waits on their approval, through the production deploy",
+      "steps": [
+        "This points caymarservices.com at the new site. The old site stops being what",
+        "visitors see as soon as it is saved, so it happens after the client has signed off.",
+        "",
+        "In Nudge's Cloudflare account, caymarservices.com, DNS: delete the A, AAAA and CNAME records",
+        "that point at the old site for the names below, then add these, every one DNS only",
+        "(grey cloud). Leave every other record alone, MX and TXT above all.",
+        "    (the records appear here once the domain is attached to the project)",
+        "",
+        "Reply done when they are saved."
+      ],
+      "expects": "confirm",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "custom-domain",
+        "nameservers"
       ]
     },
     {
@@ -443,5 +493,5 @@
       ]
     }
   ],
-  "updated": "2026-10-28T13:08:57Z"
+  "updated": "2026-10-29T07:41:12Z"
 }

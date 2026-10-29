@@ -1,5 +1,5 @@
 {
-  "commit": "693890321666f55cae4eada2ce3903f1927aed20",
+  "commit": "af1c6d0ebc985a679c1ae34d6656413f56b22bce",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,36 +10,36 @@
     "automaticAliases": [
       "caymar-services-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1793192828448,
-    "buildingAt": 1793192829673,
+    "bootedAt": 1793259651420,
+    "buildingAt": 1793259652520,
     "buildSkipped": false,
-    "createdAt": 1793192828448,
+    "createdAt": 1793259651420,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1793192829673,
-      "timeToReady": 27397
+      "startTime": 1793259652520,
+      "timeToReady": 13350
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "693890321666f55cae4eada2ce3903f1927aed20",
+      "sha": "af1c6d0ebc985a679c1ae34d6656413f56b22bce",
       "repoId": 1418740015
     },
-    "id": "dpl_EyCeq8dofJxzU6srScjfXQGCWhpx",
-    "initReadyAt": 1793192857070,
+    "id": "dpl_7sFUqrib6f48ae4eZbhqDsYh8eHp",
+    "initReadyAt": 1793259665870,
     "name": "caymar-services",
     "meta": {
       "githubCommitAuthorName": "Nudge studio server",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "modifications: form routes for request and checklist, flat duplicate pages dropped instead of vercel.json redirects\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+      "githubCommitMessage": "modifications: front end only, form routes are static placeholders until the lead destination is connected\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-caymar-services",
-      "githubCommitSha": "693890321666f55cae4eada2ce3903f1927aed20",
+      "githubCommitSha": "af1c6d0ebc985a679c1ae34d6656413f56b22bce",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-caymar-services",
@@ -50,8 +50,7 @@
       "githubHost": "github.com",
       "githubCommitAuthorLogin": "kushalriq",
       "githubCommitVerification": "unverified",
-      "branchAlias": "caymar-services-git-main-kushalriqs-projects.vercel.app",
-      "lambdaRuntimeStats": "{\"nodejs\":1}"
+      "branchAlias": "caymar-services-git-main-kushalriqs-projects.vercel.app"
     },
     "originCacheRegion": "iad1",
     "project": {
@@ -60,7 +59,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1793192857070,
+    "ready": 1793259665870,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -74,7 +73,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "caymar-services-b7kh2nm0d-kushalriqs-projects.vercel.app",
+    "url": "caymar-services-hbyiq8a25-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -86,27 +85,22 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "caymar-services",
       "project_id": "prj_2V6GMDLLIralzi0ZMn9seoyHX2kH",
-      "deployment_id": "dpl_EyCeq8dofJxzU6srScjfXQGCWhpx",
+      "deployment_id": "dpl_7sFUqrib6f48ae4eZbhqDsYh8eHp",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "24.x",
     "lambdas": [
       {
-        "id": "bld_56jn7m4xz",
-        "createdAt": 1793192826296,
+        "id": "bld_m350xot16",
+        "createdAt": 1793259649282,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1793192826296,
-        "output": [
-          {
-            "path": "__fn_team_3sLiCfWtTUqFQHE5X9RBs8sb-1fda621aa2ded5ad69e5506c96b984b389__",
-            "functionName": "team_3sLiCfWtTUqFQHE5X9RBs8sb-1fda621aa2ded5ad69e5506c96b984b389"
-          }
-        ]
+        "readyStateAt": 1793259649282,
+        "output": []
       }
     ],
-    "aliasAssignedAt": 1793192857270,
+    "aliasAssignedAt": 1793259666068,
     "build": {
       "env": [
         "CI",
@@ -150,6 +144,7 @@
         "VERCEL_USE_BYTECODE_CACHING",
         "VERCEL_COMPRESS_SERVERLESS_RESPONSE",
         "VERCEL_SET_REQUESTED_AT_PRODUCTION_ON_DEPLOYMENT",
+        "VERCEL_ENABLE_LAMBDA_SUMMARY_PARTIALS",
         "VERCEL_COMPACT_POST_LAMBDA",
         "VERCEL_ENABLE_REGIONALIZED_ISR",
         "VERCEL_COMPRESSED_ISR_BILLING",
@@ -296,6 +291,7 @@
       "VERCEL_USE_BYTECODE_CACHING",
       "VERCEL_COMPRESS_SERVERLESS_RESPONSE",
       "VERCEL_SET_REQUESTED_AT_PRODUCTION_ON_DEPLOYMENT",
+      "VERCEL_ENABLE_LAMBDA_SUMMARY_PARTIALS",
       "VERCEL_COMPACT_POST_LAMBDA",
       "VERCEL_ENABLE_REGIONALIZED_ISR",
       "VERCEL_COMPRESSED_ISR_BILLING",
@@ -397,7 +393,7 @@
       "VERCEL_ENCRYPTED_ENV_FILENAME"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/EyCeq8dofJxzU6srScjfXQGCWhpx",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/7sFUqrib6f48ae4eZbhqDsYh8eHp",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
@@ -456,8 +452,8 @@
     "checks": {
       "deployment-alias": {
         "state": "succeeded",
-        "startedAt": 1793192827972,
-        "completedAt": 1793192828623
+        "startedAt": 1793259650971,
+        "completedAt": 1793259651602
       }
     }
   }
