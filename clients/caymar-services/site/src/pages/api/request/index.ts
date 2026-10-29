@@ -1,20 +1,12 @@
 import type { APIRoute } from "astro";
-import { handle, methodNotAllowed } from "../../../lib/forms";
 
-export const prerender = false;
-
-// The request form's visible and tracking fields, as RequestForm.astro posts them.
-export const POST: APIRoute = (ctx) =>
-  handle(ctx, {
-    subject: "Roof request",
-    fields: [
-      "first_name", "last_name", "phone", "email", "street_address", "city", "zip",
-      "roofing_need", "roof_age", "storm_damage", "insurance_claim", "payment_interest",
-      "preferred_language", "best_time", "referral_source", "message", "consent",
-      "division", "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content",
-      "gclid", "fbclid", "campaign_type", "campaign_key", "target_zip", "referrer",
-    ],
-    required: ["first_name", "phone", "consent"],
-    who: ["first_name", "last_name"],
+// Front end only for now (operator, 2026-10-29): the lead destination (Julio's
+// system) is connected later as an integration. Until then this route is a
+// prerendered placeholder, so the site ships as static files with no server
+// code. A POST to it is refused and the form shows its "could not send" line.
+// Replace with a real handler (prerender = false) when the endpoint exists,
+// and declare it in brief capabilities.forms.
+export const GET: APIRoute = () =>
+  new Response(JSON.stringify({ ok: false, connected: false }), {
+    headers: { "content-type": "application/json" },
   });
-export const ALL: APIRoute = () => methodNotAllowed();

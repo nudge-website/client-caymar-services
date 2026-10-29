@@ -1,8 +1,9 @@
 import type { APIRoute } from "astro";
-import { handle, methodNotAllowed } from "../../../lib/forms";
 
-export const prerender = false;
-
-export const POST: APIRoute = (ctx) =>
-  handle(ctx, { subject: "Checklist request", fields: ["email"], required: ["email"] });
-export const ALL: APIRoute = () => methodNotAllowed();
+// Front end only for now (operator, 2026-10-29): the checklist signup is
+// connected later as an integration. Prerendered placeholder, no server code.
+// Replace with a real handler (prerender = false) when the destination exists.
+export const GET: APIRoute = () =>
+  new Response(JSON.stringify({ ok: false, connected: false }), {
+    headers: { "content-type": "application/json" },
+  });
