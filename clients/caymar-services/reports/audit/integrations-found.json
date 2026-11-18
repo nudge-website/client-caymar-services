@@ -1,0 +1,65 @@
+{
+  "source": "https://www.caymarservices.com/",
+  "scanned": "2026-11-18T08:11:10Z",
+  "pages": [
+    "https://www.caymarservices.com/",
+    "https://caymarservices.com/",
+    "https://caymarservices.com/es/",
+    "https://www.caymarservices.com/roofing/",
+    "https://www.caymarservices.com/roofing/storm-damage/",
+    "https://www.caymarservices.com/renovation/",
+    "https://www.caymarservices.com/solar/",
+    "https://www.caymarservices.com/solution-services/",
+    "https://www.caymarservices.com/financing/",
+    "https://www.caymarservices.com/service-areas/",
+    "https://www.caymarservices.com/roofing/roof-inspections/",
+    "https://www.caymarservices.com/roofing/roof-repair/"
+  ],
+  "dismissed": {},
+  "found": [
+    {
+      "key": "google-analytics",
+      "tool": "Google Analytics",
+      "kind": "tracking",
+      "playbook": null,
+      "pages": [
+        "home",
+        "/es/",
+        "/roofing/",
+        "/roofing/storm-damage/",
+        "/renovation/",
+        "/solar/",
+        "/solution-services/",
+        "/financing/",
+        "/service-areas/",
+        "/roofing/roof-inspections/",
+        "/roofing/roof-repair/"
+      ],
+      "evidence": [],
+      "details": {
+        "ids": [
+          "G-1KXGX76JQH"
+        ]
+      },
+      "note": "Found on their current site (https://www.caymarservices.com/) by scripts/integrations-found.mjs, 2026-11-18: Google Analytics (Tracking), on home, /es/, /roofing/, /roofing/storm-damage/, /renovation/, /solar/, /solution-services/, /financing/, /service-areas/, /roofing/roof-inspections/, /roofing/roof-repair/. Read from the page: ids G-1KXGX76JQH. That is what the old site ran, not a decision: confirm with the client that they still use it and want it on the new site before building on it, and map it onto the new site's actions in brief.md."
+    },
+    {
+      "key": "form:the site itself",
+      "tool": "A form handled by the site itself (find where its entries go)",
+      "kind": "form",
+      "playbook": null,
+      "pages": [
+        "home",
+        "/es/",
+        "/financing/"
+      ],
+      "evidence": [
+        "home: form \"Website\" asks for website_url, first_name, last_name, phone, email, street_address, city, zip; sends to the site itself",
+        "/es/: form \"¿Cómo puede ayudarte Caymar?\" asks for website_url, first_name, last_name, phone, email, street_address, city, division; sends to the site itself",
+        "/financing/: form \"Explore financing options\" asks for website_url, first_name, last_name, phone, email, city, postal_code, division; sends to the site itself"
+      ],
+      "details": {},
+      "note": "Found on their current site (https://www.caymarservices.com/) by scripts/integrations-found.mjs, 2026-11-18: A form handled by the site itself (find where its entries go) (Form), on home, /es/, /financing/. Evidence: home: form \"Website\" asks for website_url, first_name, last_name, phone, email, street_address, city, zip; sends to the site itself | /es/: form \"¿Cómo puede ayudarte Caymar?\" asks for website_url, first_name, last_name, phone, email, street_address, city, division; sends to the site itself | /financing/: form \"Explore financing options\" asks for website_url, first_name, last_name, phone, email, city, postal_code, division; sends to the site itself. That is what the old site ran, not a decision: confirm with the client that they still use it and want it on the new site before building on it, and map it onto the new site's actions in brief.md."
+    }
+  ]
+}

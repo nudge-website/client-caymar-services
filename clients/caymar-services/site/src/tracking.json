@@ -1,0 +1,9 @@
+{
+  "client": "caymar-services",
+  "collect": "",
+  "ids": {
+    "ga4": "G-1KXGX76JQH"
+  },
+  "via_gtm": [],
+  "events": "PageView, Lead, Contact (phone and email taps), BookingClick (the booking action), FormStart"
+}

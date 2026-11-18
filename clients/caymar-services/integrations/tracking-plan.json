@@ -1,0 +1,48 @@
+{
+  "summary": "Caymar's own Google Analytics (G-1KXGX76JQH, already on every page of their current site) carries on into the new site, the Meta pixel from the ad account their storm ads run in is added once the client sends it, and every page reports to Nudge's counter. Their site had no Tag Manager, so there is nothing to leave off or clean up.",
+  "access": [],
+  "flows": [
+    { "from": "Every page view", "page": "every page", "fields": [], "today": "their GA4 G-1KXGX76JQH on every page of caymarservices.com (scan 2026-11-18); no pixel, no Ads tag", "to": "PageView in their GA4 and, once known, their Meta pixel; Nudge's counter", "unsure": "whose Google account holds G-1KXGX76JQH: ga4-access", "seen": false },
+    { "from": "Request form (Get a Free Roof Inspection)", "page": "#request on every page", "fields": ["first_name", "last_name", "phone", "email", "street_address", "city", "zip", "roofing_need", "storm_damage", "insurance_claim", "payment_interest", "utm_*", "gclid", "fbclid"], "today": "new site: posts to /api/request/, a placeholder until Julio's endpoint is connected (a separate job)", "to": "Lead (GA4 generate_lead, Meta Lead) on a successful send", "unsure": "fires only once the form has a real destination; the pixel id: meta-pixel", "seen": false },
+    { "from": "Call Caymar Roofing (tel links)", "page": "header, footer, contact", "fields": [], "today": "a plain tel: link", "to": "Contact in GA4 and Meta", "unsure": "", "seen": false },
+    { "from": "Storm checklist box", "page": "storm-damage and others", "fields": ["email"], "today": "a stand in: posts to /api/checklist/ with no mailing tool behind it", "to": "FormStart only, until the mailing tool exists", "unsure": "the mailing tool, a brief dependency", "seen": false }
+  ],
+  "tasks": [
+    { "id": "decide", "title": "Decide per tool: keep their GA4, add their Meta pixel, leave Tag Manager off", "owner": "agent", "why": "The policy keeps the client's own ids. Their site runs GA4 G-1KXGX76JQH on every page and no Tag Manager, Meta pixel or Google Ads tag." },
+    { "id": "website", "title": "Wire the website: Tracking in the layout, Lead on the request form", "owner": "agent", "after": "build", "needs": ["decide"] },
+    { "id": "ga4-access", "title": "The client confirms G-1KXGX76JQH is in their own Google account and adds Nudge to it", "owner": "operator", "for_client": true, "expects": "text",
+      "why": "The brief already asks for the Google account that owns GA4. The id came from their current site, which Julio runs, so it may sit in his account rather than theirs.",
+      "steps": [
+        "This is the same ask as \"the Google account that owns GA4\" in their report; ask it once",
+        "Ask the client (or Julio) whose Google account holds the Analytics property G-1KXGX76JQH",
+        "Ask them to open analytics.google.com, Admin, Property access management (menu path unverified)",
+        "Ask them to add connect@nudge.new as Editor",
+        "Reply with whose account it is (Caymar's, or Julio's), and whether Nudge was added"
+      ] },
+    { "id": "meta-pixel", "title": "The client sends the pixel id from the Meta ad account their storm ads run in", "owner": "operator", "for_client": true, "expects": "text",
+      "why": "They run Meta ads after named storms but their site loads no pixel. The ad account almost certainly has one; keeping it keeps what the ads learnt. A new one only if there is none.",
+      "steps": [
+        "This is the same ask as \"Meta Business Manager partner access\" in their report",
+        "Ask the client to open business.facebook.com, Events Manager",
+        "Ask them for the number under the pixel or dataset name (15 or 16 digits)",
+        "If there is none, ask them to make one: Connect data sources, Web, name it Caymar Roofing, Create",
+        "Reply with the number, or \"none\" if they will not make one"
+      ] },
+    { "id": "meta-access", "title": "The client shares their pixel with Nudge's business", "owner": "operator", "for_client": true, "expects": "confirm", "needs": ["meta-pixel"],
+      "why": "So Nudge can see the pixel's events and check the Lead arrives after launch.",
+      "steps": [
+        "Ask the client to open business.facebook.com, Settings, Data sources, Datasets (menu path unverified)",
+        "Ask them to choose the pixel, Assign partners, and enter Nudge's Business ID",
+        "Ask them to give Manage access",
+        "When they say it is done, press Mark done"
+      ] },
+    { "id": "google-ads", "title": "The client says whether they run Google Ads", "owner": "operator", "for_client": true, "expects": "text",
+      "why": "The brief says their ads are on Meta. Only a yes earns a Google Ads conversion on the site.",
+      "steps": [
+        "Ask the client whether they run Google Ads now or plan to",
+        "If yes, ask for the AW- number at the top of their Google Ads account",
+        "Reply with no, or the AW- number"
+      ] },
+    { "id": "verify", "title": "Check every event in test mode on the staging link, and the tags on the live site after launch", "owner": "agent", "after": "build", "needs": ["website"] }
+  ]
+}

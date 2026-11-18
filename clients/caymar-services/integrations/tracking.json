@@ -5,9 +5,202 @@
   "playbook": "references/integrations/tracking.md",
   "added": "2026-11-18T08:10:46Z",
   "added_by": "studio server",
-  "summary": "",
-  "flows": [],
-  "tasks": [],
-  "status": "planning",
-  "updated": "2026-11-18T08:10:46Z"
+  "summary": "Caymar's own Google Analytics (G-1KXGX76JQH, already on every page of their current site) carries on into the new site, the Meta pixel from the ad account their storm ads run in is added once the client sends it, and every page reports to Nudge's counter. Their site had no Tag Manager, so there is nothing to leave off or clean up.",
+  "flows": [
+    {
+      "from": "Every page view",
+      "page": "every page",
+      "today": "their GA4 G-1KXGX76JQH on every page of caymarservices.com (scan 2026-11-18); no pixel, no Ads tag",
+      "to": "PageView in their GA4 and, once known, their Meta pixel; Nudge's counter",
+      "unsure": "whose Google account holds G-1KXGX76JQH: ga4-access",
+      "seen": false
+    },
+    {
+      "from": "Request form (Get a Free Roof Inspection)",
+      "page": "#request on every page",
+      "fields": [
+        "first_name",
+        "last_name",
+        "phone",
+        "email",
+        "street_address",
+        "city",
+        "zip",
+        "roofing_need",
+        "storm_damage",
+        "insurance_claim",
+        "payment_interest",
+        "utm_*",
+        "gclid",
+        "fbclid"
+      ],
+      "today": "new site: posts to /api/request/, a placeholder until Julio's endpoint is connected (a separate job)",
+      "to": "Lead (GA4 generate_lead, Meta Lead) on a successful send",
+      "unsure": "fires only once the form has a real destination; the pixel id: meta-pixel",
+      "seen": false
+    },
+    {
+      "from": "Call Caymar Roofing (tel links)",
+      "page": "header, footer, contact",
+      "today": "a plain tel: link",
+      "to": "Contact in GA4 and Meta",
+      "seen": false
+    },
+    {
+      "from": "Storm checklist box",
+      "page": "storm-damage and others",
+      "fields": [
+        "email"
+      ],
+      "today": "a stand in: posts to /api/checklist/ with no mailing tool behind it",
+      "to": "FormStart only, until the mailing tool exists",
+      "unsure": "the mailing tool, a brief dependency",
+      "seen": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "decide",
+      "title": "Decide per tool: keep their GA4, add their Meta pixel, leave Tag Manager off",
+      "owner": "agent",
+      "needs": [],
+      "why": "The policy keeps the client's own ids. Their site runs GA4 G-1KXGX76JQH on every page and no Tag Manager, Meta pixel or Google Ads tag.",
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "tracking.mjs set ga4 G-1KXGX76JQH --source their-site (integrations-found scan 2026-11-18: on 11 of 11 pages of caymarservices.com); keep-gtm off (no container found); no Meta pixel, Google Ads or TikTok tag on their site, so meta-pixel and google-ads asked; no UA id",
+      "note": null
+    },
+    {
+      "id": "website",
+      "title": "Wire the website: Tracking in the layout, Lead on the request form",
+      "owner": "agent",
+      "needs": [
+        "decide"
+      ],
+      "after": "build",
+      "why": null,
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "done",
+      "paste": null,
+      "value": null,
+      "evidence": "sync-site copied Tracking.astro and src/tracking.json; <Tracking /> added in head of src/layouts/Base.astro (the only layout); guarded nudgeTrack('Lead',{form:'request'}) on a successful send in src/components/ui/RequestForm.astro; npm run build 30 pages OK; G-1KXGX76JQH in 19 of 19 dist index.html; lint.py 0 errors; patch-check lists Tracking.astro and tracking.json as unowned (expected, no target owns them). Browser check deferred to verify (ad hoc scripts not allowed on the board host). Nudge counter not set up (collect null).",
+      "note": null
+    },
+    {
+      "id": "ga4-access",
+      "title": "The client confirms G-1KXGX76JQH is in their own Google account and adds Nudge to it",
+      "owner": "operator",
+      "for_client": true,
+      "needs": [],
+      "why": "The brief already asks for the Google account that owns GA4. The id came from their current site, which Julio runs, so it may sit in his account rather than theirs.",
+      "steps": [
+        "This is the same ask as \"the Google account that owns GA4\" in their report; ask it once",
+        "Ask the client (or Julio) whose Google account holds the Analytics property G-1KXGX76JQH",
+        "Ask them to open analytics.google.com, Admin, Property access management (menu path unverified)",
+        "Ask them to add connect@nudge.new as Editor",
+        "Reply with whose account it is (Caymar's, or Julio's), and whether Nudge was added"
+      ],
+      "ticked": [],
+      "expects": "text",
+      "state": "ready",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "meta-pixel",
+      "title": "The client sends the pixel id from the Meta ad account their storm ads run in",
+      "owner": "operator",
+      "for_client": true,
+      "needs": [],
+      "why": "They run Meta ads after named storms but their site loads no pixel. The ad account almost certainly has one; keeping it keeps what the ads learnt. A new one only if there is none.",
+      "steps": [
+        "This is the same ask as \"Meta Business Manager partner access\" in their report",
+        "Ask the client to open business.facebook.com, Events Manager",
+        "Ask them for the number under the pixel or dataset name (15 or 16 digits)",
+        "If there is none, ask them to make one: Connect data sources, Web, name it Caymar Roofing, Create",
+        "Reply with the number, or \"none\" if they will not make one"
+      ],
+      "ticked": [],
+      "expects": "text",
+      "state": "ready",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "meta-access",
+      "title": "The client shares their pixel with Nudge's business",
+      "owner": "operator",
+      "for_client": true,
+      "needs": [
+        "meta-pixel"
+      ],
+      "why": "So Nudge can see the pixel's events and check the Lead arrives after launch.",
+      "steps": [
+        "Ask the client to open business.facebook.com, Settings, Data sources, Datasets (menu path unverified)",
+        "Ask them to choose the pixel, Assign partners, and enter Nudge's Business ID",
+        "Ask them to give Manage access",
+        "When they say it is done, press Mark done"
+      ],
+      "ticked": [],
+      "expects": "confirm",
+      "state": "blocked",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null,
+      "waiting_on": [
+        "meta-pixel"
+      ]
+    },
+    {
+      "id": "google-ads",
+      "title": "The client says whether they run Google Ads",
+      "owner": "operator",
+      "for_client": true,
+      "needs": [],
+      "why": "The brief says their ads are on Meta. Only a yes earns a Google Ads conversion on the site.",
+      "steps": [
+        "Ask the client whether they run Google Ads now or plan to",
+        "If yes, ask for the AW- number at the top of their Google Ads account",
+        "Reply with no, or the AW- number"
+      ],
+      "ticked": [],
+      "expects": "text",
+      "state": "ready",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null
+    },
+    {
+      "id": "verify",
+      "title": "Check every event in test mode on the staging link, and the tags on the live site after launch",
+      "owner": "agent",
+      "needs": [
+        "website"
+      ],
+      "after": "build",
+      "why": null,
+      "steps": [],
+      "ticked": [],
+      "expects": null,
+      "state": "ready",
+      "paste": null,
+      "value": null,
+      "evidence": null,
+      "note": null
+    }
+  ],
+  "status": "needs-you",
+  "updated": "2026-11-18T08:12:45Z"
 }

@@ -15,6 +15,9 @@ import "@fontsource-variable/archivo/wght.css";
 import "../styles/tokens.css";
 import SiteHeader from "../components/ui/SiteHeader.astro";
 import SiteFooter from "../components/ui/SiteFooter.astro";
+// Tracking (integration "tracking", 2026-11-18): their GA4 and Nudge's
+// counter, from src/tracking.json. Test mode on staging and previews.
+import Tracking from "../components/Tracking.astro";
 import { primaryAction } from "../lib/content";
 import { INDEXED } from "../lib/routes.mjs";
 import { getEntry } from "astro:content";
@@ -80,6 +83,7 @@ const ld = {
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+    <Tracking />
   </head>
   <body>
     <a class="skip" href="#main">Skip to the main content</a>
