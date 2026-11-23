@@ -12,6 +12,9 @@
  */
 import { getEntry } from "astro:content";
 import { Icon } from "astro-icon/components";
+import { Image } from "astro:assets";
+// Caymar's own logo in place of the type set name (operator's change, 2026-11-23).
+import logo from "../../assets/brand-logo.png";
 import { fact, action } from "../../lib/content";
 import { langOf, idFor } from "../../lib/i18n";
 
@@ -26,8 +29,7 @@ const mail = site.email;
   <div class="wrap foot-grid">
     <div class="foot-who">
       <p class="foot-name">
-        <span class="foot-a">{site.name.split(" ")[0]}</span>
-        <span class="foot-b">{site.name.split(" ").slice(1).join(" ")}</span>
+        <Image src={logo} alt={site.name} height={260} class="foot-logo" />
       </p>
       <p class="foot-line">{t(site.footer.line)}</p>
       <p class="foot-licence">{t("{facts.licence}")}</p>
@@ -85,17 +87,10 @@ const mail = site.email;
     line-height: 0.95;
   }
 
-  .foot-a {
-    font-size: 2.6rem;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-  }
-
-  .foot-b {
-    font-size: 1rem;
-    font-weight: 500;
-    letter-spacing: 0.5em;
-    color: var(--color-orange);
+  .foot-logo {
+    display: block;
+    height: 130px;
+    width: auto;
   }
 
   .foot-line {

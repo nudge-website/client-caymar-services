@@ -17,11 +17,14 @@
  * every page. The phone is the one roofing number, 407-272-9966 (brief constraint: one
  * number per page). The old site's second line, 407-300-2554, is gone.
  *
- * The wordmark is type set, a stand in: Julio holds the logo file. It is
- * replaced at build with no change to the bar's size.
+ * The mark is Caymar's own logo (operator's change, 2026-11-23: "use this
+ * logo, on website and favicon"), brand asset caymar-logo. The navy square it
+ * came on is taken out so the gold sits on the bar; the bar keeps its size.
  */
 import { getEntry } from "astro:content";
 import { Icon } from "astro-icon/components";
+import { Image } from "astro:assets";
+import logo from "../../assets/brand-logo.png";
 import { primaryAction, action, fact } from "../../lib/content";
 import { langOf, idFor, toEs, otherPath } from "../../lib/i18n";
 
@@ -40,14 +43,12 @@ const other = otherPath(Astro.url);
 const main = primaryAction(site);
 const call = action(site, "call");
 const tel = site.phone;
-const [first, ...rest] = site.name.split(" ");
 ---
 
 <header class="bar">
   <div class="bar-inner">
     <a class="mark" href={home} aria-label={t(site.ui.home_label)}>
-      <span class="mark-a">{first}</span>
-      <span class="mark-b">{rest.join(" ")}</span>
+      <Image src={logo} alt={site.name} height={136} class="mark-img" loading="eager" />
     </a>
 
     <nav aria-label={site.ui.main_nav}>
@@ -129,17 +130,16 @@ const [first, ...rest] = site.name.split(" ");
     white-space: nowrap;
   }
 
-  .mark-a {
-    font-size: 1.7rem;
-    font-weight: 700;
-    letter-spacing: 0.03em;
+  .mark-img {
+    display: block;
+    height: 56px;
+    width: auto;
   }
 
-  .mark-b {
-    font-size: 0.8rem;
-    font-weight: 500;
-    letter-spacing: 0.42em;
-    color: var(--color-orange);
+  @media (min-width: 1024px) {
+    .mark-img {
+      height: 68px;
+    }
   }
 
   nav {

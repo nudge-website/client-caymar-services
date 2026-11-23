@@ -656,6 +656,76 @@
       "placeholder": false,
       "added": "2026-10-15",
       "notes": ""
+    },
+    {
+      "id": "caymar-logo",
+      "file": "assets/dropped/photos/caymar-logo.png",
+      "kind": "image",
+      "origin": "brand",
+      "source": "assets/dropped/photos/caymar-logo.png",
+      "sha256": "82d920156a8644b680dd08d1672060d44b28b9add9dd9a4e136825c6c96c4536",
+      "bytes": 39037,
+      "format": "png",
+      "w": 212,
+      "h": 212,
+      "orientation": "square",
+      "tags": [
+        {
+          "tag": "logo",
+          "confidence": 0.99
+        },
+        {
+          "tag": "caymar",
+          "confidence": 0.98
+        },
+        {
+          "tag": "branding",
+          "confidence": 0.95
+        },
+        {
+          "tag": "icon",
+          "confidence": 0.9
+        },
+        {
+          "tag": "brand mark",
+          "confidence": 0.88
+        },
+        {
+          "tag": "yellow",
+          "confidence": 0.85
+        },
+        {
+          "tag": "navy blue",
+          "confidence": 0.85
+        },
+        {
+          "tag": "text",
+          "confidence": 0.8
+        }
+      ],
+      "attrs": {
+        "has_people": false,
+        "has_faces": false,
+        "has_text": true,
+        "lighting": "dark"
+      },
+      "description": "A yellow hexagonal Caymar logo and brand name centered on a solid dark navy blue background.",
+      "alt_hint": "Yellow Caymar logo mark and text on a dark blue background",
+      "tagged_by": "gemini-3.5-flash",
+      "tagged_at": "2026-11-23T11:12:19.307Z",
+      "placeholder": false,
+      "added": "2026-11-23",
+      "notes": "",
+      "web": {
+        "file": "assets/web/caymar-logo.jpg",
+        "bytes": 9734,
+        "w": 212,
+        "h": 212,
+        "format": "jpg",
+        "ssim": 0.9912,
+        "sha256": "768fb326780d0029e664cea2e2ffba9dfb6555a0a307f4c7ea0ccdb67c600dc2",
+        "made": "2026-11-23"
+      }
     }
   ]
 }
