@@ -1,0 +1,84 @@
+# Spanish translation of src/content/pages/roofing.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Techos: reemplazo, reparación e inspección | Caymar Roofing"
+description: "Reemplazo, reparación, inspecciones gratis y daños por tormenta para casas del centro de Florida. Vea qué servicio necesita su techo."
+nav_key: roofing
+sections:
+  - id: head
+    kind: split-head
+    headline: "Techos para casas del centro de Florida, con una inspección gratis primero."
+    lede: "Reemplazo, reparación, inspecciones y daños por tormenta, con un contratista de Florida con licencia y seguro."
+    cta: inspection
+    note: "{facts.licence}"
+    image:
+      src: "../../../assets/001.webp"
+      alt: "Vista aérea de una casa blanca de dos pisos con techo de metal de junta alzada, paneles solares y piscina"
+      caption: "Un techo de metal de junta alzada, visto como lo ve una inspección: todas las pendientes a la vez."
+
+  - id: services
+    kind: ruled-index
+    headline: "Cuatro trabajos, un primer paso."
+    lede: "Elija el que se parezca a su techo. Si ninguno se parece, la inspección gratis se lo dirá."
+    label: "Qué influye en el precio"
+    items:
+      - title: "Reemplazo de techo"
+        body: "El techo viejo se quita hasta el entablado y se instala uno nuevo según el código del condado, con la inspección final al cierre."
+        label: "El tamaño y la inclinación del techo, cuántas capas se quitan, el estado del entablado y el material que usted elija."
+        href: "/es/roofing/roof-replacement/"
+        icon: "house-line"
+      - title: "Reparación de techo"
+        body: "Una gotera, una parte levantada, tapajuntas dañados. Encontramos por dónde entra el agua y arreglamos eso, y solo eso."
+        label: "El tamaño del área dañada, el material del techo y hasta dónde ha llegado el agua."
+        href: "/es/roofing/roof-repair/"
+        icon: "drop"
+      - title: "Inspecciones de techo"
+        body: "Una revisión gratis de todo el techo, con fotos y una respuesta por escrito: reparar, reemplazar o dejarlo como está."
+        label: "Nada. La inspección es gratis."
+        href: "/es/roofing/roof-inspections/"
+        icon: "magnifying-glass"
+      - title: "Daños por tormenta"
+        body: "Viento, granizo o una rama caída. Documentamos los daños para su reclamo al seguro antes de tocar nada."
+        label: "Qué parte del techo fue afectada y qué cubre su póliza."
+        href: "/es/roofing/storm-damage/"
+        icon: "cloud-lightning"
+
+  - id: choose
+    kind: fact-table
+    headline: "Reparar, reemplazar o no hacer nada."
+    lede: "La respuesta honesta depende del techo, no de lo que nos paga más. Así es como decidimos."
+    items:
+      - title: "No hace falta hacer nada"
+        body: "La cubierta está en buen estado, los tapajuntas están firmes y no entra agua. Se lo decimos por escrito y nos vamos."
+      - title: "Una reparación"
+        body: "El daño está en un área, el resto del techo todavía tiene vida útil y el entablado de abajo está seco."
+      - title: "Un reemplazo"
+        body: "Daños o desgaste en la mayoría de las pendientes, goteras en más de un lugar, entablado blando o un techo cerca del final de su vida útil."
+      - title: "Un reclamo por tormenta"
+        body: "Daños causados por una tormenta. Su aseguradora decide qué está cubierto; nosotros lo documentamos para que la decisión parta de pruebas."
+    fine: "Sea cual sea, la respuesta viene con fotos, para que usted vea lo que vimos."
+
+  - id: paid
+    kind: path-band
+    headline: "Tres formas de pagar un techo."
+    lede: "La inspección le dice cuál es la suya."
+    items:
+      - title: "Reclamo al seguro"
+        body: "Para daños por tormenta y granizo. Su aseguradora paga lo que cubre la póliza, menos su deducible."
+        href: "/es/roofing/storm-damage/"
+        label: "Cómo funciona un reclamo con nosotros"
+      - title: "Financiamiento"
+        body: "Pague a plazos con {facts.lender}, sujeto a aprobación de crédito."
+        href: "/es/financing/"
+        label: "Cómo funciona el financiamiento"
+      - title: "Efectivo"
+        body: "Usted le paga directamente a Caymar, según una propuesta por escrito con el precio."
+
+  - id: request
+    kind: form-split
+    headline: "Cuéntenos sobre el techo."
+    lede: "Solo necesitamos su nombre y su teléfono. Lo demás nos ayuda a llegar preparados."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Acordamos una hora para la inspección gratis en la que usted esté en casa."
+      - "Usted recibe una respuesta por escrito, y no se agenda nada hasta que usted lo diga."
+    cta: inspection

@@ -1,0 +1,11 @@
+# Spanish translation of src/content/items/route-3-cash.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: route
+order: 3
+name: "En efectivo"
+detail: "Usted le paga directamente a Caymar, según una propuesta por escrito."
+blurb: "Para una reparación, o un reemplazo que ya tenía planeado. El precio está por escrito antes de que alguien suba una escalera con materiales."
+facts:
+  step1: "Inspeccionamos el techo gratis y le decimos si necesita una reparación, un reemplazo o nada."
+  step2: "Usted recibe una propuesta por escrito: el trabajo, los materiales y el precio."
+  step3: "Usted elige la fecha. El trabajo está cubierto por nuestra {facts.warranty}."
+  fine: "{facts.warranty_wording}"

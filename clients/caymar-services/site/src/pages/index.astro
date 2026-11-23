@@ -33,8 +33,11 @@ import HomeChecklist from "../components/sections/home-checklist.astro";
 import HomeRequest from "../components/sections/home-request.astro";
 import HomeDivisions from "../components/sections/home-divisions.astro";
 
-const site = (await getEntry("site", "site"))!.data;
-const page = (await getEntry("pages", "home"))!.data;
+// English or Spanish, from the address (src/lib/i18n.ts).
+const { langOf, idFor } = await import("../lib/i18n");
+const lang = langOf(Astro.url);
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
+const page = (await getEntry("pages", idFor(lang, "home")))!.data;
 const s = byId(page);
 const t = (x: string | undefined) => fact(site, x);
 ---

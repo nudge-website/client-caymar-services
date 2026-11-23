@@ -19,8 +19,11 @@ import AboutStandard from "../components/sections/about-standard.astro";
 import AboutCredentials from "../components/sections/about-credentials.astro";
 import AboutRequest from "../components/sections/about-request.astro";
 
-const site = (await getEntry("site", "site"))!.data;
-const page = (await getEntry("pages", "about"))!.data;
+// English or Spanish, from the address (src/lib/i18n.ts).
+const { langOf, idFor } = await import("../lib/i18n");
+const lang = langOf(Astro.url);
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
+const page = (await getEntry("pages", idFor(lang, "about")))!.data;
 const s = byId(page);
 const t = (x: string | undefined) => fact(site, x);
 ---

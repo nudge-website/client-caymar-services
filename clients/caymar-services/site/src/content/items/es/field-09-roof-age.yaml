@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-09-roof-age.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 9
+name: "¿Qué edad tiene el techo?"
+facts: { field: "roof_age", type: "select", width: "half", options: "Menos de 10 años|De 10 a 15 años|De 15 a 20 años|Más de 20 años|No sé", values: "Under 10 years|10 to 15 years|15 to 20 years|Over 20 years|Not sure" }

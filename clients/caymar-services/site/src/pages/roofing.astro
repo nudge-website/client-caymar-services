@@ -18,8 +18,11 @@ import RoofingChoose from "../components/sections/roofing-choose.astro";
 import RoofingPaid from "../components/sections/roofing-paid.astro";
 import RoofingRequest from "../components/sections/roofing-request.astro";
 
-const site = (await getEntry("site", "site"))!.data;
-const page = (await getEntry("pages", "roofing"))!.data;
+// English or Spanish, from the address (src/lib/i18n.ts).
+const { langOf, idFor } = await import("../lib/i18n");
+const lang = langOf(Astro.url);
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
+const page = (await getEntry("pages", idFor(lang, "roofing")))!.data;
 const s = byId(page);
 const t = (x: string | undefined) => fact(site, x);
 ---

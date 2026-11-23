@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-05-street.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 5
+name: "Dirección"
+facts: { field: "street_address", type: "text", autocomplete: "street-address", width: "full" }

@@ -1,0 +1,78 @@
+# Spanish translation of src/content/pages/roof-repair.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Reparación de techo en el centro de Florida | Caymar Roofing"
+description: "¿Gotera o una parte dañada? Encontramos por dónde entra el agua, reparamos eso y le decimos con honestidad cuándo conviene reparar. Inspección gratis."
+nav_key: roofing
+sections:
+  - id: head
+    kind: split-head
+    headline: "Una gotera, encontrada y reparada donde empieza."
+    lede: "Seguimos el agua hasta donde entra, y reparamos eso y solo eso."
+    cta: inspection
+    note: "{facts.licence}"
+    items:
+      - title: "Foto de una reparación de techo de Caymar, antes y después"
+        placeholder: true
+
+  - id: steps
+    kind: rhythm-timeline
+    headline: "Cómo es una reparación."
+    lede: "[tiempo típico de una reparación, por confirmar con Caymar]"
+    items:
+      - title: "Inspección gratis"
+        body: "Desde el techo y desde el ático donde podemos llegar. El agua casi nunca entra justo encima de la mancha."
+      - title: "Encontramos el origen"
+        body: "Tapajuntas, una teja rota, una teja asfáltica levantada, un sello de ventila dañado. Lo fotografiamos para que usted también lo vea."
+      - title: "Precio por escrito"
+        body: "Qué vamos a reparar, con qué y cuánto cuesta. Nada empieza hasta que usted esté de acuerdo."
+      - title: "La reparación"
+        body: "Quitamos el material dañado, revisamos el entablado de abajo y ponemos material nuevo lo más parecido posible al del techo viejo."
+      - title: "Revisión y limpieza"
+        body: "Revisamos el área reparada, recogemos los escombros y le mostramos las fotos del trabajo terminado."
+
+  - id: honest
+    kind: statement
+    headline: "A veces lo correcto es reparar. A veces no."
+    lede: "Si el resto del techo está bien, lo reparamos, aunque un reemplazo nos pague más. Si el techo está fallando en la mayoría de las pendientes, una reparación solo retrasa la próxima gotera, y se lo diremos antes de que gaste nada."
+
+  - id: price
+    kind: fact-table
+    headline: "Qué influye en el precio y qué recibe por escrito."
+    items:
+      - title: "El tamaño del área dañada"
+        body: "Un solo tapajuntas cuesta menos que una pendiente entera."
+      - title: "El material del techo"
+        body: "Las tejas asfálticas, la teja y el metal se reparan de forma distinta, y igualar un material más viejo puede tomar más tiempo."
+      - title: "Hasta dónde llegó el agua"
+        body: "El entablado o la membrana base mojados se deben quitar antes de poner la cubierta nueva."
+      - title: "El acceso"
+        body: "Una pendiente empinada o un segundo piso requieren más tiempo y equipo."
+      - title: "Por escrito, antes de empezar"
+        body: "Qué se repara, con qué material y el precio."
+      - title: "La garantía"
+        body: "{facts.warranty_title}. {facts.warranty_wording}"
+
+  - id: questions
+    kind: accordion
+    headline: "Preguntas sobre la reparación de techos."
+    items:
+      - title: "¿Qué hago mientras espero la reparación?"
+        body: "Ponga una cubeta bajo la gotera, aleje sus cosas y apague la electricidad en cualquier cuarto donde el agua llegue a una lámpara o un enchufe. No se suba al techo."
+      - title: "¿La reparación se verá igual que el resto del techo?"
+        body: "Lo más parecido que permita el material. Las tejas viejas se decoloran, así que un parche nuevo puede verse distinto al principio. Se lo decimos antes de empezar."
+      - title: "¿El seguro puede pagar una reparación?"
+        body: "Si una tormenta la causó y su póliza la cubre, es posible. Si cuesta menos que su deducible, casi siempre conviene pagarla usted mismo, y le damos el precio para que decida."
+      - title: "¿De verdad la inspección es gratis?"
+        body: "Sí. No cuesta nada y no lo compromete a nada."
+      - title: "¿Reparan techos de casas móviles?"
+        body: "{facts.houses}"
+
+  - id: request
+    kind: form-split
+    headline: "Díganos dónde gotea."
+    lede: "Solo necesitamos su nombre y su teléfono. Saber en qué cuarto aparece el agua nos ayuda a empezar en el lugar correcto."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Inspeccionamos el techo gratis y encontramos por dónde entra el agua."
+      - "Usted recibe un precio por escrito, y no se agenda nada hasta que usted lo diga."
+    cta: inspection

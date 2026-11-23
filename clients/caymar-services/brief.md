@@ -53,7 +53,7 @@ assets:
   ai_generation: "no"
 must_not_change:
   - "The paths Google has indexed: /roofing, /roofing/roof-replacement, /roofing/roof-repair, /roofing/roof-inspections, /roofing/storm-damage, /service-areas, /service-areas/<county>-county for all seven, /financing, /privacy-policy, /terms-of-use. Kept where the page survives, 301 otherwise"
-  - "/es/ and its hreflang pairs, if Spanish stays"
+  - "/es/ and its hreflang pairs: every page in Spanish at /es/<the English path>, built 2026-11-23 on the operator's instruction"
   - "Every field of the request form and the source data it passes (campaign, ad click, landing page), and the hand-off to Julio's database and the inbox"
   - "The navy and gold, the CGC licence shown the same way everywhere, the one tap from the hero button to the real form"
   - "Mail records on the domain (Microsoft 365) untouched at launch"
@@ -105,7 +105,7 @@ dependencies:
 assumptions:
   - "Positioning, promise and audience are derived from the call, the questionnaire and question 2 of the form, not stated by the client"
   - "The action is Get a Free Roof Inspection, the report's proposal; the client has not yet answered question 6 of section 10 (the alternative is Get a Free Estimate)"
-  - "Spanish is not yet confirmed (section 10 question 2). The sample is English only; the /es/ pair is added at build if they confirm, and the ES button is removed if they do not"
+  - "Spanish is in (operator's instruction, 2026-11-23: an English to Spanish switch in the bar and every page translated). Every page has a Spanish twin at /es/, the bar's ES / EN button goes to the same page in the other language, and the request form sends the same English values to the lead record. The translation was machine drafted and wants a Spanish reader on Caymar's team before launch"
   - "The other divisions get one line near the bottom of the home page (section 10 question 3, unanswered)"
   - "The house in their own site's home hero (harvest 005) is Caymar's work, from their reference answer. The audit had read it as stock; which picture they meant is still to confirm"
   - "The brand character is our reading, because the five pairs were not answered: premium over affordable, calm over energetic, rich over minimal on proof, serious over playful, classic over trendy"

@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-12-payment.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 12
+name: "¿Cómo le gustaría pagar?"
+facts: { field: "payment_interest", type: "select", width: "half", options: "Con un reclamo al seguro|Financiamiento|En efectivo|Todavía no sé", values: "Through an insurance claim|Financing|Cash|Not sure yet" }

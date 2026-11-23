@@ -1,0 +1,72 @@
+# Spanish translation of src/content/pages/about.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Sobre Caymar Roofing | Techos con licencia en Sanford, FL"
+description: "Quién está detrás de Caymar Roofing en Sanford: las personas, la licencia, el seguro y cómo trabajamos. Reserve una inspección de techo gratis."
+nav_key: about
+sections:
+  - id: opening
+    kind: off-grid-editorial
+    headline: "Una empresa de techos de Sanford, con su nombre en cada techo."
+    lede: "Caymar Roofing reemplaza y repara techos de casas en siete condados de Florida Central, desde una oficina en Sanford."
+    body:
+      - "[Por qué James fundó Caymar Roofing, en sus propias palabras. Se escribirá con James y Caymar lo aprobará antes de publicarlo.]"
+    placeholder: true
+    items:
+      - title: "James, fotografiado en una obra de Caymar"
+        placeholder: true
+
+  - id: people
+    kind: layered-frames
+    headline: "Las personas que llegan a su casa."
+    lede: "Cada nombre aquí es alguien con quien puede hablar o a quien puede conocer en el techo."
+    placeholder: true
+    items:
+      - title: "James [apellido por confirmar]"
+        body: "Fundador. [cargo y un detalle, por aprobar por James]"
+        placeholder: true
+      - title: "[nombre por recibir]"
+        body: "[cargo, por recibir de Caymar]"
+        placeholder: true
+      - title: "[nombre por recibir]"
+        body: "[cargo, por recibir de Caymar]"
+        placeholder: true
+
+  - id: standard
+    kind: fact-table
+    headline: "Cómo trabajamos, para que nos lo pueda exigir."
+    items:
+      - title: "La inspección es gratis"
+        body: "No lo compromete a nada, y la respuesta es suya, sin importar quién haga el trabajo."
+      - title: "Si el techo está bien, se lo decimos"
+        body: "No reemplazamos un techo al que le quedan años de vida."
+      - title: "Todo por escrito primero"
+        body: "El alcance, el material, el precio y cómo se paga, antes de empezar cualquier trabajo."
+      - title: "Su reclamo sigue siendo suyo"
+        body: "Somos un contratista de techos, no un ajustador público. Documentamos el daño; su aseguradora decide."
+      - title: "Sin sorpresas con el financiamiento"
+        body: "Nunca pedimos datos de crédito en este sitio web. Cualquier solicitud se hace en el portal seguro del prestamista."
+      - title: "Solo casas"
+        body: "{facts.houses}"
+
+  - id: credentials
+    kind: licence-band
+    headline: "Con licencia, con seguro y por escrito."
+    items:
+      - title: "{facts.licence_kind}"
+        body: "{facts.licence}"
+      - title: "{facts.insured}"
+        body: "[aseguradora y cobertura por confirmar por Caymar]"
+      - title: "{facts.warranty_title}"
+        body: "{facts.warranty_wording}"
+      - title: "Solo casas"
+        body: "{facts.houses}"
+
+  - id: request
+    kind: form-split
+    headline: "Conózcanos en su techo."
+    lede: "La inspección gratis es la forma más fácil de ver cómo trabajamos. Solo necesitamos su nombre y su teléfono."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Acordamos una hora para la inspección gratis cuando usted esté en casa."
+      - "Usted recibe una respuesta por escrito, y no se agenda nada hasta que usted lo diga."
+    cta: inspection

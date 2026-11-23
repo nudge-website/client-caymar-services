@@ -49,6 +49,19 @@ footer:
     button: "Get the Storm-Damage Checklist"
     note: "One page: what to photograph and who to call after a storm. Nothing else is sent until you ask."
     placeholder: true
+# The few words the bar, the footer and the layout print that are not a page's
+# (operator's change, 2026-11-23: an English to Spanish switch in the bar).
+# lang is <html lang>; switch_* is the bar's link to this page in the other
+# language, short on the bar, the full sentence for a screen reader.
+ui:
+  lang: "en-US"
+  skip: "Skip to the main content"
+  home_label: "{site.name}, home"
+  main_nav: "Main"
+  footer_nav: "Footer"
+  switch_short: "ES"
+  switch_label: "Ver esta página en español"
+  switch_lang: "es"
 voice:
   tone: "Calm, plain and specific. A neighbour who knows roofs, not a salesman after a storm."
   reading_level: "Grade 7 to 8"

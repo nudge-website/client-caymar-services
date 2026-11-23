@@ -1,0 +1,78 @@
+# Spanish translation of src/content/pages/privacy-policy.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Política de privacidad | Caymar Roofing"
+description: "Conozca cómo Caymar Inc. maneja la información enviada a través de CaymarServices.com."
+nav_key: privacy-policy
+sections:
+  - id: intro
+    kind: legal-head
+    headline: "Política de privacidad"
+    note: "Última actualización: septiembre de 2026"
+    body:
+      - "Este aviso explica cómo Caymar Inc. maneja la información enviada a través de CaymarServices.com, incluidas las solicitudes de presupuesto y las consultas de interés en financiamiento."
+
+  - id: information-you-submit
+    kind: legal
+    headline: "Información que usted envía"
+    body:
+      - "Según el formulario, podemos recopilar su nombre, número de teléfono, dirección de correo electrónico, ciudad de la propiedad, código postal, tipo de proyecto, detalles del proyecto, monto estimado del proyecto, idioma preferido, horario preferido para devolverle la llamada, su elección de consentimiento e información de campaña o de referencia."
+
+  - id: how-caymar-uses-the-information
+    kind: legal
+    headline: "Cómo usa Caymar la información"
+    body:
+      - "Caymar usa la información enviada para responder a solicitudes, comunicarse con posibles clientes, dirigir las consultas al equipo adecuado, entender las fuentes de mercadeo, programar el seguimiento y apoyar el servicio solicitado."
+
+  - id: financing-inquiries
+    kind: legal
+    headline: "Consultas sobre financiamiento"
+    body:
+      - "El formulario de financiamiento de este sitio web es solo una expresión de interés. Caymar no solicita números de Seguro Social, fechas de nacimiento, ingresos, información bancaria ni información de tarjetas de pago a través de ese formulario. Si el financiamiento es adecuado, más adelante se podrá completar una solicitud de crédito por separado a través del portal seguro de un prestamista. El financiamiento está sujeto a la aprobación de crédito."
+
+  - id: communications
+    kind: legal
+    headline: "Comunicaciones"
+    body:
+      - "Si usted da su consentimiento, Caymar puede comunicarse con usted sobre su solicitud por teléfono, mensaje de texto o correo electrónico. Pueden aplicarse tarifas de mensajes y datos. El consentimiento no es una condición de compra."
+
+  - id: website-and-campaign-information
+    kind: legal
+    headline: "Información del sitio web y de campañas"
+    body:
+      - "Caymar puede registrar información de la página de destino, de referencia, UTM, del identificador de clic de publicidad, del navegador, del dispositivo y de la dirección IP asociada con una solicitud enviada, con fines de seguridad, atribución y operación."
+
+  - id: cookies-analytics-and-advertising-technologies
+    kind: legal
+    headline: "Cookies, analítica y tecnologías de publicidad"
+    body:
+      - "Caymar puede usar cookies, píxeles y tecnologías relacionadas del navegador o del servidor para entender la actividad del sitio web, medir el rendimiento de la publicidad, atribuir los contactos enviados y mejorar el mercadeo. Estas herramientas pueden incluir servicios que ofrecen plataformas como Meta cuando esas integraciones están activadas. La información procesada para estos fines puede incluir la actividad en las páginas, los parámetros de campaña, los identificadores de clic de publicidad, la información del navegador o del dispositivo, la dirección IP y una cantidad limitada de información de contacto enviada con una solicitud, según lo permitan la ley aplicable y los requisitos de cada plataforma."
+
+  - id: data-retention-and-security
+    kind: legal
+    headline: "Conservación y seguridad de los datos"
+    body:
+      - "Caymar usa medidas administrativas y técnicas razonables destinadas a proteger la información enviada a través del sitio web. La información puede conservarse durante el tiempo que sea razonablemente necesario para responder a solicitudes, mantener registros del negocio, apoyar el seguimiento a los clientes, medir el mercadeo, cumplir obligaciones legales y proteger el sitio web y a sus usuarios."
+
+  - id: your-choices
+    kind: legal
+    headline: "Sus opciones"
+    body:
+      - "Usted puede decidir no enviar un formulario del sitio web. Si ya no desea recibir comunicaciones sobre una solicitud, puede comunicarse con Caymar usando la información de contacto que aparece abajo. Los controles del navegador también pueden permitirle limitar ciertas cookies o tecnologías similares."
+
+  - id: service-providers-and-lenders
+    kind: legal
+    headline: "Proveedores de servicios y prestamistas"
+    body:
+      - "Caymar puede usar proveedores de servicios para operar funciones del sitio web, de comunicaciones, de alojamiento, de correo electrónico, de analítica o de seguimiento a los clientes. Quienes soliciten financiamiento completan cualquier solicitud de crédito real por separado con el prestamista o la plataforma de préstamos correspondiente."
+
+  - id: terms-of-use
+    kind: legal
+    headline: "Términos de uso"
+    body:
+      - "El uso de este sitio web también está sujeto a nuestros Términos de uso."
+    link: { href: "/es/terms-of-use/", label: "Términos de uso" }
+
+  - id: contact
+    kind: legal
+    headline: "Contacto"
+    body:
+      - "Las preguntas sobre este aviso se pueden enviar a contact@caymarservices.com."

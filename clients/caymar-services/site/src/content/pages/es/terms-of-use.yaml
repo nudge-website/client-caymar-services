@@ -1,0 +1,78 @@
+# Spanish translation of src/content/pages/terms-of-use.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Términos de uso | Caymar Roofing"
+description: "Revise los términos que se aplican al usar CaymarServices.com."
+nav_key: terms-of-use
+sections:
+  - id: intro
+    kind: legal-head
+    headline: "Términos de uso"
+    note: "Última actualización: septiembre de 2026"
+    body:
+      - "Estos Términos de uso rigen su acceso a CaymarServices.com y su uso. Al usar este sitio web, usted acepta usarlo de forma legal y de acuerdo con estos términos."
+
+  - id: website-information
+    kind: legal
+    headline: "Información del sitio web"
+    body:
+      - "Caymar ofrece información sobre sus servicios de techos, construcción, remodelación, energía solar, apoyo a negocios y servicios relacionados, con fines informativos generales y para consultas de clientes. El contenido del sitio web puede actualizarse, corregirse o cambiarse sin previo aviso."
+
+  - id: estimates-and-project-requests
+    kind: legal
+    headline: "Presupuestos y solicitudes de proyectos"
+    body:
+      - "Enviar un formulario del sitio web no crea un contrato, no garantiza la disponibilidad del servicio, no garantiza una fecha de inspección ni establece un precio final del proyecto. Cualquier alcance, precio, calendario, garantía u otro término del proyecto se determina por separado mediante la propuesta o el acuerdo correspondiente de Caymar."
+
+  - id: storm-damage-and-insurance
+    kind: legal
+    headline: "Daños por tormenta y seguros"
+    body:
+      - "La información de este sitio web sobre daños por tormenta, inspecciones o necesidades de proyectos relacionadas con seguros es solo información general y no constituye asesoría legal, de seguros ni de ajuste de reclamos. La cobertura del seguro, las decisiones sobre reclamos y los términos de la póliza los determinan la aseguradora y la póliza correspondientes."
+
+  - id: financing
+    kind: legal
+    headline: "Financiamiento"
+    body:
+      - "La información sobre financiamiento de este sitio web es solo para fines de consulta. La disponibilidad, las tasas, los términos y la aprobación los determina el prestamista correspondiente. El financiamiento está sujeto a la aprobación de crédito. No envíe números de Seguro Social, fechas de nacimiento, información bancaria, información de tarjetas ni otros datos delicados de solicitudes de crédito a través de los formularios del sitio web de Caymar."
+
+  - id: acceptable-use
+    kind: legal
+    headline: "Uso aceptable"
+    body:
+      - "Usted no puede hacer mal uso de este sitio web, intentar acceder sin autorización, interferir con su funcionamiento, enviar información fraudulenta, transmitir código malicioso ni usar el sitio web de una manera que viole la ley aplicable o los derechos de otras personas."
+
+  - id: third-party-services-and-links
+    kind: legal
+    headline: "Servicios y enlaces de terceros"
+    body:
+      - "El sitio web puede incluir enlaces a servicios de terceros o usarlos, incluidas plataformas de comunicaciones, analítica, publicidad, redes sociales o préstamos. Esos terceros operan bajo sus propios términos y prácticas de privacidad."
+
+  - id: intellectual-property
+    kind: legal
+    headline: "Propiedad intelectual"
+    body:
+      - "El contenido, la marca, los gráficos y las imágenes de proyectos del sitio web están protegidos por las leyes de propiedad intelectual aplicables y no se pueden copiar, volver a publicar ni reutilizar con fines comerciales sin autorización, salvo en la medida en que lo permita la ley."
+
+  - id: no-warranty
+    kind: legal
+    headline: "Sin garantía"
+    body:
+      - "Caymar hace esfuerzos razonables para mantener el sitio web disponible y correcto, pero el sitio web se ofrece según su disponibilidad. Caymar no garantiza que el sitio web funcione sin interrupciones, sin errores ni libre de todo problema técnico."
+
+  - id: changes-to-these-terms
+    kind: legal
+    headline: "Cambios a estos términos"
+    body:
+      - "Caymar puede actualizar estos Términos de uso de vez en cuando. La versión actualizada se publicará en esta página con una nueva fecha de actualización."
+
+  - id: privacy
+    kind: legal
+    headline: "Privacidad"
+    body:
+      - "Revise nuestra Política de privacidad para obtener información sobre cómo Caymar maneja la información enviada a través del sitio web."
+    link: { href: "/es/privacy-policy/", label: "Política de privacidad" }
+
+  - id: contact
+    kind: legal
+    headline: "Contacto"
+    body:
+      - "Las preguntas sobre estos términos se pueden enviar a contact@caymarservices.com."

@@ -1,0 +1,68 @@
+# Spanish translation of src/content/pages/osceola-county.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Techos en el condado de Osceola, FL | Caymar Roofing"
+description: "Reemplazo, reparación, inspecciones gratis y daños por tormenta para casas en el condado de Osceola, Florida, con un contratista con licencia y seguro."
+nav_key: service-areas
+sections:
+  - id: head
+    kind: split-head
+    headline: "Techos para casas del condado de Osceola, antes y después de la tormenta."
+    lede: "Reemplazo, reparación e inspecciones gratis en el condado de Osceola, con el daño documentado para su reclamo."
+    cta: inspection
+    note: "{facts.licence}"
+    items:
+      - title: "Un techo que Caymar terminó en el condado de Osceola, en foto"
+        placeholder: true
+
+  - id: towns
+    kind: ruled-index
+    headline: "Dónde trabajamos en el condado de Osceola."
+    lede: "[los pueblos y vecindarios donde Caymar trabaja más, pendientes, los enviará Caymar]"
+    placeholder: true
+
+  - id: jobs
+    kind: layered-frames
+    headline: "Techos que hemos terminado en el condado de Osceola."
+    lede: "Cada uno fotografiado en la obra, con el pueblo donde está."
+    placeholder: true
+    items:
+      - title: "Un techo terminado en el condado de Osceola, con su pueblo"
+        placeholder: true
+      - title: "Otro trabajo en el condado de Osceola, recién terminado"
+        placeholder: true
+
+  - id: services
+    kind: ruled-index
+    headline: "Lo que hacemos para las casas del condado de Osceola."
+    label: "Qué define el precio"
+    items:
+      - title: "Reemplazo de techo"
+        body: "Desde quitar el techo viejo hasta la inspección final del condado, con una {facts.warranty}."
+        label: "El tamaño y la inclinación del techo, y el material que usted elija."
+        href: "/es/roofing/roof-replacement/"
+        icon: "house-line"
+      - title: "Reparación de techo"
+        body: "Encontramos por dónde entra el agua, y reparamos eso y nada más."
+        label: "El tamaño del área dañada y el material del techo."
+        href: "/es/roofing/roof-repair/"
+        icon: "drop"
+      - title: "Inspecciones de techo"
+        body: "Gratis, con fotos y una respuesta por escrito que usted conserva."
+        label: "Nada. La inspección es gratis."
+        href: "/es/roofing/roof-inspections/"
+        icon: "magnifying-glass"
+      - title: "Daños por tormenta"
+        body: "Documentamos el daño para su reclamo al seguro antes de tocar nada."
+        label: "Cuánto del techo fue afectado, y lo que cubre su póliza."
+        href: "/es/roofing/storm-damage/"
+        icon: "cloud-lightning"
+
+  - id: request
+    kind: form-split
+    headline: "Pida una inspección gratis en el condado de Osceola."
+    lede: "Solo necesitamos su nombre y su teléfono. Su ciudad y código postal nos ayudan a planear la visita."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Acordamos una hora para la inspección gratis cuando usted esté en casa."
+      - "Usted recibe una respuesta por escrito, y no se agenda nada hasta que usted lo diga."
+    cta: inspection

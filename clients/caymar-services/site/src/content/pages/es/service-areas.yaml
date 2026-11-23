@@ -1,0 +1,61 @@
+# Spanish translation of src/content/pages/service-areas.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Áreas de servicio en Florida Central | Caymar Roofing"
+description: "Caymar Roofing trabaja en casas de los condados de Orange, Seminole, Osceola, Volusia, Lake, Polk y Flagler. Busque su condado y pida inspección gratis."
+nav_key: service-areas
+sections:
+  - id: head
+    kind: type-head
+    headline: "Siete condados de Florida Central, una oficina en Sanford."
+    lede: "Reemplazamos y reparamos techos de casas en los condados de {facts.counties}."
+    cta: inspection
+
+  - id: counties
+    kind: county-split
+    headline: "Busque su condado."
+    lede: "Cada página de condado muestra los pueblos donde trabajamos y los techos que hemos terminado allí."
+    items:
+      - title: "Condado de Orange"
+        href: "/es/service-areas/orange-county/"
+        body: "[pueblos pendientes, los enviará Caymar]"
+      - title: "Condado de Seminole"
+        href: "/es/service-areas/seminole-county/"
+        body: "Aquí está nuestra oficina de Sanford. [pueblos pendientes, los enviará Caymar]"
+      - title: "Condado de Osceola"
+        href: "/es/service-areas/osceola-county/"
+        body: "[pueblos pendientes, los enviará Caymar]"
+      - title: "Condado de Volusia"
+        href: "/es/service-areas/volusia-county/"
+        body: "[pueblos pendientes, los enviará Caymar]"
+      - title: "Condado de Lake"
+        href: "/es/service-areas/lake-county/"
+        body: "[pueblos pendientes, los enviará Caymar]"
+      - title: "Condado de Polk"
+        href: "/es/service-areas/polk-county/"
+        body: "[pueblos pendientes, los enviará Caymar]"
+      - title: "Condado de Flagler"
+        href: "/es/service-areas/flagler-county/"
+        body: "[pueblos pendientes, los enviará Caymar]"
+
+  - id: office
+    kind: fact-table
+    headline: "Para quién trabajamos."
+    items:
+      - title: "Nuestra oficina"
+        body: "{site.address}"
+      - title: "Teléfono"
+        body: "{site.phone}"
+      - title: "Solo casas"
+        body: "{facts.houses}"
+      - title: "Licencia"
+        body: "{facts.licence}"
+
+  - id: request
+    kind: form-split
+    headline: "Díganos dónde está el techo."
+    lede: "Solo necesitamos su nombre y su teléfono. Su ciudad y código postal nos dicen qué equipo enviar."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Acordamos una hora para la inspección gratis cuando usted esté en casa."
+      - "Usted recibe una respuesta por escrito, y no se agenda nada hasta que usted lo diga."
+    cta: inspection

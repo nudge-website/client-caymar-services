@@ -1,0 +1,6 @@
+# Spanish translation of src/content/items/field-03-phone.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 3
+name: "Teléfono"
+detail: "El número al que debemos devolverle la llamada."
+facts: { field: "phone", type: "tel", required: "yes", autocomplete: "tel", width: "half" }

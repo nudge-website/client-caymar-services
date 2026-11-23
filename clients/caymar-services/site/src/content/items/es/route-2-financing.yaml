@@ -1,0 +1,11 @@
+# Spanish translation of src/content/items/route-2-financing.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: route
+order: 2
+name: "Financiamiento"
+detail: "Pague a plazos con Smart Home PRO, sujeto a aprobación de crédito."
+blurb: "Para un techo que está al final de su vida útil y una cuenta que prefiere no pagar de una vez. Díganos en el formulario y el centro de llamadas se encarga del resto."
+facts:
+  step1: "Inspeccionamos el techo gratis y le damos una propuesta y un precio por escrito."
+  step2: "Caymar le llama para explicarle el paso del financiamiento. Esto no es una solicitud de crédito."
+  step3: "Si le conviene, usted presenta la solicitud en el portal seguro del prestamista. Empezamos cuando lo aprueben."
+  fine: "El financiamiento es con Smart Home PRO y está sujeto a aprobación de crédito. Nunca le pedimos datos de crédito en este sitio web."

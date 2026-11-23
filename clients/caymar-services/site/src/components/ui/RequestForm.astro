@@ -24,6 +24,7 @@
  */
 import { getCollection, getEntry } from "astro:content";
 import { fact } from "../../lib/content";
+import { langOf, idFor, inLang } from "../../lib/i18n";
 
 interface Props {
   button: string;
@@ -32,9 +33,12 @@ interface Props {
 }
 
 const { button, id = "request-form", payment } = Astro.props;
-const site = (await getEntry("site", "site"))!.data;
+const lang = langOf(Astro.url);
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
 const t = (x: string | undefined) => fact(site, x);
-const fields = (await getCollection("items", (i) => i.data.kind === "field"))
+// A Spanish field shows Spanish options and sends facts.values, the English
+// options in the same order, so the lead record reads as it always has.
+const fields = (await getCollection("items", (i) => i.data.kind === "field" && inLang(i.id, lang)))
   .map((i) => i.data)
   .sort((a, b) => a.order - b.order);
 const hidden = [
@@ -83,11 +87,14 @@ const hidden = [
             {f.facts.type === "select" ? (
               <select id={fid} name={name} required={req} aria-describedby={described}>
                 <option value="" />
-                {f.facts.options.split("|").map((o) => (
-                  <option value={o} selected={name === "payment_interest" && o === payment}>
-                    {o}
-                  </option>
-                ))}
+                {f.facts.options.split("|").map((o, k) => {
+                  const v = (f.facts.values ?? f.facts.options).split("|")[k] ?? o;
+                  return (
+                    <option value={v} selected={name === "payment_interest" && v === payment}>
+                      {o}
+                    </option>
+                  );
+                })}
               </select>
             ) : f.facts.type === "textarea" ? (
               <textarea id={fid} name={name} rows="4" aria-describedby={described} />

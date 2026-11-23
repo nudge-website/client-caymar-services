@@ -1,0 +1,6 @@
+# Spanish translation of src/content/items/field-04-email.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 4
+name: "Correo electrónico"
+detail: "Para enviarle la respuesta por escrito después de la inspección."
+facts: { field: "email", type: "email", autocomplete: "email", width: "half" }

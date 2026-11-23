@@ -28,8 +28,11 @@ import StormQuestions from "../components/sections/storm-damage-questions.astro"
 import StormChecklist from "../components/sections/storm-damage-checklist.astro";
 import StormRequest from "../components/sections/storm-damage-request.astro";
 
-const site = (await getEntry("site", "site"))!.data;
-const page = (await getEntry("pages", "storm-damage"))!.data;
+// English or Spanish, from the address (src/lib/i18n.ts).
+const { langOf, idFor } = await import("../lib/i18n");
+const lang = langOf(Astro.url);
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
+const page = (await getEntry("pages", idFor(lang, "storm-damage")))!.data;
 const s = byId(page);
 const t = (x: string | undefined) => fact(site, x);
 ---

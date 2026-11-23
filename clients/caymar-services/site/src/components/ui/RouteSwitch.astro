@@ -24,6 +24,7 @@
 import { getCollection } from "astro:content";
 import { Icon } from "astro-icon/components";
 import { fact, type Site, type Section } from "../../lib/content";
+import { langOf, inLang } from "../../lib/i18n";
 
 interface Props {
   site: Site;
@@ -32,7 +33,7 @@ interface Props {
 
 const { site, s } = Astro.props;
 const t = (x: string | undefined) => fact(site, x);
-const routes = (await getCollection("items", (i) => i.data.kind === "route"))
+const routes = (await getCollection("items", (i) => i.data.kind === "route" && inLang(i.id, langOf(Astro.url))))
   .map((i) => i.data)
   .sort((a, b) => a.order - b.order);
 const icons = ["shield-check", "bank", "money"];

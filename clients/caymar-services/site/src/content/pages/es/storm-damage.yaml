@@ -1,0 +1,92 @@
+# Spanish translation of src/content/pages/storm-damage.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Inspección por daños de tormenta, Florida | Caymar Roofing"
+description: "¿Tormenta o granizo en su techo? Las primeras 48 horas, qué documentamos para su reclamo y una inspección gratis de un contratista con licencia."
+nav_key: storm-damage
+sections:
+  - id: head
+    kind: type-head
+    headline: "¿La tormenta dañó su techo? Empiece aquí."
+    lede: "Qué hacer en las primeras 48 horas, qué documentamos y cómo funciona un reclamo al seguro con nosotros."
+    cta: inspection
+
+  - id: first
+    kind: check-list
+    headline: "Las primeras 48 horas."
+    lede: "Antes de que alguien suba una escalera, estos pasos lo protegen a usted y facilitan su reclamo."
+    items:
+      - title: "No se suba al techo"
+        body: "Las tejas mojadas, las tejas sueltas y las zonas blandas ocultas lastiman a personas cada temporada de tormentas. Mire desde el suelo."
+        icon: "warning"
+      - title: "Tome fotos de lo que pueda ver"
+        body: "Tejas en el jardín, abolladuras en canaletas y ventilas, manchas en los techos interiores. Las fotos de su teléfono ya guardan la fecha y la hora."
+        icon: "camera"
+      - title: "Detenga el agua donde entra"
+        body: "Cubetas bajo las goteras, sus cosas fuera del paso y la electricidad apagada en cualquier cuarto donde el agua llegue a una lámpara o un enchufe."
+        icon: "drop"
+      - title: "Guarde cada recibo"
+        body: "Lonas, cubetas, una noche en un lugar seco. Los gastos de emergencia muchas veces son parte de un reclamo."
+        icon: "receipt"
+      - title: "Avise a su aseguradora"
+        body: "La mayoría de las pólizas piden avisar los daños pronto. Nuestra inspección gratis le da algo con qué reportarlos."
+        icon: "phone"
+
+  - id: documents
+    kind: split-standin
+    headline: "Lo que documentamos para usted."
+    lede: "Cada inspección por tormenta termina con un registro por escrito que usted conserva, sin importar quién haga el trabajo. [contenido por confirmar con Caymar]"
+    list:
+      - "Fotos de cada lado del techo, desde el suelo y desde el techo"
+      - "Tejas asfálticas que faltan, levantadas o dobladas, o tejas rotas, marcadas donde están"
+      - "Marcas de granizo y de impacto en el techo, ventilas, canaletas y tapajuntas"
+      - "Agua adentro: manchas en el techo interior y madera mojada en el ático donde podemos llegar"
+      - "La fecha de la inspección y la tormenta que la causó"
+    items:
+      - title: "Daños por tormenta, fotografiados en una inspección de Caymar"
+        placeholder: true
+
+  - id: claim
+    kind: path-band
+    headline: "Cómo funciona un reclamo con nosotros."
+    items:
+      - title: "Inspeccionamos"
+        body: "Gratis, y por lo general antes de que llegue su ajustador, para que usted sepa qué señalar."
+      - title: "Usted presenta el reclamo"
+        body: "Ante su aseguradora, con nuestras fotos y hallazgos por escrito."
+      - title: "Su aseguradora decide"
+        body: "Qué se cubre y qué paga usted: su deducible, nada más a menos que agregue trabajo."
+      - title: "Hacemos el trabajo cubierto"
+        body: "Según lo que aprobó la aseguradora, con nuestra {facts.warranty}."
+    fine: "Caymar es un contratista de techos, no un ajustador público. Su aseguradora y su póliza deciden el reclamo."
+
+  - id: questions
+    kind: accordion
+    headline: "Preguntas después de una tormenta."
+    items:
+      - title: "¿De verdad la inspección es gratis?"
+        body: "Sí. No cuesta nada y no le compromete a nada. Si el techo está bien, se lo decimos."
+      - title: "¿Y si el daño no vale la pena para un reclamo?"
+        body: "También se lo decimos, y le damos el precio de la reparación para que usted decida si la paga por su cuenta."
+      - title: "¿Trabajan en casas móviles?"
+        body: "No. Caymar Roofing trabaja solo en casas."
+      - title: "¿Qué áreas cubren?"
+        body: "Los condados de {facts.counties}, desde nuestra oficina en Sanford."
+      - title: "¿Puedo pagar a plazos?"
+        body: "Hay financiamiento con {facts.lender}, sujeto a aprobación de crédito. Elija Financiamiento en el formulario y lo hablamos. Esta no es una solicitud de crédito."
+
+  - id: checklist
+    kind: signup-band
+    headline: "¿Todavía no quiere agendar?"
+    lede: "Una lista de una página de qué fotografiar y a quién llamar después de una tormenta. Solo su correo electrónico."
+    cta: checklist
+    placeholder: true
+
+  - id: request
+    kind: form-split
+    headline: "Pida la inspección gratis por tormenta."
+    lede: "Solo necesitamos su nombre y teléfono. Si puede, cuéntenos qué hizo la tormenta."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Inspeccionamos el techo y tomamos fotos de los daños."
+      - "Usted recibe los hallazgos por escrito para su reclamo, decida lo que decida."
+    cta: inspection

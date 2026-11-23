@@ -88,7 +88,8 @@ const section = (image: ImageFunction) =>
   });
 
 const site = defineCollection({
-  loader: glob({ pattern: "site.yaml", base: "./src/content/site" }),
+  // site.yaml (English) and es/site.yaml (Spanish, src/lib/i18n.ts).
+  loader: glob({ pattern: "{site.yaml,es/site.yaml}", base: "./src/content/site" }),
   schema: z.object({
     name: z.string(),
     place: z.string().optional(),
@@ -116,6 +117,8 @@ const site = defineCollection({
           .optional(),
       })
       .default({}),
+    // The bar, footer and layout's own few words, and the language switch.
+    ui: z.record(z.string()).default({}),
     voice: z
       .object({ tone: z.string().optional(), reading_level: z.string().optional() })
       .default({}),

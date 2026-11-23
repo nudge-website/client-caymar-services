@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-13-language.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 13
+name: "Idioma preferido"
+facts: { field: "preferred_language", type: "select", width: "half", options: "Inglés|Español", values: "English|Spanish" }

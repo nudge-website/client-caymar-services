@@ -1,0 +1,80 @@
+# Spanish translation of src/content/pages/roof-inspections.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Inspección de techo gratis, Florida Central | Caymar Roofing"
+description: "Inspección de techo gratis de un contratista de Florida con licencia y seguro: qué revisamos, cuánto tarda y la respuesta por escrito que usted conserva."
+nav_key: roof-inspections
+sections:
+  - id: head
+    kind: split-head
+    headline: "Una inspección de techo gratis y una respuesta clara."
+    lede: "Revisamos todo el techo, tomamos fotos de lo que vemos y le decimos por escrito lo que necesita."
+    cta: inspection
+    image:
+      src: "../../../assets/001.webp"
+      alt: "Vista aérea de un techo de metal blanco con paneles solares en una casa de dos pisos, como se ve un techo en una inspección"
+
+  - id: checked
+    kind: bento
+    headline: "Lo que revisamos."
+    items:
+      - title: "La cubierta del techo"
+        body: "Tejas asfálticas, tejas o metal: desgaste, grietas, bordes levantados, pérdida de gránulos y sujetadores."
+        icon: "house-line"
+      - title: "Tapajuntas y aberturas"
+        body: "Donde el techo se une con paredes, chimeneas, ventilas y tragaluces. Ahí empiezan la mayoría de las goteras."
+        icon: "wrench"
+      - title: "Daños por tormenta y granizo"
+        body: "Marcas de impacto, tejas dobladas y daños por escombros, con fotos para un reclamo si lo hay."
+        icon: "cloud-lightning"
+      - title: "Base del techo y zonas blandas"
+        body: "Partes que ceden al pisar, líneas hundidas y madera mojada vista desde el ático donde podemos llegar."
+        icon: "stack"
+      - title: "Canaletas y desagüe"
+        body: "A dónde va el agua cuando sale del techo, y si vuelve a entrar."
+        icon: "drop"
+      - title: "Señales de agua adentro"
+        body: "Manchas en el techo interior, humedad en el ático y luz del día donde no debería haberla."
+        icon: "magnifying-glass"
+
+  - id: terms
+    kind: fact-table
+    headline: "Gratis, y sin nada que firmar."
+    items:
+      - title: "Lo que cuesta"
+        body: "Nada."
+      - title: "A qué le compromete"
+        body: "A nada. La respuesta es suya, sin importar quién haga el trabajo."
+      - title: "Cuánto tiempo estamos ahí"
+        body: "[tiempo en el lugar, por confirmar con Caymar]"
+      - title: "Si usted necesita estar en casa"
+        body: "[por confirmar con Caymar]"
+      - title: "Quién va"
+        body: "[nombre y foto del inspector, por enviar]"
+
+  - id: receive
+    kind: split-standin
+    headline: "Lo que recibe después."
+    list:
+      - "Fotos de lo que encontramos, lo bueno y lo malo"
+      - "Una respuesta por escrito: reparar, reemplazar o dejarlo como está"
+      - "Si hace falta trabajo, una propuesta por escrito con el precio"
+      - "Si es daño por tormenta, los hallazgos para su reclamo al seguro"
+      - "Cómo se puede pagar: reclamo, financiamiento con {facts.lender} o en efectivo"
+    items:
+      - title: "Un informe de inspección de Caymar, en fotos"
+        placeholder: true
+
+  - id: honest
+    kind: statement
+    headline: "Si el techo está bien, se lo decimos."
+    lede: "Un techo con años de vida no necesita reemplazo solo porque pasó una tormenta. Usted lo oirá primero de nosotros."
+
+  - id: request
+    kind: form-split
+    headline: "Pida su inspección gratis."
+    lede: "Solo necesitamos su nombre y teléfono. Lo demás nos ayuda a llegar preparados."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Acordamos una hora para la inspección."
+      - "Usted recibe una respuesta por escrito, y no se agenda nada hasta que usted lo diga."
+    cta: inspection

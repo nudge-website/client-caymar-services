@@ -1,0 +1,11 @@
+# Spanish translation of src/content/items/route-1-insurance.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: route
+order: 1
+name: "Reclamo al seguro"
+detail: "Su aseguradora paga lo que cubre la póliza, menos su deducible."
+blurb: "Para daños por tormenta y granizo. Inspeccionamos el techo y fotografiamos lo que hizo la tormenta, para que el reclamo empiece con pruebas y no con suposiciones."
+facts:
+  step1: "Inspeccionamos el techo gratis y fotografiamos el daño, sección por sección."
+  step2: "Usted presenta el reclamo a su aseguradora, con nuestras fotografías y nuestro informe por escrito."
+  step3: "Su aseguradora decide qué está cubierto. Hacemos ese trabajo y nada que usted no haya aceptado."
+  fine: "Caymar es un contratista de techos, no un ajustador público. Su aseguradora y su póliza deciden el reclamo."

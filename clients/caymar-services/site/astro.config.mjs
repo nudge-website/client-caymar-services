@@ -5,6 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 import vercel from "@astrojs/vercel";
 import icon from "astro-icon";
 import { INDEXED } from "./src/lib/routes.mjs";
+import { readdirSync } from "node:fs";
 
 // The shared base for every client site. Copied in by
 // `python3 scripts/sample.py scaffold <slug>`, then the sample adds
@@ -34,6 +35,10 @@ import { INDEXED } from "./src/lib/routes.mjs";
 // only address a visitor or a crawler ever reaches is the one already indexed.
 // Every internal link points at the indexed path. The map is src/lib/routes.mjs.
 const FLAT = new Set(Object.keys(INDEXED).map((p) => `/${p}/`));
+// Every page file, for the Spanish routes below.
+const PAGES = readdirSync(new URL("./src/pages/", import.meta.url))
+  .filter((f) => f.endsWith(".astro"))
+  .map((f) => f.replace(/\.astro$/, ""));
 
 function indexedPaths() {
   return {
@@ -42,6 +47,13 @@ function indexedPaths() {
       "astro:config:setup": ({ injectRoute }) => {
         for (const [page, path] of Object.entries(INDEXED)) {
           injectRoute({ pattern: path.replace(/\/$/, ""), entrypoint: `./src/pages/${page}.astro` });
+        }
+        // Spanish (operator's change, 2026-11-23, src/lib/i18n.ts): every
+        // page again under /es/, at its indexed path, from the same page file.
+        // The page reads the language from the address.
+        for (const page of PAGES) {
+          const path = INDEXED[page] ?? (page === "index" ? "/" : `/${page}/`);
+          injectRoute({ pattern: `/es${path}`.replace(/\/$/, ""), entrypoint: `./src/pages/${page}.astro` });
         }
       },
       // The flat copy of each page (/roof-replacement/) is a by-product of the

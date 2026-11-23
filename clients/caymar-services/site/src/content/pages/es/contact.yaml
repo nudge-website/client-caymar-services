@@ -1,0 +1,42 @@
+# Spanish translation of src/content/pages/contact.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Contacto | Caymar Roofing, inspección gratis en Sanford, FL"
+description: "Pida una inspección gratis o llame a Caymar Roofing al 407-272-9966. Oficina en 1290 Tropic Park Dr, Sanford, en siete condados de Florida Central."
+nav_key: contact
+sections:
+  - id: request
+    kind: form-split
+    headline: "Reciba una inspección de techo gratis."
+    lede: "Solo necesitamos su nombre y su teléfono. Todo lo demás nos ayuda a llegar preparados."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Acordamos una hora para la inspección gratis cuando usted esté en casa."
+      - "Usted recibe una respuesta por escrito, y no se agenda nada hasta que usted lo diga."
+    cta: inspection
+
+  - id: reach
+    kind: county-split
+    headline: "O comuníquese directamente."
+    items:
+      - title: "Teléfono"
+        body: "{site.phone}"
+        href: "tel:+14072729966"
+      - title: "Correo electrónico"
+        body: "{site.email}"
+        href: "mailto:contact@caymarservices.com"
+      - title: "Oficina"
+        body: "{site.address}"
+    note: "Trabajamos en techos de casas en {facts.counties} condados. {facts.houses}"
+
+  - id: next
+    kind: rhythm-timeline
+    headline: "Qué pasa después de enviarlo."
+    items:
+      - title: "Su solicitud llega a nuestro centro de llamadas"
+        body: "Llega a Caymar Solution Services, nuestro propio centro de llamadas, con todo lo que nos dijo."
+      - title: "Le devolvemos la llamada"
+        body: "A la hora que usted eligió, en el idioma que prefiera. {facts.callback}"
+      - title: "Inspeccionamos, gratis"
+        body: "En el techo y en el ático donde podamos llegar, con fotos."
+      - title: "Usted lo recibe por escrito"
+        body: "Qué necesita el techo, cuánto cuesta y cómo se paga. Luego usted decide."

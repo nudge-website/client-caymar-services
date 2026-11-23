@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-15-referral.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 15
+name: "¿Cómo supo de nosotros?"
+facts: { field: "referral_source", type: "select", width: "half", options: "Facebook o Instagram|Google|Un vecino, amigo o familiar|Otro", values: "Facebook or Instagram|Google|A neighbour, friend or family|Other" }

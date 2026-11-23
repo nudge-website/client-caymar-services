@@ -1,0 +1,72 @@
+# Spanish translation of src/content/site/site.yaml, 2026-11-23 (operator's change). Same keys as the English.
+name: "Caymar Roofing"
+place: "Centro de Florida"
+tagline: "Reemplazo y reparación de techos en siete condados del Centro de Florida."
+phone: "407-272-9966"
+phone_href: "tel:+14072729966"
+email: "contact@caymarservices.com"
+address: "1290 Tropic Park Dr, Sanford, FL 32773"
+hours: []
+actions:
+  - { key: inspection, label: "Inspección de techo gratis", target: "#request", intent: "pedir una inspección o un presupuesto", primary: true }
+  - { key: call, label: "Llamar a Caymar Roofing", target: "tel:+14072729966", intent: "hablar con alguien ahora" }
+  - { key: checklist, label: "Reciba la lista de daños por tormenta", target: "#checklist", intent: "seguir en contacto antes de estar listo" }
+nav:
+  - { href: "/es/roofing/", label: "Techos", key: "roofing" }
+  - { href: "/es/roofing/storm-damage/", label: "Daños por tormenta", key: "storm-damage" }
+  - { href: "/es/financing/", label: "Financiamiento", key: "financing" }
+  - { href: "/es/service-areas/", label: "Áreas de servicio", key: "service-areas" }
+  - { href: "/es/about/", label: "Nosotros", key: "about" }
+footer:
+  line: "Reemplazo, reparación e inspección de techos y daños por tormenta para casas habitadas por sus dueños en los condados de Orange, Seminole, Osceola, Volusia, Lake, Polk y Flagler."
+  pages:
+    - { href: "/es/", label: "Inicio", key: "home" }
+    - { href: "/es/roofing/", label: "Techos", key: "roofing" }
+    - { href: "/es/roofing/roof-replacement/", label: "Reemplazo de techo", key: "roof-replacement" }
+    - { href: "/es/roofing/roof-repair/", label: "Reparación de techo", key: "roof-repair" }
+    - { href: "/es/roofing/roof-inspections/", label: "Inspecciones de techo gratis", key: "roof-inspections" }
+    - { href: "/es/roofing/storm-damage/", label: "Daños por tormenta", key: "storm-damage" }
+    - { href: "/es/service-areas/", label: "Áreas de servicio", key: "service-areas" }
+    - { href: "/es/financing/", label: "Financiamiento", key: "financing" }
+    - { href: "/es/about/", label: "Nosotros", key: "about" }
+    - { href: "/es/contact/", label: "Contacto", key: "contact" }
+    - { href: "/es/privacy-policy/", label: "Política de privacidad", key: "privacy-policy" }
+    - { href: "/es/terms-of-use/", label: "Términos de uso", key: "terms-of-use" }
+  fine: "Caymar Roofing es una división de Caymar Inc."
+  signup:
+    heading: "¿Todavía no está listo para agendar?"
+    label: "Su correo electrónico"
+    button: "Reciba la lista de daños por tormenta"
+    note: "Una página: qué fotografiar y a quién llamar después de una tormenta. No le enviamos nada más hasta que usted lo pida."
+    placeholder: true
+ui:
+  lang: "es-US"
+  skip: "Saltar al contenido principal"
+  home_label: "{site.name}, inicio"
+  main_nav: "Principal"
+  footer_nav: "Pie de página"
+  switch_short: "EN"
+  switch_label: "View this page in English"
+  switch_lang: "en"
+voice:
+  tone: "Tranquilo, claro y específico. Un vecino que sabe de techos, no un vendedor después de una tormenta."
+  reading_level: "Grado 7 a 8"
+facts:
+  licence: "Licencia de Florida CGC1533497"
+  licence_kind: "Contratista general certificado de Florida"
+  ccc: "[número de licencia de techado de Florida por confirmar]"
+  insured: "Totalmente asegurados"
+  warranty: "garantía de mano de obra de 1 año"
+  # The same, capitalised, where it opens a title or a sentence.
+  warranty_title: "Garantía de mano de obra de 1 año"
+  warranty_wording: "[texto final de la garantía por confirmar con Caymar]"
+  houses: "Solo casas habitadas por sus dueños. No trabajamos techos de casas móviles."
+  counties: "Orange, Seminole, Osceola, Volusia, Lake, Polk y Flagler"
+  lender: "Smart Home PRO"
+  callback: "[hora de devolución de llamada por confirmar por escrito]"
+  form_note: "Los campos marcados como obligatorios deben llenarse. Por favor no escriba números de Seguro Social, fechas de nacimiento, ingresos ni datos bancarios o de tarjetas."
+  consent: "Acepto que Caymar me contacte sobre esta solicitud por teléfono, mensaje de texto o correo electrónico. Pueden aplicarse cargos por mensajes y datos. El consentimiento no es una condición de compra. Vea la política de privacidad."
+  form_sent: "Gracias. Su solicitud está con Caymar Solution Services, nuestro centro de llamadas, y le devolverán la llamada [hora de devolución de llamada por confirmar por escrito]."
+  form_error: "Algo salió mal al enviar esto. Por favor llame al 407-272-9966 y lo tomamos por teléfono."
+  required: "Obligatorio"
+  stand_in: "En lugar de una fotografía de Caymar. No se muestra en el sitio publicado."

@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-02-last-name.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 2
+name: "Apellido"
+facts: { field: "last_name", type: "text", autocomplete: "family-name", width: "half" }

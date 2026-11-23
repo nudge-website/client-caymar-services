@@ -1,0 +1,132 @@
+# Spanish translation of src/content/pages/home.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Caymar Roofing: techos en Florida Central, inspección gratis"
+description: "Reemplazo, reparación y daños por tormenta en siete condados de Florida Central. Una inspección gratis le dice qué necesita su techo y cómo se paga."
+nav_key: home
+sections:
+  - id: hero
+    kind: full-bleed-hero
+    headline: "Sepa qué necesita su techo, y quién lo paga."
+    lede: "Una inspección gratis de un contratista de Florida con licencia y seguro. Luego, una respuesta clara: reclamo al seguro, financiamiento o efectivo."
+    cta: inspection
+    image:
+      src: "../../../assets/005.webp"
+      alt: "Una casa terminada de estuco color canela con techo de tejas oscuras, detrás de altas palmas reales y una fuente blanca en el césped"
+
+  - id: jobs
+    kind: ruled-index
+    headline: "Empiece por lo que le pasa a su techo."
+    label: "Lo que define el precio"
+    items:
+      - title: "Acaba de pasar una tormenta"
+        body: "Tejas asfálticas que faltan o están levantadas, marcas de impacto, agua que entra. Lo documentamos para su reclamo antes de tocar nada."
+        label: "Qué parte del techo recibió el daño, y qué cubre su póliza."
+        href: "/es/roofing/storm-damage/"
+        icon: "cloud-lightning"
+      - title: "No sabe qué necesita"
+        body: "Una inspección gratis y una respuesta por escrito. Sin obligación de hacer el trabajo con nosotros."
+        label: "Nada. La inspección es gratis."
+        href: "/es/roofing/roof-inspections/"
+        icon: "magnifying-glass"
+      - title: "Tiene una gotera en un solo lugar"
+        body: "Una reparación, cuando una reparación es la respuesta honesta. Buscamos por dónde entra el agua antes de darle un precio."
+        label: "El tamaño del área dañada y el material del techo."
+        href: "/es/roofing/roof-repair/"
+        icon: "drop"
+      - title: "El techo está al final de su vida útil"
+        body: "Un reemplazo completo, desde quitar el techo viejo hasta la inspección final del condado, cubierto por nuestra {facts.warranty}."
+        label: "El tamaño y la inclinación del techo, y el material que usted elija."
+        href: "/es/roofing/roof-replacement/"
+        icon: "house-line"
+
+  - id: paid
+    kind: route-switch
+    headline: "Tres formas de pagar un techo."
+    lede: "La inspección gratis le dice cuál es la suya. Elija una para ver cómo funciona con nosotros."
+    label: "Cómo se paga"
+
+  - id: work
+    kind: layered-frames
+    headline: "Techos que hemos terminado."
+    lede: "Nuestro propio trabajo, fotografiado en la obra. Agregamos más con cada techo terminado."
+    images:
+      - src: "../../../assets/001.webp"
+        alt: "Vista aérea de una casa blanca de dos pisos con techo de metal de junta alzada, paneles solares y una piscina"
+        caption: "Techo de metal de junta alzada, [pueblo por confirmar]."
+    items:
+      - title: "Un techo de tejas asfálticas terminado, visto desde la calle"
+        placeholder: true
+      - title: "El equipo quitando un techo viejo"
+        placeholder: true
+
+  - id: credentials
+    kind: licence-band
+    headline: "Con licencia, con seguro y por escrito."
+    items:
+      - title: "{facts.licence_kind}"
+        body: "{facts.licence}"
+      - title: "{facts.insured}"
+        body: "[aseguradora y cobertura por confirmar por Caymar]"
+      - title: "{facts.warranty_title}"
+        body: "{facts.warranty_wording}"
+      - title: "Solo casas"
+        body: "{facts.houses}"
+
+  - id: process
+    kind: rhythm-timeline
+    headline: "Desde la primera llamada hasta la inspección final."
+    items:
+      - title: "Usted nos pide"
+        body: "Llene el formulario de abajo o llame al {site.phone}. Solo necesitamos su nombre y su teléfono."
+      - title: "Le devolvemos la llamada"
+        body: "Caymar Solution Services, nuestro centro de llamadas, agenda la inspección a una hora en que usted esté en casa. {facts.callback}"
+      - title: "Inspeccionamos, gratis"
+        body: "En el techo y en el ático donde podamos llegar, con fotos de lo que encontramos."
+      - title: "Usted lo recibe por escrito"
+        body: "Qué necesita el techo, cuánto cuesta y cómo se paga: reclamo al seguro, financiamiento o efectivo."
+      - title: "Hacemos el trabajo"
+        body: "En la fecha que usted elija. El trabajo termina con la inspección final del condado y su {facts.warranty}."
+
+  - id: areas
+    kind: county-split
+    headline: "Siete condados de Florida Central."
+    lede: "Desde nuestra oficina en Sanford, trabajamos en techos de casas en {facts.counties} condados."
+    items:
+      - title: "Condado de Orange"
+        href: "/es/service-areas/orange-county/"
+      - title: "Condado de Seminole"
+        href: "/es/service-areas/seminole-county/"
+      - title: "Condado de Osceola"
+        href: "/es/service-areas/osceola-county/"
+      - title: "Condado de Volusia"
+        href: "/es/service-areas/volusia-county/"
+      - title: "Condado de Lake"
+        href: "/es/service-areas/lake-county/"
+      - title: "Condado de Polk"
+        href: "/es/service-areas/polk-county/"
+      - title: "Condado de Flagler"
+        href: "/es/service-areas/flagler-county/"
+    label: "Nuestra oficina"
+    note: "Pueblos donde más trabajamos: [lista por recibir de Caymar]."
+
+  - id: checklist
+    kind: signup-band
+    headline: "¿Todavía no está listo para agendar?"
+    lede: "Una lista de una página con qué fotografiar y a quién llamar después de una tormenta. Solo su correo electrónico."
+    cta: checklist
+    placeholder: true
+
+  - id: request
+    kind: form-split
+    headline: "Cuéntenos sobre el techo."
+    lede: "Solo necesitamos su nombre y su teléfono. Todo lo demás nos ayuda a llegar preparados."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Acordamos una hora para la inspección gratis cuando usted esté en casa."
+      - "Usted recibe una respuesta por escrito, y no se agenda nada hasta que usted lo diga."
+    cta: inspection
+
+  - id: divisions
+    kind: one-line
+    body:
+      - "Caymar Roofing es parte de Caymar Inc., que también tiene Caymar Services para remodelación y construcción, Caymar Solar y Caymar Solution Services."

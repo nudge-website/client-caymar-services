@@ -25,8 +25,11 @@ import InspReceive from "../components/sections/roof-inspections-receive.astro";
 import InspHonest from "../components/sections/roof-inspections-honest.astro";
 import InspRequest from "../components/sections/roof-inspections-request.astro";
 
-const site = (await getEntry("site", "site"))!.data;
-const page = (await getEntry("pages", "roof-inspections"))!.data;
+// English or Spanish, from the address (src/lib/i18n.ts).
+const { langOf, idFor } = await import("../lib/i18n");
+const lang = langOf(Astro.url);
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
+const page = (await getEntry("pages", idFor(lang, "roof-inspections")))!.data;
 const s = byId(page);
 const t = (x: string | undefined) => fact(site, x);
 ---

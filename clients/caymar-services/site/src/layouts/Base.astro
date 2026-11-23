@@ -21,6 +21,7 @@ import Tracking from "../components/Tracking.astro";
 import { primaryAction } from "../lib/content";
 import { INDEXED } from "../lib/routes.mjs";
 import { getEntry } from "astro:content";
+import { langOf, idFor, toEn, toEs } from "../lib/i18n";
 
 interface Props {
   title: string;
@@ -36,15 +37,26 @@ const { title, description, page, nav } = Astro.props;
 // A page that lives at an indexed path (src/lib/routes.mjs) is also rendered
 // at its flat path; both print the indexed one, so the flat copy never
 // competes with it.
-const path = (INDEXED as Record<string, string>)[page] ?? Astro.url.pathname;
-const canonical = Astro.site ? new URL(path, Astro.site).href : path;
+// English and Spanish (2026-11-23, src/lib/i18n.ts): a Spanish page is the
+// English path under /es/, canonical to itself, and both name each other as
+// alternates so Google serves each reader their language.
+const lang = langOf(Astro.url);
+const enPath = (INDEXED as Record<string, string>)[page] ?? toEn(Astro.url.pathname);
+const path = lang === "es" ? toEs(enPath) : enPath;
+const abs = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
+const canonical = abs(path);
+const alternates = [
+  { hreflang: "en-US", href: abs(enPath) },
+  { hreflang: "es-US", href: abs(toEs(enPath)) },
+  { hreflang: "x-default", href: abs(enPath) },
+];
 
 // Structured data (verify, 2026-10-22): the old site carried the phone and
 // street address in a form Google reads, the website check listed it as a
 // "keep", and the build had dropped it (0 ld+json in dist). Every value is
 // printed from site.yaml; the address is split from its one field, in the
 // "street, city, ST zip" shape that field holds.
-const site = (await getEntry("site", "site"))!.data;
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
 const main = primaryAction(site);
 const [street, city, stateZip = ""] = site.address.split(",").map((x: string) => x.trim());
 const [region, postalCode] = stateZip.split(/\s+/);
@@ -64,20 +76,21 @@ const ld = {
     addressCountry: "US",
   },
   areaServed: site.facts.counties
-    .split(/,\s*|\s+and\s+/)
+    .split(/,\s*|\s+(?:and|y)\s+/)
     .filter(Boolean)
     .map((c: string) => ({ "@type": "AdministrativeArea", name: `${c} County, FL` })),
   ...(Astro.site ? { url: new URL("/", Astro.site).href } : {}),
 };
 ---
 
-<html lang="en-US">
+<html lang={site.ui.lang ?? "en-US"}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
     <meta name="theme-color" content="#0e0e0e" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -86,7 +99,7 @@ const ld = {
     <Tracking />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to the main content</a>
+    <a class="skip" href="#main">{site.ui.skip}</a>
     <SiteHeader page={nav ?? page} />
     <main id="main" tabindex="-1">
       <slot />

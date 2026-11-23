@@ -22,14 +22,21 @@
  */
 import { getEntry } from "astro:content";
 import { Icon } from "astro-icon/components";
-import { primaryAction, action } from "../../lib/content";
+import { primaryAction, action, fact } from "../../lib/content";
+import { langOf, idFor, toEs, otherPath } from "../../lib/i18n";
 
 interface Props {
   page: string;
 }
 
 const { page } = Astro.props;
-const site = (await getEntry("site", "site"))!.data;
+const lang = langOf(Astro.url);
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
+const t = (x: string | undefined) => fact(site, x);
+const home = lang === "es" ? toEs("/") : "/";
+// The language switch (2026-11-23): this page in the other language, "ES" on
+// an English page and "EN" on a Spanish one, the words from site.ui.
+const other = otherPath(Astro.url);
 const main = primaryAction(site);
 const call = action(site, "call");
 const tel = site.phone;
@@ -38,12 +45,12 @@ const [first, ...rest] = site.name.split(" ");
 
 <header class="bar">
   <div class="bar-inner">
-    <a class="mark" href="/" aria-label={`${site.name}, home`}>
+    <a class="mark" href={home} aria-label={t(site.ui.home_label)}>
       <span class="mark-a">{first}</span>
       <span class="mark-b">{rest.join(" ")}</span>
     </a>
 
-    <nav aria-label="Main">
+    <nav aria-label={site.ui.main_nav}>
       <ul>
         {
           site.nav.map((l) => (
@@ -58,6 +65,17 @@ const [first, ...rest] = site.name.split(" ");
     </nav>
 
     <div class="bar-actions">
+      <a
+        class="bar-lang"
+        href={other}
+        hreflang={site.ui.switch_lang}
+        lang={site.ui.switch_lang}
+        aria-label={site.ui.switch_label}
+        title={site.ui.switch_label}
+        data-lang-switch
+      >
+        {site.ui.switch_short}
+      </a>
       <a class="bar-tel" href={call.target} aria-label={call.label}>
         <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
         <span class="bar-tel-num">{tel}</span>
@@ -209,6 +227,32 @@ const [first, ...rest] = site.name.split(" ");
 
   .bar-tel-num {
     display: none;
+  }
+
+  /* The language switch: quiet beside the two orange buttons, a white
+     hairline box, the same 48px tap target. */
+  .bar-lang {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    min-height: 48px;
+    box-sizing: border-box;
+    border: 1px solid rgb(255 255 255 / 0.45);
+    color: #ffffff;
+    font-family: var(--font-head);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    transition:
+      border-color var(--dur-state) var(--ease-out),
+      color var(--dur-state) var(--ease-out);
+  }
+
+  .bar-lang:hover {
+    border-color: var(--color-orange);
+    color: var(--color-orange);
   }
 
   .bar-action {

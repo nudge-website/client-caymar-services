@@ -22,8 +22,11 @@ import ReplPaid from "../components/sections/roof-replacement-paid.astro";
 import ReplQuestions from "../components/sections/roof-replacement-questions.astro";
 import ReplRequest from "../components/sections/roof-replacement-request.astro";
 
-const site = (await getEntry("site", "site"))!.data;
-const page = (await getEntry("pages", "roof-replacement"))!.data;
+// English or Spanish, from the address (src/lib/i18n.ts).
+const { langOf, idFor } = await import("../lib/i18n");
+const lang = langOf(Astro.url);
+const site = (await getEntry("site", idFor(lang, "site")))!.data;
+const page = (await getEntry("pages", idFor(lang, "roof-replacement")))!.data;
 const s = byId(page);
 const t = (x: string | undefined) => fact(site, x);
 ---

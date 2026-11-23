@@ -1,0 +1,47 @@
+# Spanish translation of src/content/pages/financing.yaml, 2026-11-23 (operator's change). Same keys as the English.
+title: "Financiamiento de techos en Florida Central | Caymar Roofing"
+description: "Pague un techo nuevo a plazos con Smart Home PRO, sujeto a aprobación de crédito. Primero cuéntenos sobre el techo; esta no es una solicitud de crédito."
+nav_key: financing
+sections:
+  - id: head
+    kind: split-head
+    headline: "Un techo nuevo ahora, pagado a plazos."
+    lede: "Hay financiamiento para trabajos de techo de Caymar con {facts.lender}, sujeto a aprobación de crédito."
+    cta: inspection
+    note: "{facts.licence}"
+    items:
+      - title: "El logo de Smart Home PRO, de sus materiales aprobados"
+        placeholder: true
+
+  - id: notice
+    kind: statement
+    headline: "Esta no es una solicitud de crédito."
+    lede: "Decirnos que le interesa el financiamiento solo inicia una conversación. Si el financiamiento le conviene, la solicitud de crédito real se completa después, en el portal seguro del prestamista. El financiamiento está sujeto a aprobación de crédito."
+    fine: "No escriba números de Seguro Social, fechas de nacimiento, ingresos ni datos bancarios o de tarjetas en este sitio web."
+
+  - id: steps
+    kind: rhythm-timeline
+    headline: "Cuatro pasos, y la solicitud de crédito es el último."
+    items:
+      - title: "Cuéntenos sobre el techo"
+        body: "Llene el formulario de abajo y elija Financiamiento en cómo le gustaría pagar. Su nombre y teléfono son suficientes."
+      - title: "Le llamamos"
+        body: "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada en el idioma que usted prefiera y agenda la inspección gratis."
+      - title: "Revisamos las opciones"
+        body: "Cuando sabemos lo que necesita el techo y cuánto cuesta, hablamos con usted del paso del financiamiento."
+      - title: "El portal seguro del prestamista"
+        body: "Si le conviene, le enviamos al portal seguro de {facts.lender} para completar la solicitud de crédito. Empezamos el trabajo cuando usted esté aprobado."
+    fine: "La disponibilidad, los términos y la aprobación los decide el prestamista, no Caymar."
+
+  - id: request
+    kind: form-split
+    headline: "Cuéntenos sobre el techo que quiere financiar."
+    lede: "Financiamiento ya está elegido abajo. Solo necesitamos su nombre y teléfono."
+    label: "Qué pasa después"
+    list:
+      - "Caymar Solution Services, nuestro centro de llamadas, le devuelve la llamada. {facts.callback}"
+      - "Inspeccionamos el techo gratis y le damos una propuesta por escrito con el precio."
+      - "Hablamos del financiamiento, y solo entonces se hace una solicitud de crédito, en el portal seguro del prestamista."
+    # The form's preselected payment value, sent to the lead record: stays English.
+    note: "Financing"
+    cta: inspection

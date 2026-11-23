@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-06-city.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 6
+name: "Ciudad"
+facts: { field: "city", type: "text", autocomplete: "address-level2", width: "half" }

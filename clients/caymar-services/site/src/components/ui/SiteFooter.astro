@@ -13,8 +13,9 @@
 import { getEntry } from "astro:content";
 import { Icon } from "astro-icon/components";
 import { fact, action } from "../../lib/content";
+import { langOf, idFor } from "../../lib/i18n";
 
-const site = (await getEntry("site", "site"))!.data;
+const site = (await getEntry("site", idFor(langOf(Astro.url), "site")))!.data;
 const t = (x: string | undefined) => fact(site, x);
 const call = action(site, "call");
 const tel = site.phone;
@@ -47,7 +48,7 @@ const mail = site.email;
       </p>
     </div>
 
-    <nav class="foot-pages" aria-label="Footer">
+    <nav class="foot-pages" aria-label={site.ui.footer_nav}>
       <ul>
         {
           site.footer.pages.map((l) => (

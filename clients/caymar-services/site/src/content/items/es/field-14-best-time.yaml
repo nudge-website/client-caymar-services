@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-14-best-time.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 14
+name: "Mejor hora para llamarle"
+facts: { field: "best_time", type: "select", width: "half", options: "Mañana|Tarde|Noche|Cualquier hora", values: "Morning|Afternoon|Evening|Any time" }

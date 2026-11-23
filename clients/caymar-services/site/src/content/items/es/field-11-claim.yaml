@@ -1,0 +1,5 @@
+# Spanish translation of src/content/items/field-11-claim.yaml, 2026-11-23 (operator's change). Same keys as the English.
+kind: field
+order: 11
+name: "¿Ya presentó un reclamo al seguro?"
+facts: { field: "insurance_claim", type: "select", width: "half", options: "Sí|No|Todavía no", values: "Yes|No|Not yet" }
