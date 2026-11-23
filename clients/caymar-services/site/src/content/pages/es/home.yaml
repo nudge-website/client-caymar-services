@@ -5,9 +5,11 @@ nav_key: home
 sections:
   - id: hero
     kind: full-bleed-hero
-    label: "Caymar Roofing, Sanford FL"
-    headline: "Techadores del Centro de Florida, con licencia y seguro."
-    lede: "Reemplazo, reparación y reclamos por tormenta para casas en siete condados. Una inspección gratis le dice qué necesita y quién lo paga."
+    # Operator's change, 2026-11-23: after gravityroof, the headline says what
+    # Caymar does and the trust words sit in the label above it.
+    label: "Locales. Con licencia. Asegurados."
+    headline: "Servicios de techos en el Centro de Florida."
+    lede: "Reemplazo, reparación, inspecciones gratis y reclamos por tormenta para casas en siete condados. Una inspección le dice qué necesita y quién lo paga."
     cta: inspection
     items:
       - title: "{facts.licence}"

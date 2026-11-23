@@ -5,7 +5,9 @@
 # switch (the promise) after the jobs, the checklist box and one divisions
 # line the brief asks for. direction.md has the spec.
 title: "Roofing in Central Florida, Free Inspection | Caymar Roofing"
-description: "Roof replacement, repair and storm damage across seven Central Florida counties. One free inspection tells you what the roof needs and how it gets paid."
+description: "Roof replacement, repair and storm damage across seven Central
+  Florida counties. One free inspection tells you what the roof needs and how it
+  gets paid."
 nav_key: home
 sections:
   - id: hero
@@ -14,9 +16,13 @@ sections:
     # trust signals in the hero, after gravityroof, tomtheroofer and
     # goldkeyroofing. Every signal is a brief.proof row; no rating or review
     # count, because none exist yet (brief.proof).
-    label: "Caymar Roofing, Sanford FL"
-    headline: "Central Florida roofers, licensed and insured."
-    lede: "Roof replacement, repair and storm claims for houses in seven counties. One free inspection tells you what it needs and who pays."
+    # Second change, same day: "roofers, licensed and insured" read as if the
+    # roofers were insured. After gravityroof's hero, the headline now says what
+    # Caymar does, and "Local. Licensed. Insured." is the label above it.
+    label: "Local. Licensed. Insured."
+    headline: "Roofing services in Central Florida."
+    lede: "Replacement, repair, free inspections and storm claims in seven counties.
+      One inspection tells you what it needs and who pays."
     cta: inspection
     items:
       - title: "{facts.licence}"
@@ -29,7 +35,8 @@ sections:
         icon: "bank"
     image:
       src: "../../assets/005.webp"
-      alt: "A finished tan stucco house with a dark tile roof, behind tall royal palms and a white fountain on the lawn"
+      alt: "A finished tan stucco house with a dark tile roof, behind tall royal palms
+        and a white fountain on the lawn"
 
   - id: jobs
     kind: ruled-index
@@ -37,22 +44,26 @@ sections:
     label: "What drives the price"
     items:
       - title: "A storm just came through"
-        body: "Missing or lifted shingles, impact marks, water coming in. We document it for your claim before anything is touched."
+        body: "Missing or lifted shingles, impact marks, water coming in. We document it
+          for your claim before anything is touched."
         label: "How much of the roof was hit, and what your policy covers."
         href: "/roofing/storm-damage/"
         icon: "cloud-lightning"
       - title: "You are not sure what it needs"
-        body: "A free inspection and a written answer. No obligation to do the work with us."
+        body: "A free inspection and a written answer. No obligation to do the work with
+          us."
         label: "Nothing. The inspection is free."
         href: "/roofing/roof-inspections/"
         icon: "magnifying-glass"
       - title: "It leaks in one place"
-        body: "A repair, when a repair is the honest answer. We find where the water gets in before we price anything."
+        body: "A repair, when a repair is the honest answer. We find where the water
+          gets in before we price anything."
         label: "The size of the damaged area and the roofing material."
         href: "/roofing/roof-repair/"
         icon: "drop"
       - title: "The roof is near the end of its life"
-        body: "A full replacement, from tear off to the county's final inspection, covered by our {facts.warranty}."
+        body: "A full replacement, from tear off to the county's final inspection,
+          covered by our {facts.warranty}."
         label: "The size and pitch of the roof, and the material you choose."
         href: "/roofing/roof-replacement/"
         icon: "house-line"
@@ -60,7 +71,8 @@ sections:
   - id: paid
     kind: route-switch
     headline: "Three ways a roof gets paid for."
-    lede: "The free inspection tells you which is yours. Choose one to see how it goes with us."
+    lede: "The free inspection tells you which is yours. Choose one to see how it
+      goes with us."
     label: "How it gets paid"
 
   - id: work
@@ -69,7 +81,8 @@ sections:
     lede: "Our own work, photographed on the job. More goes up as each roof is done."
     images:
       - src: "../../assets/001.webp"
-        alt: "Aerial view of a two storey white house with a standing seam metal roof, solar panels and a pool"
+        alt: "Aerial view of a two storey white house with a standing seam metal roof,
+          solar panels and a pool"
         caption: "Standing seam metal roof, [town to be confirmed]."
     items:
       - title: "A finished shingle roof, from the street"
@@ -95,20 +108,26 @@ sections:
     headline: "From the first call to the final inspection."
     items:
       - title: "You ask"
-        body: "Fill in the form below or call {site.phone}. First name and phone are all we need."
+        body: "Fill in the form below or call {site.phone}. First name and phone are all
+          we need."
       - title: "We call you back"
-        body: "Caymar Solution Services, our call centre, books the inspection at a time you are home. {facts.callback}"
+        body: "Caymar Solution Services, our call centre, books the inspection at a time
+          you are home. {facts.callback}"
       - title: "We inspect, free"
-        body: "On the roof and in the attic where we can reach it, with photographs of what we find."
+        body: "On the roof and in the attic where we can reach it, with photographs of
+          what we find."
       - title: "You get it in writing"
-        body: "What the roof needs, what it costs, and how it gets paid: claim, financing or cash."
+        body: "What the roof needs, what it costs, and how it gets paid: claim,
+          financing or cash."
       - title: "We do the work"
-        body: "On the date you choose. The job closes with the county's final inspection and your {facts.warranty}."
+        body: "On the date you choose. The job closes with the county's final inspection
+          and your {facts.warranty}."
 
   - id: areas
     kind: county-split
     headline: "Seven Central Florida counties."
-    lede: "From our office in Sanford, we roof houses across {facts.counties} counties."
+    lede: "From our office in Sanford, we roof houses across {facts.counties}
+      counties."
     items:
       - title: "Orange County"
         href: "/service-areas/orange-county/"
@@ -130,17 +149,20 @@ sections:
   - id: checklist
     kind: signup-band
     headline: "Not ready to book yet?"
-    lede: "A one page checklist of what to photograph and who to call after a storm. Your email only."
+    lede: "A one page checklist of what to photograph and who to call after a storm.
+      Your email only."
     cta: checklist
     placeholder: true
 
   - id: request
     kind: form-split
     headline: "Tell us about the roof."
-    lede: "First name and phone are all we need. Everything else helps us arrive prepared."
+    lede: "First name and phone are all we need. Everything else helps us arrive
+      prepared."
     label: "What happens next"
     list:
-      - "Caymar Solution Services, our call centre, calls you back. {facts.callback}"
+      - "Caymar Solution Services, our call centre, calls you back.
+        {facts.callback}"
       - "We agree a time for the free inspection when you are home."
       - "You get a written answer, and nothing is booked until you say so."
     cta: inspection
@@ -148,4 +170,6 @@ sections:
   - id: divisions
     kind: one-line
     body:
-      - "Caymar Roofing is part of Caymar Inc., which also runs Caymar Services for renovation and construction, Caymar Solar, and Caymar Solution Services."
+      - "Caymar Roofing is part of Caymar Inc., which also runs Caymar Services
+        for renovation and construction, Caymar Solar, and Caymar Solution
+        Services."
