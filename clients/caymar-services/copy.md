@@ -1,6 +1,6 @@
 ---
 slug: "caymar-services"
-rendered_from: "46fcf4408a40"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "2eb31baa5226"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "inspection", label: "Get a Free Roof Inspection", target: "#request", intent: "request an inspection or estimate", primary: true }
   - { key: "call", label: "Call Caymar Roofing", target: "tel:+14072729966", intent: "speak to someone now", primary: false }
@@ -34,11 +34,11 @@ fact houses: Owner-occupied houses only. We do not roof mobile homes.
 fact counties: Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler
 fact lender: Smart Home PRO
 fact callback: [call back time to be confirmed in writing]
-fact form_note: Fields marked required must be filled in. Please do not enter Social Security numbers, dates of birth, income, bank or card details.
+fact form_note: Fields marked * must be filled in. Please do not enter Social Security numbers, dates of birth, income, bank or card details.
 fact consent: I agree that Caymar may contact me about this request by phone, text message or email. Message and data rates may apply. Consent is not a condition of purchase. See the privacy policy.
 fact form_sent: Thank you. Your request is with Caymar Solution Services, our call centre, and they will call you back [call back time to be confirmed in writing].
 fact form_error: Something went wrong sending this. Please call 407-272-9966 and we will take it over the phone.
-fact required: Required
+fact required: *
 fact stand_in: Stand in for a photograph from Caymar. Not shown on the live site.
 
 ## Page: home

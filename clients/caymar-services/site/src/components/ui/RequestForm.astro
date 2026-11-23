@@ -84,7 +84,7 @@ const hidden = [
           <div class:list={["rq-field", f.facts.width === "full" ? "rq-full" : "rq-half"]}>
             <label for={fid}>
               {f.name}
-              {req && <span class="rq-req">{t("{facts.required}")}</span>}
+              {req && <span class="rq-req" aria-hidden="true">{t("{facts.required}")}</span>}
             </label>
             <p class="rq-help" id={help}>
               {help && f.detail}
@@ -124,7 +124,7 @@ const hidden = [
       <input id={`${id}-consent`} type="checkbox" name="consent" value="yes" required aria-describedby={`${id}-consent-err`} />
       <label for={`${id}-consent`}>
         {t("{facts.consent}")}
-        <span class="rq-req">{t("{facts.required}")}</span>
+        <span class="rq-req" aria-hidden="true">{t("{facts.required}")}</span>
       </label>
       <p class="rq-err" id={`${id}-consent-err`} aria-live="polite" />
     </div>
@@ -235,8 +235,10 @@ const hidden = [
     color: var(--color-black);
   }
 
+  /* The required marker is an asterisk (operator's request, 2026-11-23);
+     aria-hidden, since every marked input carries the required attribute. */
   .rq-req {
-    margin-inline-start: 0.5rem;
+    margin-inline-start: 0.15rem;
     font-family: var(--font-body);
     font-size: var(--text-label);
     font-weight: 500;
