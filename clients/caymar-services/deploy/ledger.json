@@ -207,9 +207,9 @@
       "value": {
         "url": "https://caymar-services-staging.vercel.app",
         "alias": "caymar-services-staging.vercel.app",
-        "deployment": "dpl_B5GKQsLgw16RX9br4Gp9oPxqG87e",
-        "hashed": "https://caymar-services-7ooeptavq-kushalriqs-projects.vercel.app",
-        "commit": "c0b20f0d52e36609e3ea3097a54c4c758fe60117",
+        "deployment": "dpl_3FQnAW5B91MD53HF1RPawdLB4ct7",
+        "hashed": "https://caymar-services-9dwd0qga8-kushalriqs-projects.vercel.app",
+        "commit": "ebadb5e0954d45cb8d80bc6881add045508bcfc5",
         "state": "READY",
         "target": "staging"
       },
@@ -454,5 +454,5 @@
       ]
     }
   ],
-  "updated": "2026-11-23T08:24:10Z"
+  "updated": "2026-11-23T09:31:44Z"
 }

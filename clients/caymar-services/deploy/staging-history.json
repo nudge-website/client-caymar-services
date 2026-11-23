@@ -71,6 +71,17 @@
         "modifications: The home hero now carries a short request form (first name, phone, email",
         "modifications: The header's language switch is now a gold-outlined box with EN and ES s"
       ]
+    },
+    {
+      "at": "2026-11-23T09:31:40Z",
+      "deployment": "dpl_3FQnAW5B91MD53HF1RPawdLB4ct7",
+      "url": "https://caymar-services-9dwd0qga8-kushalriqs-projects.vercel.app",
+      "commit": "ebadb5e0954d45cb8d80bc6881add045508bcfc5",
+      "changes": [
+        "modifications: Removed the vertical line through the home page headline. It was a strip",
+        "modifications: The roof photograph in 'Roofs we have finished' now wipes open as you sc",
+        "modifications: Added page to page transitions, sections that rise in as you scroll (pho"
+      ]
     }
   ]
 }
