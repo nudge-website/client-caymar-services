@@ -1,6 +1,6 @@
 ---
 slug: "caymar-services"
-rendered_from: "ef6999a253cb"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "51e3731bb762"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "inspection", label: "Get a Free Roof Inspection", target: "#request", intent: "request an inspection or estimate", primary: true }
   - { key: "call", label: "Call Caymar Roofing", target: "tel:+14072729966", intent: "speak to someone now", primary: false }
@@ -46,8 +46,13 @@ meta_title: Roofing in Central Florida, Free Inspection | Caymar Roofing
 meta_description: Roof replacement, repair and storm damage across seven Central Florida counties. One free inspection tells you what the roof needs and how it gets paid.
 
 ### Section 1: hero (full-bleed-hero)
-headline: Find out what your roof needs, and who pays for it.
-subtext: One free inspection from a licensed, insured Florida contractor. Then a straight answer: insurance claim, financing or cash.
+headline: Central Florida roofers, licensed and insured.
+subtext: Roof replacement, repair and storm claims for houses in seven counties. One free inspection tells you what it needs and who pays.
+label: Caymar Roofing, Sanford FL
+item: FL License CGC1533497
+item: Fully insured
+item: 1 year workmanship warranty
+item: Financing through Smart Home PRO
 image: 005.webp
 alt: A finished tan stucco house with a dark tile roof, behind tall royal palms and a white fountain on the lawn
 cta: Get a Free Roof Inspection

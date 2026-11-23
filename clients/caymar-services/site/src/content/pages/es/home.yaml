@@ -5,9 +5,19 @@ nav_key: home
 sections:
   - id: hero
     kind: full-bleed-hero
-    headline: "Sepa qué necesita su techo, y quién lo paga."
-    lede: "Una inspección gratis de un contratista de Florida con licencia y seguro. Luego, una respuesta clara: reclamo al seguro, financiamiento o efectivo."
+    label: "Caymar Roofing, Sanford FL"
+    headline: "Techadores del Centro de Florida, con licencia y seguro."
+    lede: "Reemplazo, reparación y reclamos por tormenta para casas en siete condados. Una inspección gratis le dice qué necesita y quién lo paga."
     cta: inspection
+    items:
+      - title: "{facts.licence}"
+        icon: "check-circle"
+      - title: "{facts.insured}"
+        icon: "shield-check"
+      - title: "{facts.warranty}"
+        icon: "receipt"
+      - title: "Financiamiento con {facts.lender}"
+        icon: "bank"
     image:
       src: "../../../assets/005.webp"
       alt: "Una casa terminada de estuco color canela con techo de tejas oscuras, detrás de altas palmas reales y una fuente blanca en el césped"

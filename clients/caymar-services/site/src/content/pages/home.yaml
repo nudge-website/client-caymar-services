@@ -10,9 +10,23 @@ nav_key: home
 sections:
   - id: hero
     kind: full-bleed-hero
-    headline: "Find out what your roof needs, and who pays for it."
-    lede: "One free inspection from a licensed, insured Florida contractor. Then a straight answer: insurance claim, financing or cash."
+    # Operator's change, 2026-11-23: a title that says who Caymar is, and the
+    # trust signals in the hero, after gravityroof, tomtheroofer and
+    # goldkeyroofing. Every signal is a brief.proof row; no rating or review
+    # count, because none exist yet (brief.proof).
+    label: "Caymar Roofing, Sanford FL"
+    headline: "Central Florida roofers, licensed and insured."
+    lede: "Roof replacement, repair and storm claims for houses in seven counties. One free inspection tells you what it needs and who pays."
     cta: inspection
+    items:
+      - title: "{facts.licence}"
+        icon: "check-circle"
+      - title: "{facts.insured}"
+        icon: "shield-check"
+      - title: "{facts.warranty}"
+        icon: "receipt"
+      - title: "Financing through {facts.lender}"
+        icon: "bank"
     image:
       src: "../../assets/005.webp"
       alt: "A finished tan stucco house with a dark tile roof, behind tall royal palms and a white fountain on the lawn"
