@@ -11,7 +11,7 @@ client_choice:
   replaces: "Licensed, in writing (navy and gold, Libre Franklin and Public Sans)"
 dials:
   variance: 5
-  motion: 3
+  motion: 6
   density: 4
 theme: light
 stack: astro
@@ -41,6 +41,7 @@ variation:
   motion_languages:
     - "cinematic fade-through energy"
     - "smooth accordion expansion energy"
+    - "staggered scroll reveal and drawn line illustration (operator's change, 2026-11-23)"
 fingerprint:
   pattern: "Library trades home with the promise in the middle: hero, process, credentials, jobs, who pays, work, areas, checklist, request, divisions"
   nav: "Solid black bar with a 3px orange rule under it, 72px on one line from 1024px (wordmark, links, the call as an orange outlined box, the primary as the orange fill); below that a 104px masthead. Since 2026-11-23 the actions start with a 48px language switch (ES on English pages, EN on Spanish ones), a white hairline box beside the two orange buttons"
@@ -86,7 +87,7 @@ Janney's is copied but the attitude.
 | Dial | Value | Reason |
 |------|-------|--------|
 | variance | 5 | up one from 4: hard banding and the off grid hero photograph are part of the reference's attitude. |
-| motion | 3 | unchanged. Hover, focus, a short rise on the hero, the switch and the questions; no scroll reveals. |
+| motion | 6 | Raised from 3 at the operator's request on 2026-11-23 ("cool transitions, animations, illustrations"): page to page view transitions, every block after the hero rising in on scroll (photographs wipe open), numbered tabs and kicker rules drawing in, a gold sheen on buttons, a gold reading bar along the top, the hero photograph settling closer, a hairline roof illustration drawing itself behind the hero copy, and a blueprint of roof lines over every navy band. Transform, opacity, clip-path and stroke offset only; nothing moves for reduced motion and nothing is hidden without JavaScript. |
 | density | 4 | unchanged. Every section carries a fact a homeowner checks. |
 
 ## Design system

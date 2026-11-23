@@ -2,7 +2,7 @@
   "target": "caymar-services",
   "summary": {
     "errors": 0,
-    "warnings": 1,
+    "warnings": 3,
     "info": 0
   },
   "strict": false,
@@ -15,6 +15,24 @@
       "message": "hero subtext over 20 words",
       "source": "taste \u00a714",
       "excerpt": "subtext: Roof replacement, repair and storm claims for houses in seven counties. One free inspection tells you what it needs and who pays."
+    },
+    {
+      "id": "pure-black",
+      "severity": "warn",
+      "file": "site/src/styles/tokens.css",
+      "line": 614,
+      "message": "pure #000; use off-black (zinc-950, charcoal)",
+      "source": "taste \u00a79.A",
+      "excerpt": "-webkit-mask-image: linear-gradient(to bottom, transparent, #000 30%, #000 70%, transparent);"
+    },
+    {
+      "id": "pure-black",
+      "severity": "warn",
+      "file": "site/src/styles/tokens.css",
+      "line": 615,
+      "message": "pure #000; use off-black (zinc-950, charcoal)",
+      "source": "taste \u00a79.A",
+      "excerpt": "mask-image: linear-gradient(to bottom, transparent, #000 30%, #000 70%, transparent);"
     }
   ]
 }

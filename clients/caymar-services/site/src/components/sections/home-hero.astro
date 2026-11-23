@@ -41,6 +41,19 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
     />
   </div>
 
+  {/* Operator's change, 2026-11-23: an illustration. A roof in hairline
+      gold, rafters, ridge and shingle courses, that draws itself in behind
+      the copy on arrival. Decorative: no text, no logo, hidden from readers. */}
+  <svg class="hero-sketch" viewBox="0 0 600 300" aria-hidden="true" focusable="false">
+    <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-width="1.6">
+      <path class="d1" pathLength="1" d="M20 280 L300 60 L580 280" />
+      <path class="d2" pathLength="1" d="M300 60 L300 280 M160 170 L440 170 M90 225 L510 225" />
+      <path class="d3" pathLength="1" d="M160 170 L230 280 M440 170 L370 280 M300 60 L160 170 M300 60 L440 170" />
+      <path class="d4" pathLength="1" stroke-dasharray="0.02 0.015" d="M110 210 L490 210 M140 185 L460 185 M190 150 L410 150 M230 120 L370 120" />
+      <path class="d5" pathLength="1" d="M410 140 L410 92 L450 92 L450 172" />
+    </g>
+  </svg>
+
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <p class="kicker rise">{t(s.label) || site.place}</p>
@@ -174,6 +187,99 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
     background: var(--color-paper);
     color: var(--color-foreground);
     border-top: 8px solid var(--color-orange);
+  }
+
+  /* the illustration: behind everything, low in the left half */
+  .hero-sketch {
+    position: absolute;
+    left: -4%;
+    bottom: -2%;
+    z-index: -1;
+    width: min(80vw, 46rem);
+    height: auto;
+    color: var(--color-orange);
+    opacity: 0.22;
+    pointer-events: none;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    /* the photograph settles slowly closer, transform only */
+    .hero-shot :global(img) {
+      animation: hero-settle 14s var(--ease-out) both;
+    }
+
+    @keyframes hero-settle {
+      from {
+        transform: scale(1.12);
+      }
+      to {
+        transform: scale(1);
+      }
+    }
+
+    .hero-sketch path {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: sketch-draw 1.6s var(--ease-out) forwards;
+    }
+
+    .hero-sketch .d2 { animation-delay: 0.5s; }
+    .hero-sketch .d3 { animation-delay: 0.9s; }
+    .hero-sketch .d5 { animation-delay: 1.4s; }
+
+    .hero-sketch .d4 {
+      stroke-dasharray: 0.02 0.015;
+      stroke-dashoffset: 0;
+      opacity: 0;
+      animation: sketch-fade 1.2s var(--ease-out) 1.6s forwards;
+    }
+
+    @keyframes sketch-draw {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @keyframes sketch-fade {
+      to {
+        opacity: 1;
+      }
+    }
+
+    /* the orange clause gets a gold rule swept under it */
+    .hero-tail {
+      position: relative;
+      width: fit-content;
+    }
+
+    .hero-tail::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -0.08em;
+      height: 0.08em;
+      background: var(--color-orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: tail-rule 900ms var(--ease-out) 900ms forwards;
+    }
+
+    @keyframes tail-rule {
+      to {
+        transform: scaleX(1);
+      }
+    }
+  }
+
+  @media (min-width: 900px) {
+    .hero-sketch {
+      left: auto;
+      right: 30%;
+      bottom: -3%;
+      width: min(46vw, 44rem);
+      opacity: 0.18;
+    }
   }
 
   @media (min-width: 1440px) {
