@@ -43,7 +43,7 @@ variation:
 fingerprint:
   pattern: "Library trades home with the promise in the middle: hero, process, credentials, jobs, who pays, work, areas, checklist, request, divisions"
   nav: "Solid black bar with a 3px orange rule under it, 72px on one line from 1024px (wordmark, links, the call as an orange outlined box, the primary as the orange fill); below that a 104px masthead. Since 2026-11-23 the actions start with a 48px language switch (ES on English pages, EN on Spanish ones), a white hairline box beside the two orange buttons"
-  hero: "Black ground, the client's house photograph dissolving into the black under the type, the headline in huge condensed capitals with its last clause in orange"
+  hero: "Black ground, the client's house photograph dissolving into the black under the type, the headline in huge condensed capitals with its last clause in orange, and (operator's change, 2026-11-23, after gravityroof.com) a short request form on a white sheet with an orange top edge beside the copy, below it on a phone; the full form still closes the page"
   sections: "Numbered tab strip, black licence band, ruled index, segmented switch, layered photo frames, county grid, email band, form split"
   close: "Every page ends at the full request form beside a black column of what happens next and the one phone number, at #request"
   signature: "Who pays: a three way switch (insurance claim, financing, cash) that fades through to that route's path with Caymar, built from native radios and no JavaScript"

@@ -13,6 +13,7 @@
 import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
 import { fact, action, type Site, type Section } from "../../lib/content";
+import RequestForm from "../ui/RequestForm.astro";
 
 interface Props {
   site: Site;
@@ -48,11 +49,10 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
         {tail && <span class="hero-tail">{tail}</span>}
       </h1>
       <p class="lede rise rise-3">{t(s.lede)}</p>
+      {/* Operator's change, 2026-11-23: the form moved up into the hero,
+          after gravityroof.com, so the primary action is the form's own
+          button beside the headline; the call stays here. */}
       <div class="hero-actions rise rise-4">
-        <a class="action" href={main.target}>
-          {main.label}
-          <Icon name="ph:arrow-right" width="20" height="20" aria-hidden="true" />
-        </a>
         <a class="tel-link" href={call.target}>
           <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
           <span>{call.label}</span>
@@ -69,6 +69,13 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
           </li>
         ))}
       </ul>
+    </div>
+    <div class="hero-form rise rise-3" id="hero-request">
+      <RequestForm
+        id="hero-form"
+        button={main.label}
+        only={["first_name", "phone", "email", "zip"]}
+      />
     </div>
   </div>
 </section>
@@ -159,7 +166,16 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
     color: var(--color-orange);
   }
 
-  @media (min-width: 900px) {
+  /* the form on a white sheet with an orange top edge, as the close sets it */
+  .hero-form {
+    margin-top: var(--space-xl);
+    padding: clamp(1.25rem, 1rem + 1.2vw, 2rem);
+    background: var(--color-paper);
+    color: var(--color-foreground);
+    border-top: 8px solid var(--color-orange);
+  }
+
+  @media (min-width: 1440px) {
     .hero-trust {
       grid-template-columns: repeat(4, auto);
       justify-content: start;
@@ -191,13 +207,25 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
 
     .hero-inner {
       margin-top: 0;
-      padding-block: var(--space-3xl);
+      padding-block: var(--space-2xl);
       width: 100%;
       box-sizing: border-box;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(21rem, 27rem);
+      gap: var(--space-2xl);
+      align-items: center;
     }
 
     .hero-copy {
-      max-width: 50rem;
+      max-width: 46rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 0.6rem + 4.4vw, 5.25rem);
+    }
+
+    .hero-form {
+      margin-top: 0;
     }
   }
 </style>
