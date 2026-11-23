@@ -3,7 +3,7 @@
   "created": "2026-10-21T07:09:16Z",
   "credentials": {
     "vercel": true,
-    "cloudflare": false
+    "cloudflare": true
   },
   "tasks": [
     {
@@ -13,6 +13,7 @@
       "state": "done",
       "needs": [],
       "why": "Vercel builds from git. An untracked site/ exists only on this machine",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -29,6 +30,7 @@
       "state": "done",
       "needs": [],
       "why": "Every client carries it, at the major its astro takes (astro 7 takes ^11). A mismatched pair fails the install on the peer dependency",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -47,6 +49,7 @@
         "site-committed"
       ],
       "why": "Three keys allowed and four forbidden, one of which is a proven infinite redirect loop",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -73,6 +76,7 @@
         "adapter"
       ],
       "why": "The sitemap cannot run without it and every canonical URL derives from it",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -94,6 +98,7 @@
         "site-url"
       ],
       "why": "A lockfile that disagrees with package.json passes every local gate and fails on Vercel",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -112,6 +117,7 @@
         "build"
       ],
       "why": "Catches a stale domain, a forbidden key and an undeclared server route before Vercel does",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -126,6 +132,7 @@
       "state": "done",
       "needs": [],
       "why": "One project per client, rooted at this client's site folder, so one client never rebuilds another",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -148,6 +155,7 @@
         "vercel-project"
       ],
       "why": "A PUBLIC_ variable is inlined at build time, so it has to exist before the first build",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -169,6 +177,7 @@
         "vercel-project"
       ],
       "why": "It is on by default and blocks every deployment URL, so a preview link cannot be sent to a client and no external tool can read one",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -191,15 +200,16 @@
         "protection"
       ],
       "why": "The client has to see the finished site at a real address before any of it is public",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
       "value": {
         "url": "https://caymar-services-staging.vercel.app",
         "alias": "caymar-services-staging.vercel.app",
-        "deployment": "dpl_8TBoLs1go66FJx2AeRc8LZoLyz6U",
-        "hashed": "https://caymar-services-7jzolk0bo-kushalriqs-projects.vercel.app",
-        "commit": "8d8282f2992646a2f25c26c7ce9c54a1fafe1afd",
+        "deployment": "dpl_C3r9r5672ug7cwrACsBiDU8qehYD",
+        "hashed": "https://caymar-services-owafm4flm-kushalriqs-projects.vercel.app",
+        "commit": "607ae0cb44f6cac2df4460ed68eb041ecdaa5701",
         "state": "READY",
         "target": "staging"
       },
@@ -215,6 +225,7 @@
         "staging-deploy"
       ],
       "why": "A client opening a 404 is a worse way to find that out than we are",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -222,24 +233,30 @@
         "url": "https://caymar-services-staging.vercel.app",
         "routes": [
           "/",
+          "/es/",
           "/about/",
           "/contact/",
           "/roofing/",
+          "/es/about/",
           "/financing/",
+          "/es/contact/",
+          "/es/roofing/",
+          "/es/financing/",
           "/terms-of-use/",
           "/service-areas/",
           "/privacy-policy/",
+          "/es/terms-of-use/",
+          "/es/service-areas/",
+          "/es/privacy-policy/",
           "/roofing/roof-repair/",
           "/roofing/storm-damage/",
+          "/es/roofing/roof-repair/",
+          "/es/roofing/storm-damage/",
           "/roofing/roof-inspections/",
           "/roofing/roof-replacement/",
           "/service-areas/lake-county/",
           "/service-areas/polk-county/",
-          "/service-areas/orange-county/",
-          "/service-areas/flagler-county/",
-          "/service-areas/osceola-county/",
-          "/service-areas/volusia-county/",
-          "/service-areas/seminole-county/"
+          "/es/roofing/roof-inspections/"
         ]
       },
       "evidence": "reports/deploy/staging-smoke.json",
@@ -254,6 +271,7 @@
         "staging-deploy"
       ],
       "why": "Secrets, private files, location data in photographs and missing security headers are found by us before anybody else can",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -276,6 +294,7 @@
         "security"
       ],
       "why": "Nothing goes public on our say so. No credential covers a client's opinion, so this is theirs",
+      "then": null,
       "steps": [
         "Send them the staging address from the task above.",
         "If they ask for changes, say so and the build re-opens: the changes are made, the site is",
@@ -301,6 +320,7 @@
         "client-approval"
       ],
       "why": "The first thing that proves the whole chain, and the first thing the public can reach",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -320,6 +340,7 @@
         "production-deploy"
       ],
       "why": "A 200 on every route, and one 308 where a trailing slash is added, is what a correct deploy looks like",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -339,6 +360,7 @@
         "smoke"
       ],
       "why": "Production is a different host from staging. It has to send the same protection, and must not inherit the staging link's noindex",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -358,6 +380,7 @@
         "production-deploy"
       ],
       "why": "The client's real address, rather than ours",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -369,106 +392,43 @@
       ]
     },
     {
-      "id": "dns-zone",
-      "title": "Set the domain up in Cloudflare, with every record it has today",
-      "owner": "operator",
-      "state": "ready",
-      "needs": [],
-      "why": "Changing the nameservers replaces the whole address book, so the email and the old site have to be in the new one first",
-      "steps": [
-        "In Nudge's Cloudflare account: Add a domain, caymarservices.com, Free plan, and let it import the",
-        "existing records.",
-        "Turn every record to DNS only (grey cloud). Cloudflare defaults some to Proxied.",
-        "Open the DNS page at the provider that holds the domain today and check every record",
-        "there is in Cloudflare too, the MX and TXT records above all: those are the email.",
-        "Change nothing at the current provider yet.",
-        "",
-        "Paste the two nameservers Cloudflare assigned (they end in .ns.cloudflare.com)."
-      ],
-      "expects": "text",
-      "paste": null,
-      "value": null,
-      "evidence": null,
-      "note": null
-    },
-    {
-      "id": "nameservers",
-      "title": "Change the nameservers to Cloudflare's",
-      "owner": "client",
-      "state": "blocked",
-      "needs": [
-        "dns-zone"
-      ],
-      "why": "Only the domain's owner can change its nameservers, and this is the one time they are asked to",
-      "steps": [
-        "This moves the address book for caymarservices.com to Cloudflare. Nothing visitors see changes:",
-        "every record it holds today, the website and the email, has been copied across first,",
-        "so the old site stays up and email keeps arriving. The new site goes live later, as a",
-        "separate step, once the client has approved it. This can be done any time before then,",
-        "and earlier is better: it can take up to 48 hours to take effect.",
-        "",
-        "I will put the two nameservers here once the zone exists in Cloudflare."
-      ],
-      "expects": "confirm",
-      "paste": null,
-      "value": null,
-      "evidence": null,
-      "note": null,
-      "waiting_on": [
-        "dns-zone"
-      ]
-    },
-    {
       "id": "dns",
-      "title": "Point the domain at the new site",
+      "title": "Point caymarservices.com at the new site",
       "owner": "operator",
       "state": "blocked",
       "needs": [
-        "custom-domain",
-        "nameservers"
+        "custom-domain"
       ],
-      "why": "The cutover: the moment the client's address shows the new site. It waits on their approval, through the production deploy",
-      "steps": [
-        "This points caymarservices.com at the new site. The old site stops being what",
-        "visitors see as soon as it is saved, so it happens after the client has signed off.",
-        "",
-        "In Nudge's Cloudflare account, caymarservices.com, DNS: delete the A, AAAA and CNAME records",
-        "that point at the old site for the names below, then add these, every one DNS only",
-        "(grey cloud). Leave every other record alone, MX and TXT above all.",
-        "    (the records appear here once the domain is attached to the project)",
-        "",
-        "Reply done when they are saved."
-      ],
+      "why": "Points caymarservices.com at the new site. The exact records appear here once the site is live and the domain is attached to it.",
+      "then": "The agent checks the domain answers with the new site over https, which usually takes minutes and can take a few hours (it checks again every ten minutes), then runs the security check on the domain.",
+      "steps": [],
       "expects": "confirm",
       "paste": null,
       "value": null,
       "evidence": null,
       "note": null,
       "waiting_on": [
-        "custom-domain",
-        "nameservers"
+        "custom-domain"
       ]
     },
     {
-      "id": "check-after",
-      "title": "Re-run the website check on the live site",
-      "owner": "operator",
+      "id": "domain-live",
+      "title": "Check caymarservices.com serves the new site",
+      "owner": "agent",
       "state": "blocked",
       "needs": [
-        "smoke"
+        "dns"
       ],
-      "why": "The after score has to come from the same scorer the client was shown, run from outside, on what is actually deployed",
-      "steps": [
-        "Run the website check against the live URL the agent recorded.",
-        "Paste the report URL. The agent ingests it with check.mjs and records both scores."
-      ],
-      "expects": "url",
+      "why": "Saving records is not the same as the domain answering. It is checked, over https, and then checked for leaks like the staging link was",
+      "then": null,
+      "steps": [],
+      "expects": null,
       "paste": null,
       "value": null,
       "evidence": null,
       "note": null,
       "waiting_on": [
-        "smoke"
+        "dns"
       ]
     },
     {
@@ -481,6 +441,7 @@
         "security-live"
       ],
       "why": "The deployed checkpoint is what the board reads as the live link, and it must not disagree with delivery.md",
+      "then": null,
       "steps": [],
       "expects": null,
       "paste": null,
@@ -493,5 +454,5 @@
       ]
     }
   ],
-  "updated": "2026-10-30T11:57:58Z"
+  "updated": "2026-11-23T07:45:00Z"
 }

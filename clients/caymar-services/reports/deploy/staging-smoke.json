@@ -1,9 +1,14 @@
 {
   "url": "https://caymar-services-staging.vercel.app",
-  "ran": "2026-10-29T08:33:19.108Z",
+  "ran": "2026-11-23T07:45:00.033Z",
   "results": [
     {
       "route": "/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/es/",
       "status": 200,
       "redirect": null
     },
@@ -23,7 +28,27 @@
       "redirect": null
     },
     {
+      "route": "/es/about/",
+      "status": 200,
+      "redirect": null
+    },
+    {
       "route": "/financing/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/es/contact/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/es/roofing/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/es/financing/",
       "status": 200,
       "redirect": null
     },
@@ -43,12 +68,37 @@
       "redirect": null
     },
     {
+      "route": "/es/terms-of-use/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/es/service-areas/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/es/privacy-policy/",
+      "status": 200,
+      "redirect": null
+    },
+    {
       "route": "/roofing/roof-repair/",
       "status": 200,
       "redirect": null
     },
     {
       "route": "/roofing/storm-damage/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/es/roofing/roof-repair/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/es/roofing/storm-damage/",
       "status": 200,
       "redirect": null
     },
@@ -73,27 +123,7 @@
       "redirect": null
     },
     {
-      "route": "/service-areas/orange-county/",
-      "status": 200,
-      "redirect": null
-    },
-    {
-      "route": "/service-areas/flagler-county/",
-      "status": 200,
-      "redirect": null
-    },
-    {
-      "route": "/service-areas/osceola-county/",
-      "status": 200,
-      "redirect": null
-    },
-    {
-      "route": "/service-areas/volusia-county/",
-      "status": 200,
-      "redirect": null
-    },
-    {
-      "route": "/service-areas/seminole-county/",
+      "route": "/es/roofing/roof-inspections/",
       "status": 200,
       "redirect": null
     }

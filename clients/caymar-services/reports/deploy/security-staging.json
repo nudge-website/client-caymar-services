@@ -1,6 +1,6 @@
 {
   "slug": "caymar-services",
-  "ran": "2026-10-29T08:33:19Z",
+  "ran": "2026-11-23T07:44:44Z",
   "built": true,
   "url": "https://caymar-services-staging.vercel.app",
   "mode": "staging",
@@ -8,10 +8,10 @@
   "audit": {
     "info": 0,
     "low": 1,
-    "moderate": 0,
+    "moderate": 3,
     "high": 6,
     "critical": 1,
-    "total": 8
+    "total": 11
   },
   "live": {
     "url": "https://caymar-services-staging.vercel.app",

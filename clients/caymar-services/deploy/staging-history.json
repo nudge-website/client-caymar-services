@@ -45,6 +45,17 @@
       "changes": [
         "verify: With the operator's approval, removed the rule that hid the focus outlin"
       ]
+    },
+    {
+      "at": "2026-11-23T07:44:41Z",
+      "deployment": "dpl_C3r9r5672ug7cwrACsBiDU8qehYD",
+      "url": "https://caymar-services-owafm4flm-kushalriqs-projects.vercel.app",
+      "commit": "607ae0cb44f6cac2df4460ed68eb041ecdaa5701",
+      "changes": [
+        "modifications: Home hero (English and Spanish) now reads 'Caymar Roofing, Sanford FL' a",
+        "modifications: The header bar now has an ES button that opens the same page in Spanish,",
+        "integrations: Tracking and analytics. Kept Caymar's GA4 G-1KXGX76JQH, found today on all 11 scanne"
+      ]
     }
   ]
 }
