@@ -65,17 +65,25 @@ const [first, ...rest] = site.name.split(" ");
     </nav>
 
     <div class="bar-actions">
-      <a
-        class="bar-lang"
-        href={other}
-        hreflang={site.ui.switch_lang}
-        lang={site.ui.switch_lang}
-        aria-label={site.ui.switch_label}
-        title={site.ui.switch_label}
-        data-lang-switch
-      >
-        {site.ui.switch_short}
-      </a>
+      <div class="bar-lang" data-lang-switch>
+        {
+          [
+            <span class="lang-on" aria-label={site.ui.lang_current}>
+              {site.ui.lang_short}
+            </span>,
+            <a
+              class="lang-off"
+              href={other}
+              hreflang={site.ui.switch_lang}
+              lang={site.ui.switch_lang}
+              aria-label={site.ui.switch_label}
+              title={site.ui.switch_label}
+            >
+              {site.ui.switch_short}
+            </a>,
+          ][lang === "es" ? "reverse" : "slice"]()
+        }
+      </div>
       <a class="bar-tel" href={call.target} aria-label={call.label}>
         <Icon name="ph:phone" width="20" height="20" aria-hidden="true" />
         <span class="bar-tel-num">{tel}</span>
@@ -229,29 +237,45 @@ const [first, ...rest] = site.name.split(" ");
     display: none;
   }
 
-  /* The language switch: quiet beside the two orange buttons, a white
-     hairline box, the same 48px tap target. */
+  /* The language switch (operator's change, 2026-11-23, to a reference image):
+     a two part toggle, EN then ES, in an outlined orange box with a gap of
+     bar between the outline and the parts. The page's language is the filled
+     orange part with dark letters; the other is white on the bar, and a link. */
   .bar-lang {
+    display: inline-flex;
+    align-items: stretch;
+    gap: 3px;
+    padding: 3px;
+    min-height: 48px;
+    box-sizing: border-box;
+    border: 2px solid var(--color-orange);
+    font-family: var(--font-head);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  .lang-on,
+  .lang-off {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 48px;
-    min-height: 48px;
-    box-sizing: border-box;
-    border: 1px solid rgb(255 255 255 / 0.45);
-    color: #ffffff;
-    font-family: var(--font-head);
-    font-size: 0.95rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
+    min-width: 38px;
+    padding-inline: 0.35rem;
     text-decoration: none;
-    transition:
-      border-color var(--dur-state) var(--ease-out),
-      color var(--dur-state) var(--ease-out);
   }
 
-  .bar-lang:hover {
-    border-color: var(--color-orange);
+  .lang-on {
+    background: var(--color-orange);
+    color: var(--color-on-orange);
+  }
+
+  .lang-off {
+    color: #ffffff;
+    transition: color var(--dur-state) var(--ease-out);
+  }
+
+  .lang-off:hover {
     color: var(--color-orange);
   }
 

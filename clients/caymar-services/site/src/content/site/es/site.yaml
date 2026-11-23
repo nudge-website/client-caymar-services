@@ -45,6 +45,8 @@ ui:
   home_label: "{site.name}, inicio"
   main_nav: "Principal"
   footer_nav: "Pie de página"
+  lang_short: "ES"
+  lang_current: "Español, esta página"
   switch_short: "EN"
   switch_label: "View this page in English"
   switch_lang: "en"
