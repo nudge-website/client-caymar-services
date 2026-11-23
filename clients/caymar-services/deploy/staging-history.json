@@ -56,6 +56,21 @@
         "modifications: The header bar now has an ES button that opens the same page in Spanish,",
         "integrations: Tracking and analytics. Kept Caymar's GA4 G-1KXGX76JQH, found today on all 11 scanne"
       ]
+    },
+    {
+      "at": "2026-11-23T08:24:06Z",
+      "deployment": "dpl_B5GKQsLgw16RX9br4Gp9oPxqG87e",
+      "url": "https://caymar-services-7ooeptavq-kushalriqs-projects.vercel.app",
+      "commit": "c0b20f0d52e36609e3ea3097a54c4c758fe60117",
+      "changes": [
+        "modifications: The site now uses Caymar's own navy (#0B1F3A) and gold (#D4A72C), read o",
+        "modifications: The asterisk next to required form labels is now a small raised superscr",
+        "modifications: On the request form, each required field and the consent box now show *",
+        "modifications: The consent text under the request form is smaller: about 13px on the fu",
+        "modifications: The email box under the form's name field now shows its full border: the",
+        "modifications: The home hero now carries a short request form (first name, phone, email",
+        "modifications: The header's language switch is now a gold-outlined box with EN and ES s"
+      ]
     }
   ]
 }

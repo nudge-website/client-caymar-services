@@ -1,5 +1,5 @@
 {
-  "commit": "607ae0cb44f6cac2df4460ed68eb041ecdaa5701",
+  "commit": "c0b20f0d52e36609e3ea3097a54c4c758fe60117",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,36 +10,36 @@
     "automaticAliases": [
       "caymar-services-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1795419864226,
-    "buildingAt": 1795419865216,
+    "bootedAt": 1795422229374,
+    "buildingAt": 1795422230632,
     "buildSkipped": false,
-    "createdAt": 1795419864226,
+    "createdAt": 1795422229374,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1795419865216,
-      "timeToReady": 13406
+      "startTime": 1795422230632,
+      "timeToReady": 12590
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "dd39d6be680c0f6e907b8ca5a357229e31933cfc",
+      "sha": "c0b20f0d52e36609e3ea3097a54c4c758fe60117",
       "repoId": 1418740015
     },
-    "id": "dpl_C3r9r5672ug7cwrACsBiDU8qehYD",
-    "initReadyAt": 1795419878622,
+    "id": "dpl_B5GKQsLgw16RX9br4Gp9oPxqG87e",
+    "initReadyAt": 1795422243222,
     "name": "caymar-services",
     "meta": {
       "githubCommitAuthorName": "kushal",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "modifications: Home hero (English and Spanish) now reads 'Caymar Roofing, Sanford FL' a (studio server, kushal)",
+      "githubCommitMessage": "modifications: The site now uses Caymar's own navy (#0B1F3A) and gold (#D4A72C), read o (studio server, kushal)",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-caymar-services",
-      "githubCommitSha": "dd39d6be680c0f6e907b8ca5a357229e31933cfc",
+      "githubCommitSha": "c0b20f0d52e36609e3ea3097a54c4c758fe60117",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-caymar-services",
@@ -59,7 +59,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1795419878622,
+    "ready": 1795422243222,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -73,7 +73,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "caymar-services-owafm4flm-kushalriqs-projects.vercel.app",
+    "url": "caymar-services-7ooeptavq-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -85,22 +85,22 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "caymar-services",
       "project_id": "prj_2V6GMDLLIralzi0ZMn9seoyHX2kH",
-      "deployment_id": "dpl_C3r9r5672ug7cwrACsBiDU8qehYD",
+      "deployment_id": "dpl_B5GKQsLgw16RX9br4Gp9oPxqG87e",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "26.x",
     "lambdas": [
       {
-        "id": "bld_1rccicgzc",
-        "createdAt": 1795419862309,
+        "id": "bld_5ezigc3yh",
+        "createdAt": 1795422227227,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1795419862309,
+        "readyStateAt": 1795422227227,
         "output": []
       }
     ],
-    "aliasAssignedAt": 1795419878808,
+    "aliasAssignedAt": 1795422243430,
     "build": {
       "env": [
         "CI",
@@ -130,7 +130,6 @@
         "VERCEL_DISCOVER_FOLDER_SIZES",
         "VERCEL_SERVERLESS_FUNCTION_FAILOVER",
         "VERCEL_INVALIDATE_BUILD_CACHE_ON_SIZE_EXCEEDED",
-        "USE_RUST_LAYER_LATEST",
         "VERCEL_ALLOW_NODEJS_26",
         "VERCEL_DEFAULT_NODE_26",
         "VERCEL_ENABLE_BUN_1_4_LAYER_INJECTION",
@@ -293,7 +292,7 @@
       "VERCEL_VDC_REMOTE_CACHE_ENABLED"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/C3r9r5672ug7cwrACsBiDU8qehYD",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/B5GKQsLgw16RX9br4Gp9oPxqG87e",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
@@ -352,8 +351,8 @@
     "checks": {
       "deployment-alias": {
         "state": "succeeded",
-        "startedAt": 1795419863803,
-        "completedAt": 1795419864381
+        "startedAt": 1795422228778,
+        "completedAt": 1795422229516
       }
     }
   }
