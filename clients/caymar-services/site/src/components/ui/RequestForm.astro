@@ -307,7 +307,11 @@ const hidden = [
     appearance: none;
     width: 44px;
     height: 44px;
-    margin: -10px 0 0 -10px;
+    /* Operator's change, 2026-11-23: the box was pulled up 10px, and its ring
+       of page colour painted over the bottom border of the email field above
+       it in the short form. It now starts on its own row; the label is padded
+       down the same 10px so its first line still sits level with the box. */
+    margin: 0 0 0 -10px;
     border-radius: var(--radius);
     background: transparent;
     box-shadow:
@@ -332,6 +336,7 @@ const hidden = [
     text-transform: none;
     color: var(--color-foreground);
     line-height: 1.5;
+    padding-top: 10px;
   }
 
   .rq-consent .rq-err {
