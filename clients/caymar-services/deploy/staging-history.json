@@ -82,6 +82,15 @@
         "modifications: The roof photograph in 'Roofs we have finished' now wipes open as you sc",
         "modifications: Added page to page transitions, sections that rise in as you scroll (pho"
       ]
+    },
+    {
+      "at": "2026-11-23T11:14:50Z",
+      "deployment": "dpl_8Cu6Wb1EZonPka7sjoN4M3pzYTZY",
+      "url": "https://caymar-services-4bfhc8se4-kushalriqs-projects.vercel.app",
+      "commit": "32c3c5d6e38a9167488c3e355602f0c099345234",
+      "changes": [
+        "modifications: Caymar's gold logo now replaces the typed name in the header on every pa"
+      ]
     }
   ]
 }

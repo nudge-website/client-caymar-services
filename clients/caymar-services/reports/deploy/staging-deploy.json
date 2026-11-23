@@ -1,5 +1,5 @@
 {
-  "commit": "ebadb5e0954d45cb8d80bc6881add045508bcfc5",
+  "commit": "32c3c5d6e38a9167488c3e355602f0c099345234",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,36 +10,36 @@
     "automaticAliases": [
       "caymar-services-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1795426282793,
-    "buildingAt": 1795426284149,
+    "bootedAt": 1795432473719,
+    "buildingAt": 1795432474772,
     "buildSkipped": false,
-    "createdAt": 1795426282793,
+    "createdAt": 1795432473719,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1795426284149,
-      "timeToReady": 13259
+      "startTime": 1795432474772,
+      "timeToReady": 13916
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "ebadb5e0954d45cb8d80bc6881add045508bcfc5",
+      "sha": "32c3c5d6e38a9167488c3e355602f0c099345234",
       "repoId": 1418740015
     },
-    "id": "dpl_3FQnAW5B91MD53HF1RPawdLB4ct7",
-    "initReadyAt": 1795426297408,
+    "id": "dpl_8Cu6Wb1EZonPka7sjoN4M3pzYTZY",
+    "initReadyAt": 1795432488688,
     "name": "caymar-services",
     "meta": {
       "githubCommitAuthorName": "kushal",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "modifications: Removed the vertical line through the home page headline. It was a strip (studio server, kushal)",
+      "githubCommitMessage": "modifications: Caymar's gold logo now replaces the typed name in the header on every pa (studio server, kushal)",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-caymar-services",
-      "githubCommitSha": "ebadb5e0954d45cb8d80bc6881add045508bcfc5",
+      "githubCommitSha": "32c3c5d6e38a9167488c3e355602f0c099345234",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-caymar-services",
@@ -59,7 +59,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1795426297408,
+    "ready": 1795432488688,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -73,7 +73,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "caymar-services-9dwd0qga8-kushalriqs-projects.vercel.app",
+    "url": "caymar-services-4bfhc8se4-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -85,22 +85,22 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "caymar-services",
       "project_id": "prj_2V6GMDLLIralzi0ZMn9seoyHX2kH",
-      "deployment_id": "dpl_3FQnAW5B91MD53HF1RPawdLB4ct7",
+      "deployment_id": "dpl_8Cu6Wb1EZonPka7sjoN4M3pzYTZY",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "26.x",
     "lambdas": [
       {
-        "id": "bld_6uwqfcxx2",
-        "createdAt": 1795426280736,
+        "id": "bld_qd618klqg",
+        "createdAt": 1795432471744,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1795426280736,
+        "readyStateAt": 1795432471744,
         "output": []
       }
     ],
-    "aliasAssignedAt": 1795426297622,
+    "aliasAssignedAt": 1795432488878,
     "build": {
       "env": [
         "CI",
@@ -293,7 +293,7 @@
       "VERCEL_VDC_REMOTE_CACHE_ENABLED"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/3FQnAW5B91MD53HF1RPawdLB4ct7",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/8Cu6Wb1EZonPka7sjoN4M3pzYTZY",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
@@ -352,8 +352,8 @@
     "checks": {
       "deployment-alias": {
         "state": "succeeded",
-        "startedAt": 1795426282226,
-        "completedAt": 1795426282960
+        "startedAt": 1795432473145,
+        "completedAt": 1795432473859
       }
     }
   }
