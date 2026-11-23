@@ -335,7 +335,10 @@ const hidden = [
     letter-spacing: 0;
     text-transform: none;
     color: var(--color-foreground);
-    line-height: 1.5;
+    /* Operator's change, 2026-11-23: the consent line read as large as the
+       field labels; it is fine print, so it steps down below --text-label. */
+    font-size: 0.8125rem;
+    line-height: 1.45;
     padding-top: 10px;
   }
 
@@ -378,7 +381,7 @@ const hidden = [
   }
 
   .rq-short .rq-consent label {
-    font-size: var(--text-label);
+    font-size: 0.75rem;
     line-height: 1.4;
   }
 
