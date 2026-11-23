@@ -1,0 +1,59 @@
+{
+  "identity": {
+    "name": "Caymar Roofing",
+    "tagline": "Roof replacement and repair across seven Central Florida counties.",
+    "logo": "",
+    "colors": [
+      {
+        "role": "Background",
+        "hex": "#ffffff"
+      },
+      {
+        "role": "Text",
+        "hex": "#0b1f3a"
+      }
+    ],
+    "fonts": {
+      "heading": "Oswald",
+      "body": "Archivo"
+    }
+  },
+  "facts": {
+    "phone": "407-272-9966",
+    "email": "contact@caymarservices.com",
+    "address": "1290 Tropic Park Dr, Sanford, FL 32773",
+    "hours": [],
+    "website": "https://www.caymarservices.com/",
+    "booking_url": ""
+  },
+  "rules": [
+    "The paths Google has indexed: /roofing, /roofing/roof-replacement, /roofing/roof-repair, /roofing/roof-inspections, /roofing/storm-damage, /service-areas, /service-areas/<county>-county for all seven, /financing, /privacy-policy, /terms-of-use. Kept where the page survives, 301 otherwise",
+    "/es/ and its hreflang pairs: every page in Spanish at /es/<the English path>, built 2026-11-23 on the operator's instruction",
+    "Every field of the request form and the source data it passes (campaign, ad click, landing page), and the hand-off to Julio's database and the inbox",
+    "The navy and gold, the CGC licence shown the same way everywhere, the one tap from the hero button to the real form",
+    "Mail records on the domain (Microsoft 365) untouched at launch",
+    "Privacy policy and terms wording, written for this business, carried over",
+    "The financing wording: 'This is not a credit application', 'subject to credit approval', the application completed on the lender's secure portal",
+    "Never reference James's previous roofing company: not its name, its revenue or its history, anywhere on the site (questionnaire)",
+    "Any claim about experience or track record goes to the client for approval before it is used (questionnaire)",
+    "No financing rates, terms or payment amounts, anywhere (questionnaire)",
+    "Real people, real projects, real customers. No stock or AI-looking imagery (questionnaire)",
+    "Roofing first. The other divisions get one line near the bottom of the home page, and nothing competes with the solar marketing on caymarsolutionservices.com and @caymarsolar (questionnaire; report section 10 question 3)",
+    "Residential houses only, no mobile homes (questionnaire)",
+    "One phone number per page: 407-272-9966, Caymar Roofing (questionnaire; report R-03)",
+    "Financing referrals go through the same lead process as every other lead, tagged Lender Referral (questionnaire)"
+  ],
+  "sources": {
+    "identity.name": "site.yaml",
+    "identity.tagline": "site.yaml",
+    "identity.colors": "the built site",
+    "identity.fonts": "direction.md",
+    "facts.phone": "site.yaml",
+    "facts.email": "site.yaml",
+    "facts.address": "site.yaml",
+    "facts.website": "brief.md",
+    "rules": "brief.md"
+  },
+  "updated": "2026-11-23T11:10:43Z",
+  "updated_by": "studio"
+}
