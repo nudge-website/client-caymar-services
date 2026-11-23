@@ -1,0 +1,30 @@
+{
+  "listings": [],
+  "reviews": [],
+  "pulls": [
+    {
+      "at": "2026-11-23",
+      "source": "google",
+      "url": "https://www.google.com/maps/place/Caymar+Inc/@28.7460391,-81.2926431,17z/data=!3m1!4b1!4m6!3m5!1s0x88e76dcc2ea369f3:0x13bf4cabfeb10ea8!8m2!3d28.7460391!4d-81.2926431!16s%2Fg%2F11p1mdhk4y?hl=en&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "ok": false,
+      "found": 0,
+      "error": "Google Maps did not open a listing with reviews for this search (it showed https://www.google.com/maps/place/Caymar+Inc/@28.7460391,-81.2926431,17z/data=!3m1!4b1!4m6!3m5!1s0x88e76dcc2ea369f3:0x13). Pass --google with the listing's own link."
+    },
+    {
+      "at": "2026-11-23",
+      "source": "google",
+      "url": "https://www.google.com/maps/place/Caymar+Inc/@28.7460391,-81.2926431,17z/data=!3m1!4b1!4m6!3m5!1s0x88e76dcc2ea369f3:0x13bf4cabfeb10ea8!8m2!3d28.7460391!4d-81.2926431!16s%2Fg%2F11p1mdhk4y?hl=en&entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "ok": false,
+      "found": 0,
+      "error": "Google Maps did not open a listing with reviews for this search (it showed https://www.google.com/maps/place/Caymar+Inc/@28.7460391,-81.2926431,17z/data=!3m1!4b1!4m6!3m5!1s0x88e76dcc2ea369f3:0x13). Pass --google with the listing's own link."
+    },
+    {
+      "at": "2026-11-23",
+      "source": "google",
+      "url": "https://www.google.com/maps/place//@28.7460391,-81.2926431,17z?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
+      "ok": false,
+      "found": 0,
+      "error": "Google Maps did not open a listing with reviews for this search (it showed https://www.google.com/maps/place//@28.7460391,-81.2926431,17z?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D). Pass --google with the listing's own link."
+    }
+  ]
+}
