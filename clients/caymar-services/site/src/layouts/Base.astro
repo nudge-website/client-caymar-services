@@ -116,11 +116,20 @@ const ld = {
       const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (!still && "IntersectionObserver" in window) {
         document.documentElement.classList.add("js-motion");
+        /* Operator's change, 2026-11-23 ("where's the image here?"): a
+           photograph that wipes in starts at clip-path inset(0 100% 0 0), and
+           Chrome counts a target's own clip-path when it measures
+           intersection, so a fully clipped picture never "reached the screen"
+           and stayed invisible (the home page's finished metal roof). Each
+           block is now watched through an unclipped stand-in: a picture by
+           its parent, everything else by itself. */
+        const watched = new Map();
         const io = new IntersectionObserver(
           (entries) => {
             for (const e of entries) {
               if (e.isIntersecting) {
-                e.target.classList.add("is-in");
+                for (const el of watched.get(e.target) ?? []) el.classList.add("is-in");
+                watched.delete(e.target);
                 io.unobserve(e.target);
               }
             }
@@ -140,7 +149,12 @@ const ld = {
             const picture = el.matches("img, picture, figure") || (el.querySelector("img") && !el.querySelector("h2, h3, p"));
             el.classList.add(picture ? "reveal-wipe" : "reveal");
             el.style.setProperty("--i", String(Math.min(i, 6)));
-            io.observe(el);
+            const target = picture && el.parentElement ? el.parentElement : el;
+            if (!watched.has(target)) {
+              watched.set(target, []);
+              io.observe(target);
+            }
+            watched.get(target).push(el);
           });
         }
       }
