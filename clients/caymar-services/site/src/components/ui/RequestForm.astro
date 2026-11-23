@@ -236,12 +236,17 @@ const hidden = [
   }
 
   /* The required marker is an asterisk (operator's request, 2026-11-23);
-     aria-hidden, since every marked input carries the required attribute. */
+     aria-hidden, since every marked input carries the required attribute.
+     Set as a superscript (operator's request, 2026-11-23): raised with
+     position rather than vertical-align so the label's line height holds. */
   .rq-req {
-    margin-inline-start: 0.15rem;
+    position: relative;
+    top: -0.45em;
+    margin-inline-start: 0.1rem;
     font-family: var(--font-body);
-    font-size: var(--text-label);
-    font-weight: 500;
+    font-size: 0.8em;
+    font-weight: 600;
+    line-height: 0;
     letter-spacing: 0;
     text-transform: none;
     color: var(--color-orange-ink);
