@@ -100,9 +100,15 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
     overflow: hidden;
   }
 
+  /* Operator's change, 2026-11-23: overflow clipped. The photograph's
+     settle animation starts at scale(1.12), which pushed the image about 6%
+     past the left edge of this box, outside the navy fade, so an unshaded
+     strip of photograph (a bright palm trunk) showed as a vertical line
+     through the headline on arrival. */
   .hero-shot {
     position: relative;
     height: clamp(13rem, 52vw, 26rem);
+    overflow: hidden;
   }
 
   .hero-shot::after {
