@@ -1,5 +1,16 @@
 /*
- * Caymar Roofing, option "janney": Storm Black and Signal Orange.
+ * Caymar Roofing, option "janney", recoloured 2026-11-23 to Caymar's own
+ * navy #0B1F3A and gold #D4A72C (the operator asked for the colour scheme of
+ * caymarservices.com). The role names below (black, orange) now carry navy
+ * and gold. Contrast of the new pair, measured (WCAG 2.x):
+ *   gold #D4A72C on navy #0B1F3A        7.4:1   (text and fills on navy)
+ *   gold ink #87640F on white            5.4:1
+ *   gold ink #87640F on light #F4F6F8    5.0:1
+ *   steel #C5D1DF on panel #102D4A       9.1:1
+ *   muted #526071 on light #F4F6F8       5.9:1
+ * White type on the gold stays off: the gold carries navy type.
+ *
+ * What follows is the original note for the black and orange version.
  *
  * The feel is taken from the client's "Bold" reference (Janney Roofing):
  * near black grounds, one loud orange, tall condensed capitals, square
@@ -23,30 +34,33 @@
 
 :root {
   /* colour roles */
-  --color-black: #0e0e0e;
-  --color-char: #161616; /* raised panels on black */
-  --color-char-2: #222222;
-  --color-orange: #f07c1b;
-  --color-orange-hot: #ff8f33; /* hover on the orange fill */
-  --color-orange-ink: #b84a08; /* orange as text on light grounds */
-  --color-on-orange: #0e0e0e;
-  --color-steel: #b8b8b8; /* secondary text on black */
-  --color-concrete: #f3f2ef; /* the light alternate ground */
+  /* Caymar's own navy and gold, read off caymarservices.com's brand
+     stylesheet (option1-caymar-brand.css?v=9) on 2026-11-23 at the
+     operator's request. The role names stay; only the values changed. */
+  --color-black: #0b1f3a; /* navy: the dark ground */
+  --color-char: #102d4a; /* raised panels on navy */
+  --color-char-2: #163a63;
+  --color-orange: #d4a72c; /* gold: fills, and text on navy */
+  --color-orange-hot: #e3be55; /* hover on the gold fill */
+  --color-orange-ink: #87640f; /* gold as text on light grounds */
+  --color-on-orange: #0b1f3a;
+  --color-steel: #c5d1df; /* secondary text on navy */
+  --color-concrete: #f4f6f8; /* the light alternate ground */
   --color-paper: #ffffff;
 
   --color-background: #ffffff;
-  --color-foreground: #141414;
+  --color-foreground: #0b1f3a;
   --color-card: #ffffff;
-  --color-muted: #f3f2ef;
-  --color-muted-foreground: #555555;
-  --color-border: #d9d6cf;
+  --color-muted: #f4f6f8;
+  --color-muted-foreground: #526071;
+  --color-border: #dfe4ea;
   --color-rule-dark: rgb(255 255 255 / 0.14);
   --color-destructive: #b91c1c;
-  --color-ring: #b84a08;
+  --color-ring: #87640f;
 
   /* aliases for the old role names */
   --color-navy: var(--color-black);
-  --color-navy-deep: #080808;
+  --color-navy-deep: #07162b;
   --color-on-navy: #ffffff;
   --color-navy-soft: var(--color-steel);
   --color-secondary: var(--color-orange-ink);
@@ -100,10 +114,10 @@
 }
 
 @theme {
-  --color-black: #0e0e0e;
-  --color-orange: #f07c1b;
-  --color-orange-ink: #b84a08;
-  --color-concrete: #f3f2ef;
+  --color-black: #0b1f3a;
+  --color-orange: #d4a72c;
+  --color-orange-ink: #87640f;
+  --color-concrete: #f4f6f8;
   --font-head: "Oswald Variable", sans-serif;
   --font-body: "Archivo Variable", ui-sans-serif, sans-serif;
 }

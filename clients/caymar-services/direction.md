@@ -25,8 +25,9 @@ typography:
   font_override: true
   font_override_reason: "Set by the client's pick of the Janney option: tall condensed capitals are the reference's attitude. Oswald for everything that shouts, Archivo for reading. Both self hosted through fontsource."
 palette:
-  family: "storm black + signal orange, on white and concrete"
+  family: "Caymar navy + gold, on white and light grey (since 2026-11-23; was storm black + signal orange)"
   source: "client"
+  source_url: "https://www.caymarservices.com/assets/css/option1-caymar-brand.css?v=9"
 variation:
   theme_paradigm: "Hard banded light and dark"
   background: "Pure solid fields, hard section changes between black, white and concrete grey"
@@ -96,12 +97,23 @@ new colours, so a component that asks for "navy" gets black and "gold" gets
 orange. `design-system/caymar-services/MASTER.md` describes this system; the
 generated navy and gold one it replaced was removed.
 
-- Black #0E0E0E (grounds), char #161616 and #222222 (raised panels on black).
-- Orange #F07C1B as a fill and as text on black (6.99:1 both ways). On light
-  grounds orange text is the ink #B84A08 (5.22:1 on white, 4.66:1 on
-  concrete). White type never sits on the orange (2.76:1).
-- Steel #B8B8B8 for secondary text on black (9.12:1), concrete #F3F2EF as the
-  light alternate ground, muted text #555555 (6.66:1 on concrete).
+**Palette changed 2026-11-23, operator's request:** "change color scheme to
+the one on this website", caymarservices.com. Its brand stylesheet sets navy
+#0B1F3A and gold #D4A72C, so the layout, type and shapes below are unchanged
+and every "black" in this file now reads navy and every "orange" reads gold.
+The token role names (black, orange, orange-ink) were kept, so no component
+changed but the home hero's photo fade, which was written in raw black.
+
+- Navy #0B1F3A (grounds), panels #102D4A and #163A63 on navy, deep #07162B.
+- Gold #D4A72C as a fill and as text on navy (7.4:1), hover #E3BE55. On light
+  grounds gold text is the ink #87640F (5.4:1 on white, 5.0:1 on #F4F6F8).
+  Navy type on the gold, never white.
+- Steel #C5D1DF for secondary text on navy (9.1:1 on #102D4A), #F4F6F8 as the
+  light alternate ground, muted text #526071 (5.9:1 on it), borders #DFE4EA.
+
+The black and orange values it replaced, for the record: black #0E0E0E, char
+#161616 and #222222, orange #F07C1B (ink #B84A08), steel #B8B8B8, concrete
+#F3F2EF, muted #555555.
 - Square edges: one radius, 0px.
 
 ## Typography decision
@@ -319,7 +331,7 @@ The taste bans that bite hardest here:
 - No number without a source in brief.proof: no years in business, no jobs counted, no "24 hours" until it is in writing, no rates or amounts near financing.
 - No em or en dashes anywhere.
 - No two labels for one action; the phone is 407-272-9966 and nothing else.
-- No light orange text on a light ground: orange as text on white or concrete is the ink #B84A08; no white type on the orange.
+- No light gold text on a light ground: gold as text on white or light grey is the ink #87640F; no white type on the gold.
 - No three identical cards in a row; no eyebrows; numbers only on the process and path tabs, where they are an order; no scroll cues; no decorative dots.
 - No `filter` animation, no `transition: all`, no scroll listeners.
 - No hamburger: the links fit, and a menu you open is a step between the visitor and the form.

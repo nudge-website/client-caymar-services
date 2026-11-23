@@ -96,7 +96,8 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(to bottom, rgb(14 14 14 / 0) 45%, rgb(14 14 14 / 0.85) 85%, #0e0e0e 100%);
+    /* fades into the navy ground (#0b1f3a, the black token's value) */
+    background: linear-gradient(to bottom, rgb(11 31 58 / 0) 45%, rgb(11 31 58 / 0.85) 85%, #0b1f3a 100%);
   }
 
   .hero-shot :global(img) {
@@ -201,8 +202,8 @@ const [lead, tail] = cut > 0 ? [headline.slice(0, cut + 1), headline.slice(cut +
        the headline, so the type never sits on a busy sky */
     .hero-shot::after {
       background:
-        linear-gradient(to right, #0e0e0e 0%, rgb(14 14 14 / 0.88) 22%, rgb(14 14 14 / 0.25) 55%, rgb(14 14 14 / 0.1) 100%),
-        linear-gradient(to top, rgb(14 14 14 / 0.6) 0%, rgb(14 14 14 / 0) 30%);
+        linear-gradient(to right, #0b1f3a 0%, rgb(11 31 58 / 0.88) 22%, rgb(11 31 58 / 0.25) 55%, rgb(11 31 58 / 0.1) 100%),
+        linear-gradient(to top, rgb(11 31 58 / 0.6) 0%, rgb(11 31 58 / 0) 30%);
     }
 
     .hero-inner {
