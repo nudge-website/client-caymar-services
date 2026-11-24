@@ -1,147 +1,147 @@
-11:14:28 [content] Syncing content
-11:14:28 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/reviews"
-11:14:28 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/faqs"
-11:14:28 [content] Synced content
-11:14:28 [types] Generated 486ms
-11:14:28 [build] output: "static"
-11:14:28 [build] mode: "static"
-11:14:28 [build] directory: /home/ubuntu/studio-live/clients-src/caymar-services/clients/caymar-services/site/dist/
-11:14:28 [build] adapter: @astrojs/vercel
-11:14:28 [build] Collecting build info...
-11:14:28 [build] ✓ Completed in 540ms.
-11:14:28 [build] Building static entrypoints...
-11:14:30 [WARN] [astro-icon] Failed to load icons from "src/icons": ENOENT: no such file or directory, scandir 'src/icons/'
-11:14:30 [vite] ✓ built in 2.67s
-11:14:30 [build] ✓ Completed in 2.70s.
+12:24:19 [content] Syncing content
+12:24:19 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/faqs"
+12:24:19 [WARN] [glob-loader] No files found matching "**/*.yaml" in directory "src/content/reviews"
+12:24:19 [content] Synced content
+12:24:19 [types] Generated 799ms
+12:24:19 [build] output: "static"
+12:24:19 [build] mode: "static"
+12:24:19 [build] directory: /home/ubuntu/studio-live/clients-src/caymar-services/clients/caymar-services/site/dist/
+12:24:19 [build] adapter: @astrojs/vercel
+12:24:19 [build] Collecting build info...
+12:24:19 [build] ✓ Completed in 852ms.
+12:24:19 [build] Building static entrypoints...
+12:24:21 [WARN] [astro-icon] Failed to load icons from "src/icons": ENOENT: no such file or directory, scandir 'src/icons/'
+12:24:22 [vite] ✓ built in 3.27s
+12:24:22 [build] ✓ Completed in 3.31s.
 
  building client (vite) 
-11:14:30 [vite] transforming...
-11:14:30 [vite] ✓ 2 modules transformed.
-11:14:30 [vite] rendering chunks...
-11:14:30 [vite] ✓ built in 41ms
+12:24:22 [vite] transforming...
+12:24:22 [vite] ✓ 2 modules transformed.
+12:24:22 [vite] rendering chunks...
+12:24:22 [vite] ✓ built in 33ms
 
  generating static routes 
-11:14:30 ▶ src/pages/about.astro
-11:14:30   └─ /about/index.html (+35ms) 
-11:14:31 ▶ src/pages/about.astro
-11:14:31   └─ /es/about/index.html (+9ms) 
-11:14:31 λ src/pages/api/checklist/index.ts
-11:14:31   └─ /api/checklist (+1ms) 
-11:14:31 λ src/pages/api/request/index.ts
-11:14:31   └─ /api/request (+1ms) 
-11:14:31 ▶ src/pages/contact.astro
-11:14:31   └─ /contact/index.html (+7ms) 
-11:14:31 ▶ src/pages/contact.astro
-11:14:31   └─ /es/contact/index.html (+6ms) 
-11:14:31 ▶ src/pages/financing.astro
-11:14:31   └─ /es/financing/index.html (+6ms) 
-11:14:31 ▶ src/pages/financing.astro
-11:14:31   └─ /financing/index.html (+6ms) 
-11:14:31 ▶ src/pages/flagler-county.astro
-11:14:31   └─ /es/service-areas/flagler-county/index.html (+8ms) 
-11:14:31 ▶ src/pages/flagler-county.astro
-11:14:31   └─ /flagler-county/index.html (+6ms) 
-11:14:31 ▶ src/pages/flagler-county.astro
-11:14:31   └─ /service-areas/flagler-county/index.html (+13ms) 
-11:14:31 ▶ src/pages/index.astro
-11:14:31   └─ /es/index.html (+21ms) 
-11:14:31 ▶ src/pages/index.astro
-11:14:31   └─ /index.html (+14ms) 
-11:14:31 ▶ src/pages/lake-county.astro
-11:14:31   └─ /es/service-areas/lake-county/index.html (+11ms) 
-11:14:31 ▶ src/pages/lake-county.astro
-11:14:31   └─ /lake-county/index.html (+5ms) 
-11:14:31 ▶ src/pages/lake-county.astro
-11:14:31   └─ /service-areas/lake-county/index.html (+6ms) 
-11:14:31 ▶ src/pages/orange-county.astro
-11:14:31   └─ /es/service-areas/orange-county/index.html (+8ms) 
-11:14:31 ▶ src/pages/orange-county.astro
-11:14:31   └─ /orange-county/index.html (+6ms) 
-11:14:31 ▶ src/pages/orange-county.astro
-11:14:31   └─ /service-areas/orange-county/index.html (+5ms) 
-11:14:31 ▶ src/pages/osceola-county.astro
-11:14:31   └─ /es/service-areas/osceola-county/index.html (+5ms) 
-11:14:31 ▶ src/pages/osceola-county.astro
-11:14:31   └─ /osceola-county/index.html (+5ms) 
-11:14:31 ▶ src/pages/osceola-county.astro
-11:14:31   └─ /service-areas/osceola-county/index.html (+6ms) 
-11:14:31 ▶ src/pages/polk-county.astro
-11:14:31   └─ /es/service-areas/polk-county/index.html (+5ms) 
-11:14:31 ▶ src/pages/polk-county.astro
-11:14:31   └─ /polk-county/index.html (+4ms) 
-11:14:31 ▶ src/pages/polk-county.astro
-11:14:31   └─ /service-areas/polk-county/index.html (+4ms) 
-11:14:31 ▶ src/pages/privacy-policy.astro
-11:14:31   └─ /es/privacy-policy/index.html (+3ms) 
-11:14:31 ▶ src/pages/privacy-policy.astro
-11:14:31   └─ /privacy-policy/index.html (+2ms) 
-11:14:31 ▶ src/pages/roof-inspections.astro
-11:14:31   └─ /es/roofing/roof-inspections/index.html (+6ms) 
-11:14:31 ▶ src/pages/roof-inspections.astro
-11:14:31   └─ /roof-inspections/index.html (+5ms) 
-11:14:31 ▶ src/pages/roof-inspections.astro
-11:14:31   └─ /roofing/roof-inspections/index.html (+13ms) 
-11:14:31 ▶ src/pages/roof-repair.astro
-11:14:31   └─ /es/roofing/roof-repair/index.html (+5ms) 
-11:14:31 ▶ src/pages/roof-repair.astro
-11:14:31   └─ /roof-repair/index.html (+5ms) 
-11:14:31 ▶ src/pages/roof-repair.astro
-11:14:31   └─ /roofing/roof-repair/index.html (+5ms) 
-11:14:31 ▶ src/pages/roof-replacement.astro
-11:14:31   └─ /es/roofing/roof-replacement/index.html (+5ms) 
-11:14:31 ▶ src/pages/roof-replacement.astro
-11:14:31   └─ /roof-replacement/index.html (+5ms) 
-11:14:31 ▶ src/pages/roof-replacement.astro
-11:14:31   └─ /roofing/roof-replacement/index.html (+5ms) 
-11:14:31 ▶ src/pages/roofing.astro
-11:14:31   └─ /es/roofing/index.html (+6ms) 
-11:14:31 ▶ src/pages/roofing.astro
-11:14:31   └─ /roofing/index.html (+5ms) 
-11:14:31 ▶ src/pages/seminole-county.astro
-11:14:31   └─ /es/service-areas/seminole-county/index.html (+4ms) 
-11:14:31 ▶ src/pages/seminole-county.astro
-11:14:31   └─ /seminole-county/index.html (+4ms) 
-11:14:31 ▶ src/pages/seminole-county.astro
-11:14:31   └─ /service-areas/seminole-county/index.html (+5ms) 
-11:14:31 ▶ src/pages/service-areas.astro
-11:14:31   └─ /es/service-areas/index.html (+4ms) 
-11:14:31 ▶ src/pages/service-areas.astro
-11:14:31   └─ /service-areas/index.html (+5ms) 
-11:14:31 ▶ src/pages/storm-damage.astro
-11:14:31   └─ /es/roofing/storm-damage/index.html (+5ms) 
-11:14:31 ▶ src/pages/storm-damage.astro
-11:14:31   └─ /roofing/storm-damage/index.html (+10ms) 
-11:14:31 ▶ src/pages/storm-damage.astro
-11:14:31   └─ /storm-damage/index.html (+5ms) 
-11:14:31 ▶ src/pages/terms-of-use.astro
-11:14:31   └─ /es/terms-of-use/index.html (+2ms) 
-11:14:31 ▶ src/pages/terms-of-use.astro
-11:14:31   └─ /terms-of-use/index.html (+2ms) 
-11:14:31 ▶ src/pages/volusia-county.astro
-11:14:31   └─ /es/service-areas/volusia-county/index.html (+5ms) 
-11:14:31 ▶ src/pages/volusia-county.astro
-11:14:31   └─ /service-areas/volusia-county/index.html (+4ms) 
-11:14:31 ▶ src/pages/volusia-county.astro
-11:14:31   └─ /volusia-county/index.html (+4ms) 
-11:14:31 ✓ Completed in 417ms.
+12:24:22 ▶ src/pages/about.astro
+12:24:22   └─ /about/index.html (+40ms) 
+12:24:22 ▶ src/pages/about.astro
+12:24:22   └─ /es/about/index.html (+9ms) 
+12:24:22 λ src/pages/api/checklist/index.ts
+12:24:22   └─ /api/checklist (+1ms) 
+12:24:22 λ src/pages/api/request/index.ts
+12:24:22   └─ /api/request (+1ms) 
+12:24:22 ▶ src/pages/contact.astro
+12:24:22   └─ /contact/index.html (+18ms) 
+12:24:22 ▶ src/pages/contact.astro
+12:24:22   └─ /es/contact/index.html (+12ms) 
+12:24:22 ▶ src/pages/financing.astro
+12:24:22   └─ /es/financing/index.html (+7ms) 
+12:24:22 ▶ src/pages/financing.astro
+12:24:22   └─ /financing/index.html (+6ms) 
+12:24:22 ▶ src/pages/flagler-county.astro
+12:24:22   └─ /es/service-areas/flagler-county/index.html (+12ms) 
+12:24:23 ▶ src/pages/flagler-county.astro
+12:24:23   └─ /flagler-county/index.html (+8ms) 
+12:24:23 ▶ src/pages/flagler-county.astro
+12:24:23   └─ /service-areas/flagler-county/index.html (+10ms) 
+12:24:23 ▶ src/pages/index.astro
+12:24:23   └─ /es/index.html (+20ms) 
+12:24:23 ▶ src/pages/index.astro
+12:24:23   └─ /index.html (+25ms) 
+12:24:23 ▶ src/pages/lake-county.astro
+12:24:23   └─ /es/service-areas/lake-county/index.html (+15ms) 
+12:24:23 ▶ src/pages/lake-county.astro
+12:24:23   └─ /lake-county/index.html (+5ms) 
+12:24:23 ▶ src/pages/lake-county.astro
+12:24:23   └─ /service-areas/lake-county/index.html (+15ms) 
+12:24:23 ▶ src/pages/orange-county.astro
+12:24:23   └─ /es/service-areas/orange-county/index.html (+10ms) 
+12:24:23 ▶ src/pages/orange-county.astro
+12:24:23   └─ /orange-county/index.html (+11ms) 
+12:24:23 ▶ src/pages/orange-county.astro
+12:24:23   └─ /service-areas/orange-county/index.html (+17ms) 
+12:24:23 ▶ src/pages/osceola-county.astro
+12:24:23   └─ /es/service-areas/osceola-county/index.html (+12ms) 
+12:24:23 ▶ src/pages/osceola-county.astro
+12:24:23   └─ /osceola-county/index.html (+8ms) 
+12:24:23 ▶ src/pages/osceola-county.astro
+12:24:23   └─ /service-areas/osceola-county/index.html (+5ms) 
+12:24:23 ▶ src/pages/polk-county.astro
+12:24:23   └─ /es/service-areas/polk-county/index.html (+5ms) 
+12:24:23 ▶ src/pages/polk-county.astro
+12:24:23   └─ /polk-county/index.html (+4ms) 
+12:24:23 ▶ src/pages/polk-county.astro
+12:24:23   └─ /service-areas/polk-county/index.html (+4ms) 
+12:24:23 ▶ src/pages/privacy-policy.astro
+12:24:23   └─ /es/privacy-policy/index.html (+4ms) 
+12:24:23 ▶ src/pages/privacy-policy.astro
+12:24:23   └─ /privacy-policy/index.html (+3ms) 
+12:24:23 ▶ src/pages/roof-inspections.astro
+12:24:23   └─ /es/roofing/roof-inspections/index.html (+9ms) 
+12:24:23 ▶ src/pages/roof-inspections.astro
+12:24:23   └─ /roof-inspections/index.html (+24ms) 
+12:24:23 ▶ src/pages/roof-inspections.astro
+12:24:23   └─ /roofing/roof-inspections/index.html (+7ms) 
+12:24:23 ▶ src/pages/roof-repair.astro
+12:24:23   └─ /es/roofing/roof-repair/index.html (+6ms) 
+12:24:23 ▶ src/pages/roof-repair.astro
+12:24:23   └─ /roof-repair/index.html (+5ms) 
+12:24:23 ▶ src/pages/roof-repair.astro
+12:24:23   └─ /roofing/roof-repair/index.html (+9ms) 
+12:24:23 ▶ src/pages/roof-replacement.astro
+12:24:23   └─ /es/roofing/roof-replacement/index.html (+11ms) 
+12:24:23 ▶ src/pages/roof-replacement.astro
+12:24:23   └─ /roof-replacement/index.html (+6ms) 
+12:24:23 ▶ src/pages/roof-replacement.astro
+12:24:23   └─ /roofing/roof-replacement/index.html (+6ms) 
+12:24:23 ▶ src/pages/roofing.astro
+12:24:23   └─ /es/roofing/index.html (+11ms) 
+12:24:23 ▶ src/pages/roofing.astro
+12:24:23   └─ /roofing/index.html (+7ms) 
+12:24:23 ▶ src/pages/seminole-county.astro
+12:24:23   └─ /es/service-areas/seminole-county/index.html (+6ms) 
+12:24:23 ▶ src/pages/seminole-county.astro
+12:24:23   └─ /seminole-county/index.html (+6ms) 
+12:24:23 ▶ src/pages/seminole-county.astro
+12:24:23   └─ /service-areas/seminole-county/index.html (+4ms) 
+12:24:23 ▶ src/pages/service-areas.astro
+12:24:23   └─ /es/service-areas/index.html (+4ms) 
+12:24:23 ▶ src/pages/service-areas.astro
+12:24:23   └─ /service-areas/index.html (+12ms) 
+12:24:23 ▶ src/pages/storm-damage.astro
+12:24:23   └─ /es/roofing/storm-damage/index.html (+16ms) 
+12:24:23 ▶ src/pages/storm-damage.astro
+12:24:23   └─ /roofing/storm-damage/index.html (+6ms) 
+12:24:23 ▶ src/pages/storm-damage.astro
+12:24:23   └─ /storm-damage/index.html (+6ms) 
+12:24:23 ▶ src/pages/terms-of-use.astro
+12:24:23   └─ /es/terms-of-use/index.html (+8ms) 
+12:24:23 ▶ src/pages/terms-of-use.astro
+12:24:23   └─ /terms-of-use/index.html (+4ms) 
+12:24:23 ▶ src/pages/volusia-county.astro
+12:24:23   └─ /es/service-areas/volusia-county/index.html (+4ms) 
+12:24:23 ▶ src/pages/volusia-county.astro
+12:24:23   └─ /service-areas/volusia-county/index.html (+4ms) 
+12:24:23 ▶ src/pages/volusia-county.astro
+12:24:23   └─ /volusia-county/index.html (+4ms) 
+12:24:23 ✓ Completed in 583ms.
 
  generating optimized images 
-11:14:31   ▶ /_astro/brand-logo.BeBaRkov_1s1ffg.webp (reused cache entry) (+2ms) (1/12)
-11:14:31   ▶ /_astro/005.DrRuJwMX_1zgKQ9.webp (reused cache entry) (+2ms) (2/12)
-11:14:31   ▶ /_astro/brand-logo.BeBaRkov_Z1W7dRl.webp (reused cache entry) (+1ms) (3/12)
-11:14:31   ▶ /_astro/005.DrRuJwMX_1VHJEA.webp (reused cache entry) (+1ms) (4/12)
-11:14:31   ▶ /_astro/005.DrRuJwMX_Z1VfT6f.webp (reused cache entry) (+1ms) (5/12)
-11:14:31   ▶ /_astro/001.l_HZN7d8_6UbTs.webp (reused cache entry) (+1ms) (6/12)
-11:14:31   ▶ /_astro/005.DrRuJwMX_ZKq05c.webp (reused cache entry) (+1ms) (7/12)
-11:14:31   ▶ /_astro/001.l_HZN7d8_yknGm.webp (reused cache entry) (+1ms) (8/12)
-11:14:31   ▶ /_astro/001.l_HZN7d8_1E0pFx.webp (reused cache entry) (+0ms) (9/12)
-11:14:31   ▶ /_astro/001.l_HZN7d8_2hJ0wj.webp (reused cache entry) (+0ms) (10/12)
-11:14:31   ▶ /_astro/001.l_HZN7d8_Z13ukrP.webp (reused cache entry) (+0ms) (11/12)
-11:14:31   ▶ /_astro/001.l_HZN7d8_1N1f9q.webp (reused cache entry) (+0ms) (12/12)
-11:14:31 ✓ Completed in 6ms.
+12:24:23   ▶ /_astro/brand-logo.BeBaRkov_1s1ffg.webp (reused cache entry) (+1ms) (1/12)
+12:24:23   ▶ /_astro/005.DrRuJwMX_1zgKQ9.webp (reused cache entry) (+1ms) (2/12)
+12:24:23   ▶ /_astro/brand-logo.BeBaRkov_Z1W7dRl.webp (reused cache entry) (+0ms) (3/12)
+12:24:23   ▶ /_astro/005.DrRuJwMX_1VHJEA.webp (reused cache entry) (+1ms) (4/12)
+12:24:23   ▶ /_astro/005.DrRuJwMX_Z1VfT6f.webp (reused cache entry) (+0ms) (5/12)
+12:24:23   ▶ /_astro/001.l_HZN7d8_6UbTs.webp (reused cache entry) (+0ms) (6/12)
+12:24:23   ▶ /_astro/005.DrRuJwMX_ZKq05c.webp (reused cache entry) (+0ms) (7/12)
+12:24:23   ▶ /_astro/001.l_HZN7d8_yknGm.webp (reused cache entry) (+0ms) (8/12)
+12:24:23   ▶ /_astro/001.l_HZN7d8_1E0pFx.webp (reused cache entry) (+0ms) (9/12)
+12:24:23   ▶ /_astro/001.l_HZN7d8_2hJ0wj.webp (reused cache entry) (+0ms) (10/12)
+12:24:23   ▶ /_astro/001.l_HZN7d8_Z13ukrP.webp (reused cache entry) (+0ms) (11/12)
+12:24:23   ▶ /_astro/001.l_HZN7d8_1N1f9q.webp (reused cache entry) (+0ms) (12/12)
+12:24:23 ✓ Completed in 4ms.
 
-11:14:31 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
-11:14:31 [@astrojs/vercel] Copying static files to .vercel/output/static
-11:14:31 [build] 49 page(s) built in 3.76s
-11:14:31 [build] Complete!
+12:24:23 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+12:24:23 [@astrojs/vercel] Copying static files to .vercel/output/static
+12:24:23 [build] 49 page(s) built in 4.85s
+12:24:23 [build] Complete!
 

@@ -1,5 +1,5 @@
 {
-  "commit": "32c3c5d6e38a9167488c3e355602f0c099345234",
+  "commit": "fe455425bf7d92a4e9d7e2a1008c092376b3d7d1",
   "state": "READY",
   "deployment": {
     "alias": [
@@ -10,36 +10,36 @@
     "automaticAliases": [
       "caymar-services-git-main-kushalriqs-projects.vercel.app"
     ],
-    "bootedAt": 1795432473719,
-    "buildingAt": 1795432474772,
+    "bootedAt": 1795523066207,
+    "buildingAt": 1795523067995,
     "buildSkipped": false,
-    "createdAt": 1795432473719,
+    "createdAt": 1795523066207,
     "creator": {
       "uid": "jwm5nw7PfEq6ryplqodeBItp",
       "username": "kushalriq"
     },
     "deletedAt": null,
     "duration": {
-      "startTime": 1795432474772,
-      "timeToReady": 13916
+      "startTime": 1795523067995,
+      "timeToReady": 20706
     },
     "gitSource": {
       "type": "github",
       "ref": "main",
-      "sha": "32c3c5d6e38a9167488c3e355602f0c099345234",
+      "sha": "fe455425bf7d92a4e9d7e2a1008c092376b3d7d1",
       "repoId": 1418740015
     },
-    "id": "dpl_8Cu6Wb1EZonPka7sjoN4M3pzYTZY",
-    "initReadyAt": 1795432488688,
+    "id": "dpl_AUVRFZgTxZv7etY8jchR4KDfTqXd",
+    "initReadyAt": 1795523088701,
     "name": "caymar-services",
     "meta": {
       "githubCommitAuthorName": "kushal",
       "githubCommitAuthorEmail": "kushal@retainiq.io",
-      "githubCommitMessage": "modifications: Caymar's gold logo now replaces the typed name in the header on every pa (studio server, kushal)",
+      "githubCommitMessage": "modifications: The home page banner now reads 'Local. Licensed. Insured.' above the hea (studio server, kushal)",
       "githubCommitOrg": "nudge-website",
       "githubCommitRef": "main",
       "githubCommitRepo": "client-caymar-services",
-      "githubCommitSha": "32c3c5d6e38a9167488c3e355602f0c099345234",
+      "githubCommitSha": "fe455425bf7d92a4e9d7e2a1008c092376b3d7d1",
       "githubDeployment": "1",
       "githubOrg": "nudge-website",
       "githubRepo": "client-caymar-services",
@@ -59,7 +59,7 @@
       "framework": "astro"
     },
     "public": false,
-    "ready": 1795432488688,
+    "ready": 1795523088701,
     "readyState": "READY",
     "readySubstate": "STAGED",
     "regions": [
@@ -73,7 +73,7 @@
       "slug": "kushalriqs-projects"
     },
     "type": "LAMBDAS",
-    "url": "caymar-services-4bfhc8se4-kushalriqs-projects.vercel.app",
+    "url": "caymar-services-563nakc0p-kushalriqs-projects.vercel.app",
     "version": 2,
     "previewCommentsEnabled": true,
     "oidcTokenClaims": {
@@ -85,22 +85,22 @@
       "owner_id": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
       "project": "caymar-services",
       "project_id": "prj_2V6GMDLLIralzi0ZMn9seoyHX2kH",
-      "deployment_id": "dpl_8Cu6Wb1EZonPka7sjoN4M3pzYTZY",
+      "deployment_id": "dpl_AUVRFZgTxZv7etY8jchR4KDfTqXd",
       "environment": "preview",
       "plan": "pro"
     },
     "nodeVersion": "26.x",
     "lambdas": [
       {
-        "id": "bld_qd618klqg",
-        "createdAt": 1795432471744,
+        "id": "bld_clcsalitc",
+        "createdAt": 1795523063804,
         "entrypoint": ".",
         "readyState": "READY",
-        "readyStateAt": 1795432471744,
+        "readyStateAt": 1795523063804,
         "output": []
       }
     ],
-    "aliasAssignedAt": 1795432488878,
+    "aliasAssignedAt": 1795523088893,
     "build": {
       "env": [
         "CI",
@@ -154,6 +154,7 @@
         "VERCEL_IMMUTABLE_STATIC_REFCOUNT_ENABLED",
         "VERCEL_IMMUTABLE_STATIC_MARK_LIVE_UPLOADS_ONLY",
         "VERCEL_WRITE_BUILD_OUTPUT_CONFIG",
+        "VERCEL_NEXT_ADAPTER_PRERENDER_BYPASS_POLICIES",
         "VERCEL_ENABLE_FUNCTION_CONFIGS_WORKER",
         "VERCEL_USE_HASHED_ISR_CACHE_KEY",
         "VERCEL_ENABLE_STAGED_BUILD_CONTAINER_ROLLOUT",
@@ -293,7 +294,7 @@
       "VERCEL_VDC_REMOTE_CACHE_ENABLED"
     ],
     "functions": null,
-    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/8Cu6Wb1EZonPka7sjoN4M3pzYTZY",
+    "inspectorUrl": "https://vercel.com/kushalriqs-projects/caymar-services/AUVRFZgTxZv7etY8jchR4KDfTqXd",
     "isInConcurrentBuildsQueue": false,
     "isInSystemBuildsQueue": false,
     "ownerId": "team_3sLiCfWtTUqFQHE5X9RBs8sb",
@@ -347,13 +348,6 @@
           "configuration": "SKIP_NAMESPACE_QUEUE"
         },
         "elasticConcurrency": "PROJECT_SETTING"
-      }
-    },
-    "checks": {
-      "deployment-alias": {
-        "state": "succeeded",
-        "startedAt": 1795432473145,
-        "completedAt": 1795432473859
       }
     }
   }

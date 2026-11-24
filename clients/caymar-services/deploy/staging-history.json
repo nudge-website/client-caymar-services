@@ -91,6 +91,15 @@
       "changes": [
         "modifications: Caymar's gold logo now replaces the typed name in the header on every pa"
       ]
+    },
+    {
+      "at": "2026-11-24T12:24:51Z",
+      "deployment": "dpl_AUVRFZgTxZv7etY8jchR4KDfTqXd",
+      "url": "https://caymar-services-563nakc0p-kushalriqs-projects.vercel.app",
+      "commit": "fe455425bf7d92a4e9d7e2a1008c092376b3d7d1",
+      "changes": [
+        "modifications: The home page banner now reads 'Local. Licensed. Insured.' above the hea"
+      ]
     }
   ]
 }
