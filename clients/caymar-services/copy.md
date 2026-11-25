@@ -1,6 +1,6 @@
 ---
 slug: "caymar-services"
-rendered_from: "5728fc410aee"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "612260418395"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "inspection", label: "Get a Free Roof Inspection", target: "#request", intent: "request an inspection or estimate", primary: true }
   - { key: "call", label: "Call Caymar Roofing", target: "tel:+14072729966", intent: "speak to someone now", primary: false }
@@ -107,7 +107,6 @@ item: Volusia County
 item: Lake County
 item: Polk County
 item: Flagler County
-note: We work on residential and commercial roofs. We do not roof mobile homes.
 
 ### Section 8: checklist (signup-band)
 headline: Not ready to book yet?

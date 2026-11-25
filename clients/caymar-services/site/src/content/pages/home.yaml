@@ -143,7 +143,6 @@ sections:
       - title: "Flagler County"
         href: "/service-areas/flagler-county/"
     label: "Our office"
-    note: "{facts.houses}"
 
   - id: checklist
     kind: signup-band

@@ -117,7 +117,6 @@ sections:
       - title: "Condado de Flagler"
         href: "/es/service-areas/flagler-county/"
     label: "Nuestra oficina"
-    note: "{facts.houses}"
 
   - id: checklist
     kind: signup-band

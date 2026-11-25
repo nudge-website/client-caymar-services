@@ -48,7 +48,7 @@ const t = (x: string | undefined) => fact(site, x);
     </ul>
     <div class="areas-notes">
       <p>{t("{facts.houses}")}</p>
-      <p>{t(s.note)}</p>
+      {s.note && <p>{t(s.note)}</p>}
     </div>
   </div>
 </section>

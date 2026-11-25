@@ -126,15 +126,37 @@ const lead = s.images[0];
       gap: var(--space-3xl);
     }
 
+    /* The photograph's bottom edge meets the lower frame's (operator's
+       change, 2026-11-25). The grid has a third row for the caption; the
+       figure spans all three and passes them to its plate and caption
+       (subgrid), so the plate fills the height of the two frames and the
+       caption sits below. The caption stays inside the figure, which the
+       scroll wipe clips. */
     .work-grid {
       grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
-      grid-template-rows: 1fr 1fr;
+      grid-template-rows: 1fr 1fr auto;
       column-gap: var(--space-2xl);
       row-gap: var(--space-xl);
     }
 
     .work-lead {
+      grid-row: 1 / span 3;
+      display: grid;
+      grid-template-rows: subgrid;
+    }
+
+    .work-plate {
       grid-row: 1 / span 2;
+      min-height: 0;
+    }
+
+    .work-plate :global(img) {
+      height: 100%;
+    }
+
+    .work-lead figcaption {
+      grid-row: 3;
+      margin-top: 0;
     }
   }
 </style>
