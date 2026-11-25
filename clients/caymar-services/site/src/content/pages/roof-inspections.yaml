@@ -45,12 +45,8 @@ sections:
         body: "Nothing."
       - title: "What it commits you to"
         body: "Nothing. The answer is yours whoever does the work."
-      - title: "How long we are there"
-        body: "[time on site to be confirmed by Caymar]"
       - title: "Whether you need to be home"
-        body: "[to be confirmed by Caymar]"
-      - title: "Who comes"
-        body: "[the inspector's name and photograph, to follow]"
+        body: "Caymar Solution Services, our call centre, books the inspection at a time you are home."
 
   - id: receive
     kind: split-standin

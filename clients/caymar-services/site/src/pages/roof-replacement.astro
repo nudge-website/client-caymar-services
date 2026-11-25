@@ -16,7 +16,6 @@ import Base from "../layouts/Base.astro";
 import { fact, byId } from "../lib/content";
 import ReplHead from "../components/sections/roof-replacement-head.astro";
 import ReplSteps from "../components/sections/roof-replacement-steps.astro";
-import ReplMaterials from "../components/sections/roof-replacement-materials.astro";
 import ReplPrice from "../components/sections/roof-replacement-price.astro";
 import ReplPaid from "../components/sections/roof-replacement-paid.astro";
 import ReplQuestions from "../components/sections/roof-replacement-questions.astro";
@@ -34,7 +33,6 @@ const t = (x: string | undefined) => fact(site, x);
 <Base page="roof-replacement" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
   <ReplHead site={site} s={s.head} />
   <ReplSteps site={site} s={s.steps} />
-  <ReplMaterials site={site} s={s.materials} />
   <ReplPrice site={site} s={s.price} />
   <ReplPaid site={site} s={s.paid} />
   <ReplQuestions site={site} s={s.questions} />

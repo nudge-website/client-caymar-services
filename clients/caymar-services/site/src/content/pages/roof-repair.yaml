@@ -18,7 +18,7 @@ sections:
   - id: steps
     kind: rhythm-timeline
     headline: "How a repair goes."
-    lede: "[typical time for a repair to be confirmed by Caymar]"
+    lede: ""
     items:
       - title: "Free inspection"
         body: "From the roof and from the attic where we can reach it. Water rarely comes in directly above the stain."

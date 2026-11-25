@@ -83,7 +83,7 @@ sections:
       - src: "../../assets/001.webp"
         alt: "Aerial view of a two storey white house with a standing seam metal roof,
           solar panels and a pool"
-        caption: "Standing seam metal roof, [town to be confirmed]."
+        caption: "Standing seam metal roof."
     items:
       - title: "A finished shingle roof, from the street"
         placeholder: true
@@ -97,10 +97,9 @@ sections:
       - title: "{facts.licence_kind}"
         body: "{facts.licence}"
       - title: "{facts.insured}"
-        body: "[carrier and cover to be confirmed by Caymar]"
       - title: "{facts.warranty}"
         body: "{facts.warranty_wording}"
-      - title: "Houses only"
+      - title: "Residential & Commercial"
         body: "{facts.houses}"
 
   - id: process
@@ -126,7 +125,7 @@ sections:
   - id: areas
     kind: county-split
     headline: "Seven Central Florida counties."
-    lede: "From our office in Sanford, we roof houses across {facts.counties}
+    lede: "From our office in Sanford, we provide residential and commercial roofing across {facts.counties}
       counties."
     items:
       - title: "Orange County"
@@ -144,7 +143,7 @@ sections:
       - title: "Flagler County"
         href: "/service-areas/flagler-county/"
     label: "Our office"
-    note: "Towns we work in most: [list to follow from Caymar]."
+    note: "{facts.houses}"
 
   - id: checklist
     kind: signup-band

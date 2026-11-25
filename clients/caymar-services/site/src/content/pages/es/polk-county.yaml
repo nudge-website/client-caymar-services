@@ -13,12 +13,6 @@ sections:
       - title: "Un techo que Caymar terminó en el condado de Polk, fotografiado"
         placeholder: true
 
-  - id: towns
-    kind: ruled-index
-    headline: "Dónde trabajamos en el condado de Polk."
-    lede: "[los pueblos y vecindarios donde Caymar trabaja más, por confirmar con Caymar]"
-    placeholder: true
-
   - id: jobs
     kind: layered-frames
     headline: "Techos que hemos terminado en el condado de Polk."

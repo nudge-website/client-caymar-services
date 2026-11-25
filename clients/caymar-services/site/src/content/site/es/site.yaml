@@ -17,8 +17,14 @@ nav:
   - { href: "/es/financing/", label: "Financiamiento", key: "financing" }
   - { href: "/es/service-areas/", label: "Áreas de servicio", key: "service-areas" }
   - { href: "/es/about/", label: "Nosotros", key: "about" }
+social:
+  - { href: "https://www.instagram.com/caymarroofing/", label: "@caymarroofing", key: "instagram" }
+  - { href: "https://www.facebook.com/share/1ESDBHMfhQ/", label: "Facebook · Caymar Roofing", key: "facebook" }
+  - { href: "https://www.instagram.com/caymarsolar/", label: "@caymarsolar", key: "instagram" }
+  - { href: "https://www.instagram.com/caymar.inc/", label: "@caymar.inc", key: "instagram" }
+  - { href: "https://www.instagram.com/caymarsolutionservices/", label: "@caymarsolutionservices", key: "instagram" }
 footer:
-  line: "Reemplazo, reparación e inspección de techos y daños por tormenta para casas habitadas por sus dueños en los condados de Orange, Seminole, Osceola, Volusia, Lake, Polk y Flagler."
+  line: "Reemplazo, reparación e inspección de techos residenciales y comerciales, y daños por tormenta, en los condados de Orange, Seminole, Osceola, Volusia, Lake, Polk y Flagler. No trabajamos techos de casas móviles."
   pages:
     - { href: "/es/", label: "Inicio", key: "home" }
     - { href: "/es/roofing/", label: "Techos", key: "roofing" }
@@ -44,6 +50,10 @@ ui:
   skip: "Saltar al contenido principal"
   home_label: "{site.name}, inicio"
   main_nav: "Principal"
+  social_caption: "Siga a nuestras empresas"
+  follow_roofing: "Siga a Caymar Roofing"
+  dbpr_verify: "Verificar licencias de contratistas en Florida (DBPR)"
+  new_tab: "se abre en una pestaña nueva"
   footer_nav: "Pie de página"
   lang_short: "ES"
   lang_current: "Español, esta página"
@@ -54,21 +64,24 @@ voice:
   tone: "Tranquilo, claro y específico. Un vecino que sabe de techos, no un vendedor después de una tormenta."
   reading_level: "Grado 7 a 8"
 facts:
+  # The two state records Caymar's live site links to (James, 2026-11-10).
+  ccc_url: "https://www.myfloridalicense.com/LicenseDetail.asp?SID=&id=b75d4324d0cd13e0cdb6e64b26351a58"
+  dbpr_url: "https://www.myfloridalicense.com/wl11.asp?mode=0"
   licence: "Licencia de Florida CGC1533497"
   licence_kind: "Contratista general certificado de Florida"
-  ccc: "[número de licencia de techado de Florida por confirmar]"
+  ccc: "Licencia de techado #CCC1333559"
   insured: "Totalmente asegurados"
   warranty: "garantía de mano de obra de 1 año"
   # The same, capitalised, where it opens a title or a sentence.
   warranty_title: "Garantía de mano de obra de 1 año"
-  warranty_wording: "[texto final de la garantía por confirmar con Caymar]"
-  houses: "Solo casas habitadas por sus dueños. No trabajamos techos de casas móviles."
+  warranty_wording: "Pida a nuestro equipo los términos por escrito de la garantía de mano de obra."
+  houses: "Trabajamos en techos residenciales y comerciales. No trabajamos techos de casas móviles."
   counties: "Orange, Seminole, Osceola, Volusia, Lake, Polk y Flagler"
   lender: "Smart Home PRO"
-  callback: "[hora de devolución de llamada por confirmar por escrito]"
+  callback: ""
   form_note: "Los campos marcados con * deben llenarse. Por favor no escriba números de Seguro Social, fechas de nacimiento, ingresos ni datos bancarios o de tarjetas."
   consent: "Acepto que Caymar me contacte sobre esta solicitud por teléfono, mensaje de texto o correo electrónico. Pueden aplicarse cargos por mensajes y datos. El consentimiento no es una condición de compra. Vea la política de privacidad."
-  form_sent: "Gracias. Su solicitud está con Caymar Solution Services, nuestro centro de llamadas, y le devolverán la llamada [hora de devolución de llamada por confirmar por escrito]."
+  form_sent: "Gracias. Su solicitud está con Caymar Solution Services, nuestro centro de llamadas, y le devolverán la llamada."
   form_error: "Algo salió mal al enviar esto. Por favor llame al 407-272-9966 y lo tomamos por teléfono."
   required: "*"
   stand_in: "En lugar de una fotografía de Caymar. No se muestra en el sitio publicado."

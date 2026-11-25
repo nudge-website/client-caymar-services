@@ -38,7 +38,7 @@ sections:
   - id: documents
     kind: split-standin
     headline: "What we document for you."
-    lede: "Every storm inspection ends with a written record you keep, whoever does the work. [contents to be confirmed by Caymar]"
+    lede: "Every storm inspection ends with a written record you keep, whoever does the work."
     list:
       - "Photographs of every slope, from the ground and from the roof"
       - "Missing, lifted and creased shingles or cracked tiles, marked where they are"
@@ -72,7 +72,7 @@ sections:
       - title: "What if the damage is not worth a claim?"
         body: "We tell you that too, and give you the price of the repair so you can decide whether to pay it yourself."
       - title: "Do you work on mobile homes?"
-        body: "No. Caymar Roofing works on houses only."
+        body: "{facts.houses}"
       - title: "Which areas do you cover?"
         body: "{facts.counties} counties, from our office in Sanford."
       - title: "Can I pay over time?"

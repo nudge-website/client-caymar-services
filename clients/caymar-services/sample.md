@@ -95,14 +95,19 @@ projects only).
 - Roof inspections: a Caymar inspection report, photographed.
 
 **Bracketed facts waiting on Caymar**
-- The call back time, which can only be published once Caymar commits to it in writing (four places, each "[call back time to be confirmed in writing]").
-- The final warranty wording (credentials band; the cash route's small print).
-- The insurance carrier and cover (credentials band).
-- The town for the aerial roof photograph.
-- The towns Caymar works in most, per county.
-- What exactly a storm inspection report contains.
-- Time on site for an inspection, whether the homeowner needs to be home, and who comes.
-- The Florida roofing (CCC) licence number, not shown at all until it arrives.
+None is shown any more (2026-11-25). Each was given the wording Caymar's own
+developers published on their live site, or was taken off the page until Caymar
+sends it:
+- The call back time: off the page; the call centre "calls you back".
+- The warranty wording: "Ask our team for the written terms of the workmanship warranty."
+- The insurance carrier and cover: off the page; "Fully insured" stays.
+- The town for the aerial roof photograph: off the caption.
+- The towns Caymar works in most: the county pages' towns section is off until they arrive.
+- What a storm inspection report contains: the bracket is off; the list stays.
+- Time on site and who comes: off the inspection page; whether you need to be home now reads as the call centre booking a time you are home.
+- The team on the About page and why James started Caymar: off the page until written with James.
+- The materials Caymar installs: the roof replacement page's materials section is off until Caymar names them.
+- The Florida roofing (CCC) licence: arrived, CCC1333559, in the credentials band.
 
 **Stand ins of other kinds**
 - The wordmark "Caymar Roofing" is type set; the logo file is with Julio.

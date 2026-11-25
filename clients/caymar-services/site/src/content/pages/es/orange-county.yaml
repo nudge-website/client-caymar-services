@@ -13,12 +13,6 @@ sections:
       - title: "Un techo que Caymar terminó en el condado de Orange, en foto"
         placeholder: true
 
-  - id: towns
-    kind: ruled-index
-    headline: "Dónde trabajamos en el condado de Orange."
-    lede: "[los pueblos y vecindarios donde Caymar trabaja más, pendientes, los enviará Caymar]"
-    placeholder: true
-
   - id: jobs
     kind: layered-frames
     headline: "Techos que hemos terminado en el condado de Orange."

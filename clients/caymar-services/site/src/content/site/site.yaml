@@ -27,8 +27,14 @@ nav:
   - { href: "/financing/", label: "Financing", key: "financing" }
   - { href: "/service-areas/", label: "Service areas", key: "service-areas" }
   - { href: "/about/", label: "About", key: "about" }
+social:
+  - { href: "https://www.instagram.com/caymarroofing/", label: "@caymarroofing", key: "instagram" }
+  - { href: "https://www.facebook.com/share/1ESDBHMfhQ/", label: "Facebook · Caymar Roofing", key: "facebook" }
+  - { href: "https://www.instagram.com/caymarsolar/", label: "@caymarsolar", key: "instagram" }
+  - { href: "https://www.instagram.com/caymar.inc/", label: "@caymar.inc", key: "instagram" }
+  - { href: "https://www.instagram.com/caymarsolutionservices/", label: "@caymarsolutionservices", key: "instagram" }
 footer:
-  line: "Roof replacement, repair, inspections and storm damage for owner-occupied houses in Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties."
+  line: "Residential and commercial roof replacement, repair, inspections and storm-damage services in Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. We do not roof mobile homes."
   pages:
     - { href: "/", label: "Home", key: "home" }
     - { href: "/roofing/", label: "Roofing", key: "roofing" }
@@ -59,6 +65,10 @@ ui:
   home_label: "{site.name}, home"
   main_nav: "Main"
   footer_nav: "Footer"
+  social_caption: "Follow our companies"
+  follow_roofing: "Follow Caymar Roofing"
+  dbpr_verify: "Verify contractor licenses with Florida DBPR"
+  new_tab: "opens in a new tab"
   lang_short: "EN"
   lang_current: "English, this page"
   switch_short: "ES"
@@ -68,19 +78,22 @@ voice:
   tone: "Calm, plain and specific. A neighbour who knows roofs, not a salesman after a storm."
   reading_level: "Grade 7 to 8"
 facts:
+  # The two state records Caymar's live site links to (James, 2026-11-10).
+  ccc_url: "https://www.myfloridalicense.com/LicenseDetail.asp?SID=&id=b75d4324d0cd13e0cdb6e64b26351a58"
+  dbpr_url: "https://www.myfloridalicense.com/wl11.asp?mode=0"
   licence: "FL License CGC1533497"
   licence_kind: "Florida certified general contractor"
-  ccc: "[Florida roofing licence number to follow]"
+  ccc: "Roofing License #CCC1333559"
   insured: "Fully insured"
   warranty: "1 year workmanship warranty"
-  warranty_wording: "[final warranty wording to follow from Caymar]"
-  houses: "Owner-occupied houses only. We do not roof mobile homes."
+  warranty_wording: "Ask our team for the written terms of the workmanship warranty."
+  houses: "We work on residential and commercial roofs. We do not roof mobile homes."
   counties: "Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler"
   lender: "Smart Home PRO"
-  callback: "[call back time to be confirmed in writing]"
+  callback: ""
   form_note: "Fields marked * must be filled in. Please do not enter Social Security numbers, dates of birth, income, bank or card details."
   consent: "I agree that Caymar may contact me about this request by phone, text message or email. Message and data rates may apply. Consent is not a condition of purchase. See the privacy policy."
-  form_sent: "Thank you. Your request is with Caymar Solution Services, our call centre, and they will call you back [call back time to be confirmed in writing]."
+  form_sent: "Thank you. Your request is with Caymar Solution Services, our call centre, and they will call you back."
   form_error: "Something went wrong sending this. Please call 407-272-9966 and we will take it over the phone."
   required: "*"
   stand_in: "Stand in for a photograph from Caymar. Not shown on the live site."

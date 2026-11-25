@@ -26,7 +26,7 @@ sections:
         href: "mailto:contact@caymarservices.com"
       - title: "Oficina"
         body: "{site.address}"
-    note: "Trabajamos en techos de casas en {facts.counties} condados. {facts.houses}"
+    note: "Trabajamos en los condados de {facts.counties}. {facts.houses}"
 
   - id: next
     kind: rhythm-timeline

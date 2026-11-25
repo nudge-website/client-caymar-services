@@ -33,7 +33,7 @@ sections:
   - id: documents
     kind: split-standin
     headline: "Lo que documentamos para usted."
-    lede: "Cada inspección por tormenta termina con un registro por escrito que usted conserva, sin importar quién haga el trabajo. [contenido por confirmar con Caymar]"
+    lede: "Cada inspección por tormenta termina con un registro por escrito que usted conserva, sin importar quién haga el trabajo."
     list:
       - "Fotos de cada lado del techo, desde el suelo y desde el techo"
       - "Tejas asfálticas que faltan, levantadas o dobladas, o tejas rotas, marcadas donde están"

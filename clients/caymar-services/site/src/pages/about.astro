@@ -14,7 +14,6 @@ import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { fact, byId } from "../lib/content";
 import AboutOpening from "../components/sections/about-opening.astro";
-import AboutPeople from "../components/sections/about-people.astro";
 import AboutStandard from "../components/sections/about-standard.astro";
 import AboutCredentials from "../components/sections/about-credentials.astro";
 import AboutRequest from "../components/sections/about-request.astro";
@@ -30,7 +29,6 @@ const t = (x: string | undefined) => fact(site, x);
 
 <Base page="about" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
   <AboutOpening site={site} s={s.opening} />
-  <AboutPeople site={site} s={s.people} />
   <AboutStandard site={site} s={s.standard} />
   <AboutCredentials site={site} s={s.credentials} />
   <AboutRequest site={site} s={s.request} />

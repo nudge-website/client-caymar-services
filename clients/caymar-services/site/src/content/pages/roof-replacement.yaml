@@ -20,7 +20,7 @@ sections:
   - id: steps
     kind: rhythm-timeline
     headline: "What happens, from inspection to final sign off."
-    lede: "Most of the waiting is paperwork. The roof itself goes quickly once the permit is in. [typical time on the roof to be confirmed by Caymar]"
+    lede: "Most of the waiting is paperwork. The roof itself goes quickly once the permit is in."
     items:
       - title: "Free inspection"
         body: "We go over every slope and into the attic where we can reach it, and photograph what we find."
@@ -38,22 +38,6 @@ sections:
         body: "Old material hauled away and the yard swept for nails before we leave."
       - title: "Final inspection"
         body: "The county inspects the finished roof and closes the permit. Your {facts.warranty} starts here."
-
-  - id: materials
-    kind: bento
-    headline: "The materials we install."
-    lede: "[the roof types and manufacturers Caymar installs, to follow from Caymar]"
-    placeholder: true
-    items:
-      - title: "Shingle"
-        body: "[to be confirmed by Caymar]"
-        placeholder: true
-      - title: "Tile"
-        body: "[to be confirmed by Caymar]"
-        placeholder: true
-      - title: "Metal"
-        body: "[to be confirmed by Caymar]"
-        placeholder: true
 
   - id: price
     kind: fact-table
@@ -88,7 +72,7 @@ sections:
       - title: "How do I know it needs replacing and not repairing?"
         body: "The inspection shows you. If the damage is in one area and the rest of the roof is sound, a repair is the honest answer and we will say so."
       - title: "Do I need to be home while the work is done?"
-        body: "No, but someone needs to be reachable, and cars should be out of the garage and driveway on tear off day. [to be confirmed by Caymar]"
+        body: "No, but someone needs to be reachable, and cars should be out of the garage and driveway on tear off day."
       - title: "Can insurance pay for a new roof?"
         body: "If a storm caused the damage and your policy covers it, it may. Your insurer decides. We give you the photographs and findings to file with."
       - title: "Can I pay over time?"

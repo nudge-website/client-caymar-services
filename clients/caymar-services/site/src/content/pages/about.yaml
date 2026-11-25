@@ -12,28 +12,10 @@ sections:
   - id: opening
     kind: off-grid-editorial
     headline: "A Sanford roofing company, with its name on every roof."
-    lede: "Caymar Roofing replaces and repairs roofs on houses across seven Central Florida counties, from an office in Sanford."
-    body:
-      - "[Why James started Caymar Roofing, in his own words. To be written with James and approved by Caymar before it is published.]"
-    placeholder: true
+    lede: "Caymar Roofing replaces and repairs residential and commercial roofs across seven Central Florida counties, from an office in Sanford."
+    body: []
     items:
       - title: "James, photographed on a Caymar job"
-        placeholder: true
-
-  - id: people
-    kind: layered-frames
-    headline: "The people who come to your house."
-    lede: "Every name here is someone you may speak to or meet on the roof."
-    placeholder: true
-    items:
-      - title: "James [surname to be confirmed]"
-        body: "Founder. [role and one detail, to be approved by James]"
-        placeholder: true
-      - title: "[name to follow]"
-        body: "[role, to follow from Caymar]"
-        placeholder: true
-      - title: "[name to follow]"
-        body: "[role, to follow from Caymar]"
         placeholder: true
 
   - id: standard
@@ -50,7 +32,7 @@ sections:
         body: "We are a roofing contractor, not a public adjuster. We document the damage; your insurer decides."
       - title: "No surprises on financing"
         body: "We never ask for credit details on this website. Any application is made on the lender's secure portal."
-      - title: "Houses only"
+      - title: "Residential & Commercial"
         body: "{facts.houses}"
 
   - id: credentials
@@ -60,10 +42,9 @@ sections:
       - title: "{facts.licence_kind}"
         body: "{facts.licence}"
       - title: "{facts.insured}"
-        body: "[carrier and cover to be confirmed by Caymar]"
       - title: "{facts.warranty}"
         body: "{facts.warranty_wording}"
-      - title: "Houses only"
+      - title: "Residential & Commercial"
         body: "{facts.houses}"
 
   - id: request

@@ -6,7 +6,7 @@ sections:
   - id: head
     kind: type-head
     headline: "Siete condados de Florida Central, una oficina en Sanford."
-    lede: "Reemplazamos y reparamos techos de casas en los condados de {facts.counties}."
+    lede: "Reemplazamos y reparamos techos residenciales y comerciales en los condados de {facts.counties}."
     cta: inspection
 
   - id: counties
@@ -16,25 +16,25 @@ sections:
     items:
       - title: "Condado de Orange"
         href: "/es/service-areas/orange-county/"
-        body: "[pueblos pendientes, los enviará Caymar]"
+        body: ""
       - title: "Condado de Seminole"
         href: "/es/service-areas/seminole-county/"
-        body: "Aquí está nuestra oficina de Sanford. [pueblos pendientes, los enviará Caymar]"
+        body: "Aquí está nuestra oficina de Sanford."
       - title: "Condado de Osceola"
         href: "/es/service-areas/osceola-county/"
-        body: "[pueblos pendientes, los enviará Caymar]"
+        body: ""
       - title: "Condado de Volusia"
         href: "/es/service-areas/volusia-county/"
-        body: "[pueblos pendientes, los enviará Caymar]"
+        body: ""
       - title: "Condado de Lake"
         href: "/es/service-areas/lake-county/"
-        body: "[pueblos pendientes, los enviará Caymar]"
+        body: ""
       - title: "Condado de Polk"
         href: "/es/service-areas/polk-county/"
-        body: "[pueblos pendientes, los enviará Caymar]"
+        body: ""
       - title: "Condado de Flagler"
         href: "/es/service-areas/flagler-county/"
-        body: "[pueblos pendientes, los enviará Caymar]"
+        body: ""
 
   - id: office
     kind: fact-table
@@ -44,7 +44,7 @@ sections:
         body: "{site.address}"
       - title: "Teléfono"
         body: "{site.phone}"
-      - title: "Solo casas"
+      - title: "Residencial y comercial"
         body: "{facts.houses}"
       - title: "Licencia"
         body: "{facts.licence}"

@@ -15,12 +15,6 @@ sections:
       - title: "A roof Caymar finished in Polk County, photographed"
         placeholder: true
 
-  - id: towns
-    kind: ruled-index
-    headline: "Where we work in Polk County."
-    lede: "[the towns and neighbourhoods Caymar works in most, to follow from Caymar]"
-    placeholder: true
-
   - id: jobs
     kind: layered-frames
     headline: "Roofs we have finished in Polk County."

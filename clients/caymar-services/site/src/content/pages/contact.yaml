@@ -29,7 +29,7 @@ sections:
         href: "mailto:contact@caymarservices.com"
       - title: "Office"
         body: "{site.address}"
-    note: "We roof houses across {facts.counties} counties. {facts.houses}"
+    note: "We roof across {facts.counties} counties. {facts.houses}"
 
   - id: next
     kind: rhythm-timeline

@@ -179,7 +179,7 @@ build moves them under `/roofing/` with no other change.
 |---|---------|---------------|--------------------|---------|--------|
 | 1 | hero | black ground, photo bleeding in from the right, huge condensed headline | promise headline, 20 word lede, Get a Free Roof Inspection, Call Caymar Roofing | 005 (the house, client's reference) | none |
 | 2 | process | numbered tab strip | first call to final inspection, five numbered tabs on one rule, inspection free | none | none |
-| 3 | credentials | black licence band | CGC licence in oversized type, insured, warranty, houses only; CCC licence when its number arrives | none | none |
+| 3 | credentials | black licence band | CGC licence in oversized type, insured, warranty, residential and commercial; the CCC licence linked to its DBPR record, and Caymar Roofing's Instagram and Facebook | none | none |
 | 4 | reviews | quote strip | 4 or 5 real reviews with names and stars, only once they exist (check criterion); renders nothing until `reviews/` has entries | none | none |
 | 5 | jobs | ruled index | the four services by the homeowner's job, each with what drives the price; links to their pages | none (Phosphor) | arrow nudge on hover |
 | 6 | paid | segmented switch | insurance, financing, cash: who pays, the path, the small print | none | fade-through 240ms |
@@ -252,20 +252,20 @@ At `/service-areas/`.
 |---|---------|---------------|--------------------|---------|--------|
 | 1 | head | navy type head | seven counties, the action | none | none |
 | 2 | counties | county split | the seven, each a link to its page, with its towns once sent | none | none |
-| 3 | office | ruled fact table | the Sanford office, houses only | none | none |
+| 3 | office | ruled fact table | the Sanford office, residential and commercial | none | none |
 | 4 | request | form split | the form | none | none |
 
 ### orange-county
 The county template, at `/service-areas/orange-county/`. Every county page below
 takes the same spec with its own words, so none reads as a copy of another once
-the towns and jobs arrive.
+the towns and jobs arrive. The towns section is off every county page until
+Caymar sends the towns (2026-11-25); it returns as a ruled index after the head.
 | # | Section | Layout family | Content it carries | Imagery | Motion |
 |---|---------|---------------|--------------------|---------|--------|
 | 1 | head | split head, framed photo | roofing in the county, the action, licence | a job photographed in the county; stand in | none |
-| 2 | towns | ruled index | the towns Caymar works in there (from the client) | none | none |
-| 3 | jobs | layered frames | jobs done there, as they accumulate | `--tag <county>` | none |
-| 4 | services | ruled index (home jobs component) | the four services | none | arrow nudge |
-| 5 | request | form split | the form | none | none |
+| 2 | jobs | layered frames | jobs done there, as they accumulate | `--tag <county>` | none |
+| 3 | services | ruled index (home jobs component) | the four services | none | arrow nudge |
+| 4 | request | form split | the form | none | none |
 
 ### seminole-county
 County template (see orange-county), at `/service-areas/seminole-county/`. The office county: the office block joins the head.

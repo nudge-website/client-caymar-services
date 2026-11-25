@@ -6,7 +6,7 @@ category: trades-contractor
 industry: "Residential roofing contractor, Central Florida (Caymar Roofing, a division of Caymar Inc.)"
 mode: redesign-overhaul
 delegation: none
-positioning: "Caymar Roofing replaces and repairs roofs on owner-occupied houses across seven Central Florida counties, for homeowners whose roof is ageing or was hit by a storm and who need someone they can trust with the insurance claim or the financing."
+positioning: "Caymar Roofing replaces and repairs residential and commercial roofs across seven Central Florida counties, for homeowners whose roof is ageing or was hit by a storm and who need someone they can trust with the insurance claim or the financing."
 promise: "One free inspection tells you what your roof actually needs and how it gets paid for, whether that is an insurance claim, financing or cash, from a licensed and insured Florida contractor."
 audience: "Central Florida homeowners with an ageing roof or fresh storm and hail damage. They fear being taken advantage of after a storm, by a roofer who vanishes or by a claim that goes wrong, and they want to know what it will take and who pays before they commit. Most arrive on a phone from a Meta ad after a named storm, or from local search for their county."
 actions:
@@ -16,11 +16,11 @@ actions:
 pages: [home, roofing, roof-replacement, roof-repair, roof-inspections, storm-damage, service-areas, orange-county, seminole-county, osceola-county, volusia-county, lake-county, polk-county, flagler-county, financing, about, contact, privacy-policy, terms-of-use]
 proof:
   - "Florida certified general contractor licence CGC1533497 (the old site, every page; the client's questionnaire)"
-  - "Florida CCC roofing licence, number to follow (questionnaire). Shown only once the number arrives"
+  - "Florida CCC roofing licence CCC1333559, linked to its DBPR record (James, on Caymar's live site, 2026-11-10)"
   - "Fully insured (questionnaire). Carrier and cover not given, so the words only, no amount"
   - "1 year workmanship warranty (questionnaire). Final wording to follow"
   - "Service area: Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties (old site and questionnaire)"
-  - "Residential houses only, no mobile homes (questionnaire)"
+  - "Residential and commercial roofs, no mobile homes (James, on Caymar's live site, 2026-11-04; was houses only in the questionnaire)"
   - "Financing through Smart Home PRO, logo and approved materials permitted, no rates, terms or amounts (questionnaire)"
   - "Phone 407-272-9966, address 1290 Tropic Park Dr, Sanford, FL 32773, email contact@caymarservices.com (questionnaire and old site)"
   - "unverified, not for publication: follow-up within 24 hours and appointment within 24 hours (questionnaire). Publishable only once the client commits to it in writing"
@@ -65,7 +65,7 @@ constraints:
   - "No financing rates, terms or payment amounts, anywhere (questionnaire)"
   - "Real people, real projects, real customers. No stock or AI-looking imagery (questionnaire)"
   - "Roofing first. The other divisions get one line near the bottom of the home page, and nothing competes with the solar marketing on caymarsolutionservices.com and @caymarsolar (questionnaire; report section 10 question 3)"
-  - "Residential houses only, no mobile homes (questionnaire)"
+  - "Residential and commercial roofs, no mobile homes (James, on Caymar's live site, 2026-11-04; was houses only in the questionnaire)"
   - "One phone number per page: 407-272-9966, Caymar Roofing (questionnaire; report R-03)"
   - "Financing referrals go through the same lead process as every other lead, tagged Lender Referral (questionnaire)"
 experience_level: 3
@@ -90,7 +90,6 @@ out_of_scope:
 dependencies:
   - "Project photography: real roofs, the crew, James, finished jobs"
   - "Confirmation of the three photographs the current site calls Real Caymar work"
-  - "The Florida CCC roofing licence number"
   - "The Smart Home PRO logo and approved wording"
   - "Julio on a call about where form submissions go, then DNS access through him. If the call slips, the form is built against the fallback in R-04"
   - "The answers to the six questions in section 10 of the report"
@@ -144,7 +143,7 @@ check:
 
 ## Positioning
 
-Caymar Roofing replaces and repairs roofs on owner-occupied houses across seven
+Caymar Roofing replaces and repairs residential and commercial roofs across seven
 Central Florida counties, for homeowners whose roof is ageing or was hit by a
 storm and who need someone they can trust with the insurance claim or the
 financing.
@@ -211,11 +210,11 @@ both describe. No other label for any of these appears anywhere.
 | Item | Source | Status |
 |---|---|---|
 | FL certified general contractor licence CGC1533497 | old site, every page; questionnaire | confirmed by client |
-| FL CCC roofing licence | questionnaire | number to follow; not shown until it arrives |
+| FL CCC roofing licence CCC1333559 | James, Caymar's live site, 2026-11-10 | confirmed; shown in the credentials band, linked to its DBPR record |
 | Fully insured | questionnaire | confirmed; no carrier or cover amount, so no figure |
-| 1 year workmanship warranty | questionnaire | confirmed; wording to follow |
+| 1 year workmanship warranty | questionnaire | confirmed; written terms on request (Caymar's live wording, 2026-11-04) |
 | Seven counties: Orange, Seminole, Osceola, Volusia, Lake, Polk, Flagler | old site, questionnaire | confirmed |
-| Residential houses only, no mobile homes | questionnaire | confirmed |
+| Residential and commercial roofs, no mobile homes | James, Caymar's live site, 2026-11-04 | confirmed; replaces houses only |
 | Smart Home PRO financing, logo and approved materials permitted | questionnaire | confirmed; materials to follow; no rates, terms or amounts |
 | 407-272-9966, 1290 Tropic Park Dr, Sanford, FL 32773, contact@caymarservices.com | questionnaire, old site | confirmed |
 | Lead follow-up and appointment within 24 hours | questionnaire | unverified for publication; needs a written commitment |

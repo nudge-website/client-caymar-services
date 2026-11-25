@@ -87,6 +87,9 @@ export default defineConfig({
       include: {
         ph: [
           "arrow-right",
+          "arrow-up-right",
+          "facebook-logo",
+          "instagram-logo",
           "bank",
           "camera",
           "caret-down",

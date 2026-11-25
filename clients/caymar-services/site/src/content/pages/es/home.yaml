@@ -63,7 +63,7 @@ sections:
     images:
       - src: "../../../assets/001.webp"
         alt: "Vista aérea de una casa blanca de dos pisos con techo de metal de junta alzada, paneles solares y una piscina"
-        caption: "Techo de metal de junta alzada, [pueblo por confirmar]."
+        caption: "Techo de metal de junta alzada."
     items:
       - title: "Un techo de tejas asfálticas terminado, visto desde la calle"
         placeholder: true
@@ -77,10 +77,9 @@ sections:
       - title: "{facts.licence_kind}"
         body: "{facts.licence}"
       - title: "{facts.insured}"
-        body: "[aseguradora y cobertura por confirmar por Caymar]"
       - title: "{facts.warranty_title}"
         body: "{facts.warranty_wording}"
-      - title: "Solo casas"
+      - title: "Residencial y comercial"
         body: "{facts.houses}"
 
   - id: process
@@ -101,7 +100,7 @@ sections:
   - id: areas
     kind: county-split
     headline: "Siete condados de Florida Central."
-    lede: "Desde nuestra oficina en Sanford, trabajamos en techos de casas en {facts.counties} condados."
+    lede: "Desde nuestra oficina en Sanford, trabajamos en techos residenciales y comerciales en los condados de {facts.counties}."
     items:
       - title: "Condado de Orange"
         href: "/es/service-areas/orange-county/"
@@ -118,7 +117,7 @@ sections:
       - title: "Condado de Flagler"
         href: "/es/service-areas/flagler-county/"
     label: "Nuestra oficina"
-    note: "Pueblos donde más trabajamos: [lista por recibir de Caymar]."
+    note: "{facts.houses}"
 
   - id: checklist
     kind: signup-band

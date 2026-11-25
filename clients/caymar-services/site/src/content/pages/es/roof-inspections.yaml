@@ -43,12 +43,8 @@ sections:
         body: "Nada."
       - title: "A qué le compromete"
         body: "A nada. La respuesta es suya, sin importar quién haga el trabajo."
-      - title: "Cuánto tiempo estamos ahí"
-        body: "[tiempo en el lugar, por confirmar con Caymar]"
       - title: "Si usted necesita estar en casa"
-        body: "[por confirmar con Caymar]"
-      - title: "Quién va"
-        body: "[nombre y foto del inspector, por enviar]"
+        body: "Caymar Solution Services, nuestro centro de llamadas, agenda la inspección a una hora en que usted esté en casa."
 
   - id: receive
     kind: split-standin

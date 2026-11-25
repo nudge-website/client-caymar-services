@@ -2,13 +2,13 @@
 # studio-copy, 2026-10-22. The seven counties are in brief.proof; the towns
 # are not yet, so each county carries a slot until Caymar sends them.
 title: "Roofing Service Areas in Central Florida | Caymar Roofing"
-description: "Caymar Roofing works on houses across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. Find your county and book a free inspection."
+description: "Residential and commercial roofing across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. Find your county, book a free inspection."
 nav_key: service-areas
 sections:
   - id: head
     kind: type-head
     headline: "Seven Central Florida counties, one Sanford office."
-    lede: "We replace and repair roofs on houses across {facts.counties} counties."
+    lede: "We replace and repair residential and commercial roofs across {facts.counties} counties."
     cta: inspection
 
   - id: counties
@@ -18,25 +18,25 @@ sections:
     items:
       - title: "Orange County"
         href: "/service-areas/orange-county/"
-        body: "[towns to follow from Caymar]"
+        body: ""
       - title: "Seminole County"
         href: "/service-areas/seminole-county/"
-        body: "Home of our Sanford office. [towns to follow from Caymar]"
+        body: "Home of our Sanford office."
       - title: "Osceola County"
         href: "/service-areas/osceola-county/"
-        body: "[towns to follow from Caymar]"
+        body: ""
       - title: "Volusia County"
         href: "/service-areas/volusia-county/"
-        body: "[towns to follow from Caymar]"
+        body: ""
       - title: "Lake County"
         href: "/service-areas/lake-county/"
-        body: "[towns to follow from Caymar]"
+        body: ""
       - title: "Polk County"
         href: "/service-areas/polk-county/"
-        body: "[towns to follow from Caymar]"
+        body: ""
       - title: "Flagler County"
         href: "/service-areas/flagler-county/"
-        body: "[towns to follow from Caymar]"
+        body: ""
 
   - id: office
     kind: fact-table
@@ -46,7 +46,7 @@ sections:
         body: "{site.address}"
       - title: "Phone"
         body: "{site.phone}"
-      - title: "Houses only"
+      - title: "Residential & Commercial"
         body: "{facts.houses}"
       - title: "Licence"
         body: "{facts.licence}"

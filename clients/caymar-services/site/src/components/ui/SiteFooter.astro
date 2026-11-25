@@ -33,6 +33,13 @@ const mail = site.email;
       </p>
       <p class="foot-line">{t(site.footer.line)}</p>
       <p class="foot-licence">{t("{facts.licence}")}</p>
+      <p class="foot-verify">
+        <a href={t("{facts.dbpr_url}")} target="_blank" rel="noopener noreferrer">
+          {site.ui.dbpr_verify}
+          <Icon name="ph:arrow-up-right" width="16" height="16" aria-hidden="true" />
+          <span class="sr-only">({site.ui.new_tab})</span>
+        </a>
+      </p>
     </div>
 
     <div class="foot-reach">
@@ -64,6 +71,24 @@ const mail = site.email;
   </div>
   <div class="wrap foot-fine">
     <p>{t(site.footer.fine)}</p>
+    {
+      site.social.length > 0 && (
+        <div class="foot-social">
+          <span class="foot-social-cap">{site.ui.social_caption}</span>
+          <ul>
+            {site.social.map((l) => (
+              <li>
+                <a href={l.href} target="_blank" rel="noopener noreferrer">
+                  <Icon name={l.key === "facebook" ? "ph:facebook-logo" : "ph:instagram-logo"} width="20" height="20" aria-hidden="true" />
+                  <span>{l.label}</span>
+                  <span class="sr-only">({site.ui.new_tab})</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )
+    }
   </div>
 </footer>
 
@@ -200,5 +225,61 @@ const mail = site.email;
       grid-template-columns: 1.3fr 1fr 1.1fr;
       gap: var(--space-3xl);
     }
+  }
+
+  /* the licence lookup and the social accounts. */
+  .foot-verify a,
+  .foot-social a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--color-orange);
+    text-underline-offset: 0.2em;
+  }
+
+  .foot-verify a:hover,
+  .foot-social a:hover {
+    color: var(--color-orange);
+  }
+
+  .foot-social {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 1.25rem;
+    margin-top: var(--space-md);
+  }
+
+  .foot-social ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .foot-social-cap {
+    font-family: var(--font-head);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .foot-social :global(svg) {
+    color: var(--color-orange);
+    flex: none;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
   }
 </style>

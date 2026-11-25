@@ -16,7 +16,7 @@ sections:
   - id: steps
     kind: rhythm-timeline
     headline: "Qué pasa, desde la inspección hasta la aprobación final."
-    lede: "Casi toda la espera es papeleo. El techo en sí avanza rápido una vez que sale el permiso. [tiempo típico en el techo, por confirmar con Caymar]"
+    lede: "Casi toda la espera es papeleo. El techo en sí avanza rápido una vez que sale el permiso."
     items:
       - title: "Inspección gratis"
         body: "Revisamos cada pendiente y entramos al ático donde podemos llegar, y fotografiamos lo que encontramos."
@@ -34,22 +34,6 @@ sections:
         body: "Nos llevamos el material viejo y barremos el jardín para recoger clavos antes de irnos."
       - title: "Inspección final"
         body: "El condado inspecciona el techo terminado y cierra el permiso. Aquí empieza su {facts.warranty}."
-
-  - id: materials
-    kind: bento
-    headline: "Los materiales que instalamos."
-    lede: "[los tipos de techo y fabricantes que instala Caymar, por confirmar con Caymar]"
-    placeholder: true
-    items:
-      - title: "Tejas asfálticas"
-        body: "[por confirmar con Caymar]"
-        placeholder: true
-      - title: "Teja"
-        body: "[por confirmar con Caymar]"
-        placeholder: true
-      - title: "Metal"
-        body: "[por confirmar con Caymar]"
-        placeholder: true
 
   - id: price
     kind: fact-table
@@ -84,7 +68,7 @@ sections:
       - title: "¿Cómo sé si hay que reemplazarlo y no repararlo?"
         body: "La inspección se lo muestra. Si el daño está en un área y el resto del techo está bien, lo honesto es repararlo, y se lo diremos."
       - title: "¿Tengo que estar en casa durante el trabajo?"
-        body: "No, pero alguien debe estar localizable, y los carros deben estar fuera del garaje y de la entrada el día que se quita el techo viejo. [por confirmar con Caymar]"
+        body: "No, pero alguien debe estar localizable, y los carros deben estar fuera del garaje y de la entrada el día que se quita el techo viejo."
       - title: "¿El seguro puede pagar un techo nuevo?"
         body: "Si una tormenta causó el daño y su póliza lo cubre, es posible. Su aseguradora decide. Le damos las fotos y los hallazgos para presentar su reclamo."
       - title: "¿Puedo pagar a plazos?"

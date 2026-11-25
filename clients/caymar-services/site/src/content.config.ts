@@ -101,6 +101,8 @@ const site = defineCollection({
     hours: z.array(z.string()).default([]),
     actions: z.array(action).min(1),
     nav: z.array(link).default([]),
+    // Caymar's social accounts (James, 2026-11-04, on their live site).
+    social: z.array(link).default([]),
     footer: z
       .object({
         line: z.string().optional(),

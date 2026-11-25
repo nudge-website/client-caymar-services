@@ -6,28 +6,10 @@ sections:
   - id: opening
     kind: off-grid-editorial
     headline: "Una empresa de techos de Sanford, con su nombre en cada techo."
-    lede: "Caymar Roofing reemplaza y repara techos de casas en siete condados de Florida Central, desde una oficina en Sanford."
-    body:
-      - "[Por qué James fundó Caymar Roofing, en sus propias palabras. Se escribirá con James y Caymar lo aprobará antes de publicarlo.]"
-    placeholder: true
+    lede: "Caymar Roofing reemplaza y repara techos residenciales y comerciales en siete condados de Florida Central, desde una oficina en Sanford."
+    body: []
     items:
       - title: "James, fotografiado en una obra de Caymar"
-        placeholder: true
-
-  - id: people
-    kind: layered-frames
-    headline: "Las personas que llegan a su casa."
-    lede: "Cada nombre aquí es alguien con quien puede hablar o a quien puede conocer en el techo."
-    placeholder: true
-    items:
-      - title: "James [apellido por confirmar]"
-        body: "Fundador. [cargo y un detalle, por aprobar por James]"
-        placeholder: true
-      - title: "[nombre por recibir]"
-        body: "[cargo, por recibir de Caymar]"
-        placeholder: true
-      - title: "[nombre por recibir]"
-        body: "[cargo, por recibir de Caymar]"
         placeholder: true
 
   - id: standard
@@ -44,7 +26,7 @@ sections:
         body: "Somos un contratista de techos, no un ajustador público. Documentamos el daño; su aseguradora decide."
       - title: "Sin sorpresas con el financiamiento"
         body: "Nunca pedimos datos de crédito en este sitio web. Cualquier solicitud se hace en el portal seguro del prestamista."
-      - title: "Solo casas"
+      - title: "Residencial y comercial"
         body: "{facts.houses}"
 
   - id: credentials
@@ -54,10 +36,9 @@ sections:
       - title: "{facts.licence_kind}"
         body: "{facts.licence}"
       - title: "{facts.insured}"
-        body: "[aseguradora y cobertura por confirmar por Caymar]"
       - title: "{facts.warranty_title}"
         body: "{facts.warranty_wording}"
-      - title: "Solo casas"
+      - title: "Residencial y comercial"
         body: "{facts.houses}"
 
   - id: request

@@ -10,7 +10,6 @@ import { getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { fact, byId } from "../lib/content";
 import CountyHead from "../components/sections/county-head.astro";
-import CountyTowns from "../components/sections/county-towns.astro";
 import CountyJobs from "../components/sections/county-jobs.astro";
 import CountyServices from "../components/sections/county-services.astro";
 import CountyRequest from "../components/sections/county-request.astro";
@@ -26,7 +25,6 @@ const t = (x: string | undefined) => fact(site, x);
 
 <Base page="osceola-county" nav={page.nav_key} title={t(page.title)} description={t(page.description)}>
   <CountyHead site={site} s={s.head} />
-  <CountyTowns site={site} s={s.towns} />
   <CountyJobs site={site} s={s.jobs} />
   <CountyServices site={site} s={s.services} />
   <CountyRequest site={site} s={s.request} />

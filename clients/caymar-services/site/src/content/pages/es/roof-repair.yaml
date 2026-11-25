@@ -16,7 +16,7 @@ sections:
   - id: steps
     kind: rhythm-timeline
     headline: "Cómo es una reparación."
-    lede: "[tiempo típico de una reparación, por confirmar con Caymar]"
+    lede: ""
     items:
       - title: "Inspección gratis"
         body: "Desde el techo y desde el ático donde podemos llegar. El agua casi nunca entra justo encima de la mancha."

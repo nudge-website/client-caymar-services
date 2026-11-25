@@ -1,6 +1,6 @@
 ---
 slug: "caymar-services"
-rendered_from: "ae9ee08032ca"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "5728fc410aee"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "inspection", label: "Get a Free Roof Inspection", target: "#request", intent: "request an inspection or estimate", primary: true }
   - { key: "call", label: "Call Caymar Roofing", target: "tel:+14072729966", intent: "speak to someone now", primary: false }
@@ -24,19 +24,21 @@ tagline: Roof replacement and repair across seven Central Florida counties.
 phone: 407-272-9966
 email: contact@caymarservices.com
 address: 1290 Tropic Park Dr, Sanford, FL 32773
+fact ccc_url: https://www.myfloridalicense.com/LicenseDetail.asp?SID=&id=b75d4324d0cd13e0cdb6e64b26351a58
+fact dbpr_url: https://www.myfloridalicense.com/wl11.asp?mode=0
 fact licence: FL License CGC1533497
 fact licence_kind: Florida certified general contractor
-fact ccc: [Florida roofing licence number to follow]
+fact ccc: Roofing License #CCC1333559
 fact insured: Fully insured
 fact warranty: 1 year workmanship warranty
-fact warranty_wording: [final warranty wording to follow from Caymar]
-fact houses: Owner-occupied houses only. We do not roof mobile homes.
+fact warranty_wording: Ask our team for the written terms of the workmanship warranty.
+fact houses: We work on residential and commercial roofs. We do not roof mobile homes.
 fact counties: Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler
 fact lender: Smart Home PRO
-fact callback: [call back time to be confirmed in writing]
+fact callback: 
 fact form_note: Fields marked * must be filled in. Please do not enter Social Security numbers, dates of birth, income, bank or card details.
 fact consent: I agree that Caymar may contact me about this request by phone, text message or email. Message and data rates may apply. Consent is not a condition of purchase. See the privacy policy.
-fact form_sent: Thank you. Your request is with Caymar Solution Services, our call centre, and they will call you back [call back time to be confirmed in writing].
+fact form_sent: Thank you. Your request is with Caymar Solution Services, our call centre, and they will call you back.
 fact form_error: Something went wrong sending this. Please call 407-272-9966 and we will take it over the phone.
 fact required: *
 fact stand_in: Stand in for a photograph from Caymar. Not shown on the live site.
@@ -77,26 +79,26 @@ item: A finished shingle roof, from the street
 item: The crew on a tear off
 image: 001.webp
 alt: Aerial view of a two storey white house with a standing seam metal roof, solar panels and a pool
-caption: Standing seam metal roof, [town to be confirmed].
+caption: Standing seam metal roof.
 
 ### Section 5: credentials (licence-band)
 headline: Licensed, insured, and in writing.
 item: Florida certified general contractor :: FL License CGC1533497
-item: Fully insured :: [carrier and cover to be confirmed by Caymar]
-item: 1 year workmanship warranty :: [final warranty wording to follow from Caymar]
-item: Houses only :: Owner-occupied houses only. We do not roof mobile homes.
+item: Fully insured
+item: 1 year workmanship warranty :: Ask our team for the written terms of the workmanship warranty.
+item: Residential & Commercial :: We work on residential and commercial roofs. We do not roof mobile homes.
 
 ### Section 6: process (rhythm-timeline)
 headline: From the first call to the final inspection.
 item: You ask :: Fill in the form below or call 407-272-9966. First name and phone are all we need.
-item: We call you back :: Caymar Solution Services, our call centre, books the inspection at a time you are home. [call back time to be confirmed in writing]
+item: We call you back :: Caymar Solution Services, our call centre, books the inspection at a time you are home. 
 item: We inspect, free :: On the roof and in the attic where we can reach it, with photographs of what we find.
 item: You get it in writing :: What the roof needs, what it costs, and how it gets paid: claim, financing or cash.
 item: We do the work :: On the date you choose. The job closes with the county's final inspection and your 1 year workmanship warranty.
 
 ### Section 7: areas (county-split)
 headline: Seven Central Florida counties.
-lede: From our office in Sanford, we roof houses across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties.
+lede: From our office in Sanford, we provide residential and commercial roofing across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties.
 label: Our office
 item: Orange County
 item: Seminole County
@@ -105,7 +107,7 @@ item: Volusia County
 item: Lake County
 item: Polk County
 item: Flagler County
-note: Towns we work in most: [list to follow from Caymar].
+note: We work on residential and commercial roofs. We do not roof mobile homes.
 
 ### Section 8: checklist (signup-band)
 headline: Not ready to book yet?
@@ -116,7 +118,7 @@ cta: Get the Storm-Damage Checklist
 headline: Tell us about the roof.
 lede: First name and phone are all we need. Everything else helps us arrive prepared.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -130,38 +132,30 @@ meta_description: Who is behind Caymar Roofing in Sanford: the people, the licen
 
 ### Section 1: opening (off-grid-editorial)
 headline: A Sanford roofing company, with its name on every roof.
-subtext: Caymar Roofing replaces and repairs roofs on houses across seven Central Florida counties, from an office in Sanford.
-body: [Why James started Caymar Roofing, in his own words. To be written with James and approved by Caymar before it is published.]
+subtext: Caymar Roofing replaces and repairs residential and commercial roofs across seven Central Florida counties, from an office in Sanford.
 item: James, photographed on a Caymar job
 
-### Section 2: people (layered-frames)
-headline: The people who come to your house.
-lede: Every name here is someone you may speak to or meet on the roof.
-item: James [surname to be confirmed] :: Founder. [role and one detail, to be approved by James]
-item: [name to follow] :: [role, to follow from Caymar]
-item: [name to follow] :: [role, to follow from Caymar]
-
-### Section 3: standard (fact-table)
+### Section 2: standard (fact-table)
 headline: How we work, so you can hold us to it.
 item: The inspection is free :: It commits you to nothing, and the answer is yours whoever does the work.
 item: If the roof is fine, we say so :: We do not replace a roof that has years left in it.
 item: Everything is in writing first :: The scope, the material, the price and how it gets paid, before any work starts.
 item: Your claim stays yours :: We are a roofing contractor, not a public adjuster. We document the damage; your insurer decides.
 item: No surprises on financing :: We never ask for credit details on this website. Any application is made on the lender's secure portal.
-item: Houses only :: Owner-occupied houses only. We do not roof mobile homes.
+item: Residential & Commercial :: We work on residential and commercial roofs. We do not roof mobile homes.
 
-### Section 4: credentials (licence-band)
+### Section 3: credentials (licence-band)
 headline: Licensed, insured, and in writing.
 item: Florida certified general contractor :: FL License CGC1533497
-item: Fully insured :: [carrier and cover to be confirmed by Caymar]
-item: 1 year workmanship warranty :: [final warranty wording to follow from Caymar]
-item: Houses only :: Owner-occupied houses only. We do not roof mobile homes.
+item: Fully insured
+item: 1 year workmanship warranty :: Ask our team for the written terms of the workmanship warranty.
+item: Residential & Commercial :: We work on residential and commercial roofs. We do not roof mobile homes.
 
-### Section 5: request (form-split)
+### Section 4: request (form-split)
 headline: Meet us on your roof.
 lede: The free inspection is the easiest way to see how we work. First name and phone are all we need.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -174,7 +168,7 @@ meta_description: Request a free roof inspection or call Caymar Roofing on 407-2
 headline: Get a free roof inspection.
 subtext: First name and phone are all we need. Everything else helps us arrive prepared.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -184,12 +178,12 @@ headline: Or reach us directly.
 item: Phone :: 407-272-9966
 item: Email :: contact@caymarservices.com
 item: Office :: 1290 Tropic Park Dr, Sanford, FL 32773
-note: We roof houses across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. Owner-occupied houses only. We do not roof mobile homes.
+note: We roof across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. We work on residential and commercial roofs. We do not roof mobile homes.
 
 ### Section 3: next (rhythm-timeline)
 headline: What happens after you send it.
 item: Your request reaches our call centre :: It goes to Caymar Solution Services, our own call centre, with everything you told us.
-item: We call you back :: At the time you chose, in your preferred language. [call back time to be confirmed in writing]
+item: We call you back :: At the time you chose, in your preferred language. 
 item: We inspect, free :: On the roof and in the attic where we can reach it, with photographs.
 item: You get it in writing :: What the roof needs, what it costs and how it gets paid. Then you decide.
 
@@ -221,7 +215,7 @@ fine: Availability, terms and approval are decided by the lender, not by Caymar.
 headline: Tell us about the roof you want to finance.
 lede: Financing is already chosen below. First name and phone are all we need.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We inspect the roof, free, and give you a written proposal and price.
 - We talk through financing, and only then does any credit application happen, on the lender's secure portal.
 cta: Get a Free Roof Inspection
@@ -238,17 +232,13 @@ item: A roof Caymar finished in Flagler County, photographed
 cta: Get a Free Roof Inspection
 note: FL License CGC1533497
 
-### Section 2: towns (ruled-index)
-headline: Where we work in Flagler County.
-lede: [the towns and neighbourhoods Caymar works in most, to follow from Caymar]
-
-### Section 3: jobs (layered-frames)
+### Section 2: jobs (layered-frames)
 headline: Roofs we have finished in Flagler County.
 lede: Each one photographed on the job, with the town it is in.
 item: A finished Flagler County roof, with its town
 item: Another Flagler County job, as it is finished
 
-### Section 4: services (ruled-index)
+### Section 3: services (ruled-index)
 headline: What we do for Flagler County houses.
 label: What drives the price
 item: Roof replacement :: Tear off to the county's final inspection, with a 1 year workmanship warranty. :: The size and pitch of the roof, and the material you choose.
@@ -256,11 +246,11 @@ item: Roof repair :: We find where the water gets in, then fix that and only tha
 item: Roof inspections :: Free, photographed, with a written answer you keep. :: Nothing. The inspection is free.
 item: Storm damage :: The damage documented for your insurance claim before anything is touched. :: How much of the roof was hit, and what your policy covers.
 
-### Section 5: request (form-split)
+### Section 4: request (form-split)
 headline: Book a free inspection in Flagler County.
 lede: First name and phone are all we need. Your city and ZIP help us plan the visit.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -276,17 +266,13 @@ item: A roof Caymar finished in Lake County, photographed
 cta: Get a Free Roof Inspection
 note: FL License CGC1533497
 
-### Section 2: towns (ruled-index)
-headline: Where we work in Lake County.
-lede: [the towns and neighbourhoods Caymar works in most, to follow from Caymar]
-
-### Section 3: jobs (layered-frames)
+### Section 2: jobs (layered-frames)
 headline: Roofs we have finished in Lake County.
 lede: Each one photographed on the job, with the town it is in.
 item: A finished Lake County roof, with its town
 item: Another Lake County job, as it is finished
 
-### Section 4: services (ruled-index)
+### Section 3: services (ruled-index)
 headline: What we do for Lake County houses.
 label: What drives the price
 item: Roof replacement :: Tear off to the county's final inspection, with a 1 year workmanship warranty. :: The size and pitch of the roof, and the material you choose.
@@ -294,11 +280,11 @@ item: Roof repair :: We find where the water gets in, then fix that and only tha
 item: Roof inspections :: Free, photographed, with a written answer you keep. :: Nothing. The inspection is free.
 item: Storm damage :: The damage documented for your insurance claim before anything is touched. :: How much of the roof was hit, and what your policy covers.
 
-### Section 5: request (form-split)
+### Section 4: request (form-split)
 headline: Book a free inspection in Lake County.
 lede: First name and phone are all we need. Your city and ZIP help us plan the visit.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -314,17 +300,13 @@ item: A roof Caymar finished in Orange County, photographed
 cta: Get a Free Roof Inspection
 note: FL License CGC1533497
 
-### Section 2: towns (ruled-index)
-headline: Where we work in Orange County.
-lede: [the towns and neighbourhoods Caymar works in most, to follow from Caymar]
-
-### Section 3: jobs (layered-frames)
+### Section 2: jobs (layered-frames)
 headline: Roofs we have finished in Orange County.
 lede: Each one photographed on the job, with the town it is in.
 item: A finished Orange County roof, with its town
 item: Another Orange County job, as it is finished
 
-### Section 4: services (ruled-index)
+### Section 3: services (ruled-index)
 headline: What we do for Orange County houses.
 label: What drives the price
 item: Roof replacement :: Tear off to the county's final inspection, with a 1 year workmanship warranty. :: The size and pitch of the roof, and the material you choose.
@@ -332,11 +314,11 @@ item: Roof repair :: We find where the water gets in, then fix that and only tha
 item: Roof inspections :: Free, photographed, with a written answer you keep. :: Nothing. The inspection is free.
 item: Storm damage :: The damage documented for your insurance claim before anything is touched. :: How much of the roof was hit, and what your policy covers.
 
-### Section 5: request (form-split)
+### Section 4: request (form-split)
 headline: Book a free inspection in Orange County.
 lede: First name and phone are all we need. Your city and ZIP help us plan the visit.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -352,17 +334,13 @@ item: A roof Caymar finished in Osceola County, photographed
 cta: Get a Free Roof Inspection
 note: FL License CGC1533497
 
-### Section 2: towns (ruled-index)
-headline: Where we work in Osceola County.
-lede: [the towns and neighbourhoods Caymar works in most, to follow from Caymar]
-
-### Section 3: jobs (layered-frames)
+### Section 2: jobs (layered-frames)
 headline: Roofs we have finished in Osceola County.
 lede: Each one photographed on the job, with the town it is in.
 item: A finished Osceola County roof, with its town
 item: Another Osceola County job, as it is finished
 
-### Section 4: services (ruled-index)
+### Section 3: services (ruled-index)
 headline: What we do for Osceola County houses.
 label: What drives the price
 item: Roof replacement :: Tear off to the county's final inspection, with a 1 year workmanship warranty. :: The size and pitch of the roof, and the material you choose.
@@ -370,11 +348,11 @@ item: Roof repair :: We find where the water gets in, then fix that and only tha
 item: Roof inspections :: Free, photographed, with a written answer you keep. :: Nothing. The inspection is free.
 item: Storm damage :: The damage documented for your insurance claim before anything is touched. :: How much of the roof was hit, and what your policy covers.
 
-### Section 5: request (form-split)
+### Section 4: request (form-split)
 headline: Book a free inspection in Osceola County.
 lede: First name and phone are all we need. Your city and ZIP help us plan the visit.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -390,17 +368,13 @@ item: A roof Caymar finished in Polk County, photographed
 cta: Get a Free Roof Inspection
 note: FL License CGC1533497
 
-### Section 2: towns (ruled-index)
-headline: Where we work in Polk County.
-lede: [the towns and neighbourhoods Caymar works in most, to follow from Caymar]
-
-### Section 3: jobs (layered-frames)
+### Section 2: jobs (layered-frames)
 headline: Roofs we have finished in Polk County.
 lede: Each one photographed on the job, with the town it is in.
 item: A finished Polk County roof, with its town
 item: Another Polk County job, as it is finished
 
-### Section 4: services (ruled-index)
+### Section 3: services (ruled-index)
 headline: What we do for Polk County houses.
 label: What drives the price
 item: Roof replacement :: Tear off to the county's final inspection, with a 1 year workmanship warranty. :: The size and pitch of the roof, and the material you choose.
@@ -408,11 +382,11 @@ item: Roof repair :: We find where the water gets in, then fix that and only tha
 item: Roof inspections :: Free, photographed, with a written answer you keep. :: Nothing. The inspection is free.
 item: Storm damage :: The damage documented for your insurance claim before anything is touched. :: How much of the roof was hit, and what your policy covers.
 
-### Section 5: request (form-split)
+### Section 4: request (form-split)
 headline: Book a free inspection in Polk County.
 lede: First name and phone are all we need. Your city and ZIP help us plan the visit.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -495,9 +469,7 @@ item: Signs of water inside :: Ceiling stains, attic damp and daylight where the
 headline: Free, and nothing to sign.
 item: What it costs :: Nothing.
 item: What it commits you to :: Nothing. The answer is yours whoever does the work.
-item: How long we are there :: [time on site to be confirmed by Caymar]
-item: Whether you need to be home :: [to be confirmed by Caymar]
-item: Who comes :: [the inspector's name and photograph, to follow]
+item: Whether you need to be home :: Caymar Solution Services, our call centre, books the inspection at a time you are home.
 
 ### Section 4: receive (split-standin)
 headline: What you get afterwards.
@@ -516,7 +488,7 @@ lede: A roof with years left in it does not need replacing because a storm went 
 headline: Book your free inspection.
 lede: First name and phone are all we need. Everything else helps us arrive prepared.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the inspection.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -534,7 +506,6 @@ note: FL License CGC1533497
 
 ### Section 2: steps (rhythm-timeline)
 headline: How a repair goes.
-lede: [typical time for a repair to be confirmed by Caymar]
 item: Free inspection :: From the roof and from the attic where we can reach it. Water rarely comes in directly above the stain.
 item: We find the source :: Flashing, a cracked tile, a lifted shingle, a failed vent boot. We photograph it so you can see it too.
 item: Written price :: What we will repair, with what, and what it costs. Nothing starts until you agree it.
@@ -552,7 +523,7 @@ item: The roofing material :: Shingle, tile and metal are repaired differently, 
 item: How far the water reached :: Wet decking or underlayment has to come out before the new covering goes on.
 item: Access :: A steep pitch or a second storey takes more time and equipment.
 item: In writing, before work starts :: What is repaired, with what material, and the price.
-item: The warranty :: 1 year workmanship warranty. [final warranty wording to follow from Caymar]
+item: The warranty :: 1 year workmanship warranty. Ask our team for the written terms of the workmanship warranty.
 
 ### Section 5: questions (accordion)
 headline: Questions about roof repair.
@@ -560,13 +531,13 @@ item: What should I do while I wait for the repair? :: Put a bucket under the dr
 item: Will the repair match the rest of my roof? :: As closely as the material allows. Older shingles and tiles fade, so a new patch can look different at first. We tell you before we start.
 item: Can insurance pay for a repair? :: If a storm caused it and your policy covers it, it may. Below your deductible it usually makes more sense to pay for it yourself, and we will give you the price so you can decide.
 item: Is the inspection really free? :: Yes. It costs nothing and commits you to nothing.
-item: Do you repair roofs on mobile homes? :: Owner-occupied houses only. We do not roof mobile homes.
+item: Do you repair roofs on mobile homes? :: We work on residential and commercial roofs. We do not roof mobile homes.
 
 ### Section 6: request (form-split)
 headline: Tell us where it leaks.
 lede: First name and phone are all we need. Which room the water shows up in helps us start in the right place.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We inspect the roof, free, and find where the water gets in.
 - You get a written price, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -584,7 +555,7 @@ note: FL License CGC1533497
 
 ### Section 2: steps (rhythm-timeline)
 headline: What happens, from inspection to final sign off.
-lede: Most of the waiting is paperwork. The roof itself goes quickly once the permit is in. [typical time on the roof to be confirmed by Caymar]
+lede: Most of the waiting is paperwork. The roof itself goes quickly once the permit is in.
 item: Free inspection :: We go over every slope and into the attic where we can reach it, and photograph what we find.
 item: Written proposal :: The scope, the material, the colour, the price and how it gets paid. Nothing starts until you agree it.
 item: Permit :: We apply for the building permit your county requires. A roof replacement in Florida needs one.
@@ -594,14 +565,7 @@ item: New roof :: Underlayment, flashing, vents and the new covering, installed 
 item: Clean up :: Old material hauled away and the yard swept for nails before we leave.
 item: Final inspection :: The county inspects the finished roof and closes the permit. Your 1 year workmanship warranty starts here.
 
-### Section 3: materials (bento)
-headline: The materials we install.
-lede: [the roof types and manufacturers Caymar installs, to follow from Caymar]
-item: Shingle :: [to be confirmed by Caymar]
-item: Tile :: [to be confirmed by Caymar]
-item: Metal :: [to be confirmed by Caymar]
-
-### Section 4: price (fact-table)
+### Section 3: price (fact-table)
 headline: What drives the price, and what you get in writing.
 lede: No two roofs cost the same. These are the things that move the number, and every one of them is on your proposal.
 item: The size of the roof :: Measured on the inspection, slope by slope.
@@ -610,26 +574,26 @@ item: What comes off :: One old layer or two, and whether the old covering is sh
 item: The decking :: Soft or rotten boards found at tear off are replaced. The proposal says how that is priced before we start.
 item: The material you choose :: Shingle, tile and metal differ in price and in how long they last.
 item: In writing, before work starts :: The scope, the material and colour, the price, the payment route and the start date.
-item: The warranty :: 1 year workmanship warranty. [final warranty wording to follow from Caymar]
+item: The warranty :: 1 year workmanship warranty. Ask our team for the written terms of the workmanship warranty.
 
-### Section 5: paid (route-switch)
+### Section 4: paid (route-switch)
 headline: Three ways a roof gets paid for.
 lede: The free inspection tells you which is yours. Choose one to see how it goes with us.
 label: How it gets paid
 
-### Section 6: questions (accordion)
+### Section 5: questions (accordion)
 headline: Questions about replacing a roof.
 item: How do I know it needs replacing and not repairing? :: The inspection shows you. If the damage is in one area and the rest of the roof is sound, a repair is the honest answer and we will say so.
-item: Do I need to be home while the work is done? :: No, but someone needs to be reachable, and cars should be out of the garage and driveway on tear off day. [to be confirmed by Caymar]
+item: Do I need to be home while the work is done? :: No, but someone needs to be reachable, and cars should be out of the garage and driveway on tear off day.
 item: Can insurance pay for a new roof? :: If a storm caused the damage and your policy covers it, it may. Your insurer decides. We give you the photographs and findings to file with.
 item: Can I pay over time? :: Financing is available through Smart Home PRO, subject to credit approval. Choose Financing on the form. This is not a credit application.
-item: Do you replace roofs on mobile homes? :: Owner-occupied houses only. We do not roof mobile homes.
+item: Do you replace roofs on mobile homes? :: We work on residential and commercial roofs. We do not roof mobile homes.
 
-### Section 7: request (form-split)
+### Section 6: request (form-split)
 headline: Start with the free inspection.
 lede: First name and phone are all we need. Tell us how old the roof is if you know.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We inspect the roof, free, and photograph what we find.
 - You get a written proposal, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -676,7 +640,7 @@ item: Cash :: You pay Caymar directly, against a written proposal with the price
 headline: Tell us about the roof.
 lede: First name and phone are all we need. Everything else helps us arrive prepared.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -696,17 +660,13 @@ item: A roof Caymar finished in Seminole County, photographed
 cta: Get a Free Roof Inspection
 note: FL License CGC1533497
 
-### Section 2: towns (ruled-index)
-headline: Where we work in Seminole County.
-lede: [the towns and neighbourhoods Caymar works in most, to follow from Caymar]
-
-### Section 3: jobs (layered-frames)
+### Section 2: jobs (layered-frames)
 headline: Roofs we have finished in Seminole County.
 lede: Each one photographed on the job, with the town it is in.
 item: A finished Seminole County roof, with its town
 item: Another Seminole County job, as it is finished
 
-### Section 4: services (ruled-index)
+### Section 3: services (ruled-index)
 headline: What we do for Seminole County houses.
 label: What drives the price
 item: Roof replacement :: Tear off to the county's final inspection, with a 1 year workmanship warranty. :: The size and pitch of the roof, and the material you choose.
@@ -714,47 +674,47 @@ item: Roof repair :: We find where the water gets in, then fix that and only tha
 item: Roof inspections :: Free, photographed, with a written answer you keep. :: Nothing. The inspection is free.
 item: Storm damage :: The damage documented for your insurance claim before anything is touched. :: How much of the roof was hit, and what your policy covers.
 
-### Section 5: request (form-split)
+### Section 4: request (form-split)
 headline: Book a free inspection in Seminole County.
 lede: First name and phone are all we need. Your city and ZIP help us plan the visit.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
 
 ## Page: service-areas
 meta_title: Roofing Service Areas in Central Florida | Caymar Roofing
-meta_description: Caymar Roofing works on houses across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. Find your county and book a free inspection.
+meta_description: Residential and commercial roofing across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties. Find your county, book a free inspection.
 
 ### Section 1: head (type-head)
 headline: Seven Central Florida counties, one Sanford office.
-subtext: We replace and repair roofs on houses across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties.
+subtext: We replace and repair residential and commercial roofs across Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties.
 cta: Get a Free Roof Inspection
 
 ### Section 2: counties (county-split)
 headline: Find your county.
 lede: Each county page lists the towns we work in and the roofs we have finished there.
-item: Orange County :: [towns to follow from Caymar]
-item: Seminole County :: Home of our Sanford office. [towns to follow from Caymar]
-item: Osceola County :: [towns to follow from Caymar]
-item: Volusia County :: [towns to follow from Caymar]
-item: Lake County :: [towns to follow from Caymar]
-item: Polk County :: [towns to follow from Caymar]
-item: Flagler County :: [towns to follow from Caymar]
+item: Orange County
+item: Seminole County :: Home of our Sanford office.
+item: Osceola County
+item: Volusia County
+item: Lake County
+item: Polk County
+item: Flagler County
 
 ### Section 3: office (fact-table)
 headline: Who we work for.
 item: Our office :: 1290 Tropic Park Dr, Sanford, FL 32773
 item: Phone :: 407-272-9966
-item: Houses only :: Owner-occupied houses only. We do not roof mobile homes.
+item: Residential & Commercial :: We work on residential and commercial roofs. We do not roof mobile homes.
 item: Licence :: FL License CGC1533497
 
 ### Section 4: request (form-split)
 headline: Tell us where the roof is.
 lede: First name and phone are all we need. Your city and ZIP tell us which crew to send.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
@@ -779,7 +739,7 @@ item: Report it to your insurer :: Most policies ask you to report damage prompt
 
 ### Section 3: documents (split-standin)
 headline: What we document for you.
-lede: Every storm inspection ends with a written record you keep, whoever does the work. [contents to be confirmed by Caymar]
+lede: Every storm inspection ends with a written record you keep, whoever does the work.
 - Photographs of every slope, from the ground and from the roof
 - Missing, lifted and creased shingles or cracked tiles, marked where they are
 - Hail and impact marks on the roof, vents, gutters and flashing
@@ -799,7 +759,7 @@ fine: Caymar is a roofing contractor, not a public adjuster. Your insurer and yo
 headline: Questions after a storm.
 item: Is the inspection really free? :: Yes. It costs nothing and commits you to nothing. If the roof is fine, we tell you so.
 item: What if the damage is not worth a claim? :: We tell you that too, and give you the price of the repair so you can decide whether to pay it yourself.
-item: Do you work on mobile homes? :: No. Caymar Roofing works on houses only.
+item: Do you work on mobile homes? :: We work on residential and commercial roofs. We do not roof mobile homes.
 item: Which areas do you cover? :: Orange, Seminole, Osceola, Volusia, Lake, Polk and Flagler counties, from our office in Sanford.
 item: Can I pay over time? :: Financing is available through Smart Home PRO, subject to credit approval. Choose Financing on the form and we will talk it through. This is not a credit application.
 
@@ -812,7 +772,7 @@ cta: Get the Storm-Damage Checklist
 headline: Book the free storm inspection.
 lede: First name and phone are all we need. Tell us what the storm did if you can.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We inspect the roof and photograph the damage.
 - You get the written findings for your claim, whatever you decide.
 cta: Get a Free Roof Inspection
@@ -882,17 +842,13 @@ item: A roof Caymar finished in Volusia County, photographed
 cta: Get a Free Roof Inspection
 note: FL License CGC1533497
 
-### Section 2: towns (ruled-index)
-headline: Where we work in Volusia County.
-lede: [the towns and neighbourhoods Caymar works in most, to follow from Caymar]
-
-### Section 3: jobs (layered-frames)
+### Section 2: jobs (layered-frames)
 headline: Roofs we have finished in Volusia County.
 lede: Each one photographed on the job, with the town it is in.
 item: A finished Volusia County roof, with its town
 item: Another Volusia County job, as it is finished
 
-### Section 4: services (ruled-index)
+### Section 3: services (ruled-index)
 headline: What we do for Volusia County houses.
 label: What drives the price
 item: Roof replacement :: Tear off to the county's final inspection, with a 1 year workmanship warranty. :: The size and pitch of the roof, and the material you choose.
@@ -900,11 +856,11 @@ item: Roof repair :: We find where the water gets in, then fix that and only tha
 item: Roof inspections :: Free, photographed, with a written answer you keep. :: Nothing. The inspection is free.
 item: Storm damage :: The damage documented for your insurance claim before anything is touched. :: How much of the roof was hit, and what your policy covers.
 
-### Section 5: request (form-split)
+### Section 4: request (form-split)
 headline: Book a free inspection in Volusia County.
 lede: First name and phone are all we need. Your city and ZIP help us plan the visit.
 label: What happens next
-- Caymar Solution Services, our call centre, calls you back. [call back time to be confirmed in writing]
+- Caymar Solution Services, our call centre, calls you back. 
 - We agree a time for the free inspection when you are home.
 - You get a written answer, and nothing is booked until you say so.
 cta: Get a Free Roof Inspection
