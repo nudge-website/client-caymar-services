@@ -1,6 +1,6 @@
 ---
 slug: "caymar-services"
-rendered_from: "612260418395"   # scripts/content.mjs render; edit site/src/content/, never this file
+rendered_from: "7253242a67de"   # scripts/content.mjs render; edit site/src/content/, never this file
 actions:
   - { key: "inspection", label: "Get a Free Roof Inspection", target: "#request", intent: "request an inspection or estimate", primary: true }
   - { key: "call", label: "Call Caymar Roofing", target: "tel:+14072729966", intent: "speak to someone now", primary: false }

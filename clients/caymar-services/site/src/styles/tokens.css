@@ -97,7 +97,7 @@
   --radius: 0px;
 
   /* the bar */
-  --rail-h: 112px;
+  --rail-h: 72px; /* one line with the menu button below 1024px (2026-11-25) */
 
   /* motion */
   --dur-state: 160ms;

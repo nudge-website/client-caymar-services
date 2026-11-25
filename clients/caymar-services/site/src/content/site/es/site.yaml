@@ -50,6 +50,8 @@ ui:
   skip: "Saltar al contenido principal"
   home_label: "{site.name}, inicio"
   main_nav: "Principal"
+  menu_open: "Abrir el menú"
+  menu_close: "Cerrar el menú"
   social_caption: "Siga a nuestras empresas"
   follow_roofing: "Siga a Caymar Roofing"
   dbpr_verify: "Verificar licencias de contratistas en Florida (DBPR)"

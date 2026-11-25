@@ -44,7 +44,7 @@ variation:
     - "staggered scroll reveal and drawn line illustration (operator's change, 2026-11-23)"
 fingerprint:
   pattern: "Library trades home with the promise in the middle: hero, process, credentials, jobs, who pays, work, areas, checklist, request, divisions"
-  nav: "Solid black bar with a 3px orange rule under it, 72px on one line from 1024px (wordmark, links, the call as an orange outlined box, the primary as the orange fill); below that a 104px masthead. Since 2026-11-23 the actions start with a 48px language switch (ES on English pages, EN on Spanish ones), a white hairline box beside the two orange buttons. Since 2026-11-23 the wordmark is Caymar's own gold logo (brand asset caymar-logo, navy ground removed), also in the footer, and its C mark is the favicon"
+  nav: "Solid black bar with a 3px orange rule under it, 72px on one line from 1024px (wordmark, links, the call as an orange outlined box, the primary as the orange fill); below that, since 2026-11-25, one 72px line too (wordmark, language, a 48px call button, the primary from 640px, and a 48px menu button whose panel under the bar stacks the links). Since 2026-11-23 the actions start with a 48px language switch (ES on English pages, EN on Spanish ones), a white hairline box beside the two orange buttons. Since 2026-11-23 the wordmark is Caymar's own gold logo (brand asset caymar-logo, navy ground removed), also in the footer, and its C mark is the favicon"
   hero: "Black ground, the client's house photograph dissolving into the black under the type, the headline in huge condensed capitals with its last clause in orange, and (operator's change, 2026-11-23, after gravityroof.com) a short request form on a white sheet with an orange top edge beside the copy, below it on a phone; the full form still closes the page"
   sections: "Numbered tab strip, black licence band, ruled index, segmented switch, layered photo frames, county grid, email band, form split"
   close: "Every page ends at the full request form beside a black column of what happens next and the one phone number, at #request"
@@ -153,7 +153,7 @@ swap instant. No JavaScript. Content in `src/content/items/route-*.yaml`.
 | Dimension | This direction |
 |---|---|
 | pattern | Library trades home, process and licence under the hero, who pays after the jobs |
-| nav | Solid black bar, 3px orange rule, one line from 1024px, masthead below |
+| nav | Solid black bar, 3px orange rule, one line at every width; below 1024px the links are behind a menu button |
 | hero | Black ground, client photograph dissolving into it, huge condensed headline |
 | sections | Numbered tabs, licence band, ruled index, switch, layered frames, county grid, email band, form split |
 | close | The full request form at #request on every page |

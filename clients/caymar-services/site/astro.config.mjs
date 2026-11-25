@@ -90,6 +90,8 @@ export default defineConfig({
           "arrow-up-right",
           "facebook-logo",
           "instagram-logo",
+          "list",
+          "x",
           "bank",
           "camera",
           "caret-down",

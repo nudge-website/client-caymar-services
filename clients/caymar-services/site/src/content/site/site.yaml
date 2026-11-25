@@ -64,6 +64,8 @@ ui:
   skip: "Skip to the main content"
   home_label: "{site.name}, home"
   main_nav: "Main"
+  menu_open: "Open the menu"
+  menu_close: "Close the menu"
   footer_nav: "Footer"
   social_caption: "Follow our companies"
   follow_roofing: "Follow Caymar Roofing"

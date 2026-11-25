@@ -5,12 +5,11 @@
  * box and the primary action as the orange fill, the way the reference's bar
  * carries its two buttons. A 3px orange rule under it at every width.
  *
- * At 1024px and up it is one line, 72px: the wordmark, the links, the phone
- * (as a number from 1100px) and the primary action in gold. Below 1024px it
- * is a 104px masthead: the wordmark, a 44px call button and, from 640px, the
- * primary action on the first line, the links centred under a hairline. Under
- * 640px the primary action is the first control in every page's head, one
- * tap away, so it does not have to squeeze into a 390px bar.
+ * At 1024px and up it is one line, 84px: the wordmark, the links, the phone
+ * (as a number from 1180px) and the primary action in gold. Below 1024px
+ * (operator's change, 2026-11-25) it is one 72px line too: the wordmark, the
+ * language switch, a 48px call button, the primary action from 640px, and a
+ * menu button that opens the links in a panel under the bar.
  *
  * The primary action is printed from site.yaml, never typed here: today it
  * reads "Get a Free Roof Inspection" (brief.actions, primary), identically on
@@ -51,7 +50,20 @@ const tel = site.phone;
       <Image src={logo} alt={site.name} height={136} class="mark-img" loading="eager" />
     </a>
 
-    <nav aria-label={site.ui.main_nav}>
+    <button
+      class="bar-menu"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      aria-label={site.ui.menu_open}
+      data-open-label={site.ui.menu_open}
+      data-close-label={site.ui.menu_close}
+    >
+      <Icon name="ph:list" class="bar-menu-open" width="26" height="26" aria-hidden="true" />
+      <Icon name="ph:x" class="bar-menu-close" width="26" height="26" aria-hidden="true" />
+    </button>
+
+    <nav id="site-nav" aria-label={site.ui.main_nav}>
       <ul>
         {
           site.nav.map((l) => (
@@ -93,6 +105,38 @@ const tel = site.phone;
     </div>
   </div>
 </header>
+
+<script>
+  // The menu below 1024px (operator's change, 2026-11-25): the button opens
+  // the links in a panel under the bar, and a link, Escape, a tap outside or
+  // widening past 1024px closes it.
+  const bar = document.querySelector<HTMLElement>("header.bar");
+  const menu = bar?.querySelector<HTMLButtonElement>(".bar-menu");
+  if (bar && menu) {
+    const set = (open: boolean) => {
+      bar.classList.toggle("is-open", open);
+      menu.setAttribute("aria-expanded", String(open));
+      menu.setAttribute("aria-label", (open ? menu.dataset.closeLabel : menu.dataset.openLabel) ?? "");
+      document.documentElement.classList.toggle("menu-open", open);
+    };
+    menu.addEventListener("click", () => set(!bar.classList.contains("is-open")));
+    bar.querySelector("nav")?.addEventListener("click", (e) => {
+      if ((e.target as Element).closest("a")) set(false);
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && bar.classList.contains("is-open")) {
+        set(false);
+        menu.focus();
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (bar.classList.contains("is-open") && !bar.contains(e.target as Node)) set(false);
+    });
+    window.matchMedia("(min-width: 1024px)").addEventListener("change", (m) => {
+      if (m.matches) set(false);
+    });
+  }
+</script>
 
 <style>
   .bar {
@@ -335,6 +379,93 @@ const tel = site.phone;
 
     .bar-tel-num {
       display: inline;
+    }
+  }
+
+  /* The menu button and its panel, below 1024px only (operator's change,
+     2026-11-25: a hamburger in the bar on a phone, in place of the row of
+     links under it). The bar is one 72px line: the mark, the language, the
+     call, the primary action from 640px, and the menu. */
+  .bar-menu {
+    display: none;
+  }
+
+  @media (max-width: 1023.98px) {
+    .bar-inner {
+      flex-wrap: nowrap;
+    }
+
+    .bar-menu {
+      order: 3;
+      flex: none;
+      display: inline-grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      padding: 0;
+      background: transparent;
+      border: 2px solid var(--color-orange);
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    .bar-menu :global(.bar-menu-close),
+    .is-open .bar-menu :global(.bar-menu-open) {
+      display: none;
+    }
+
+    .is-open .bar-menu :global(.bar-menu-close) {
+      display: block;
+    }
+
+    .is-open .bar-menu {
+      background: var(--color-orange);
+      color: var(--color-on-orange);
+    }
+
+    nav {
+      position: fixed;
+      inset: var(--rail-h) 0 auto 0;
+      display: none;
+      max-height: calc(100dvh - var(--rail-h));
+      overflow-y: auto;
+      box-sizing: border-box;
+      padding: 0.25rem var(--page-margin) 1.25rem;
+      background: var(--color-black);
+      border-top: 0;
+      border-bottom: 3px solid var(--color-orange);
+    }
+
+    .is-open nav {
+      display: block;
+    }
+
+    nav ul {
+      flex-direction: column;
+      justify-content: flex-start;
+      overflow: visible;
+      gap: 0;
+    }
+
+    nav li {
+      border-bottom: 1px solid rgb(255 255 255 / 0.12);
+    }
+
+    nav a {
+      width: 100%;
+      min-height: 52px;
+      padding-inline: 0;
+      font-size: 1.125rem;
+      box-shadow: none;
+    }
+
+    nav a[aria-current="page"] {
+      padding-inline-start: 0.75rem;
+      box-shadow: inset 3px 0 0 var(--color-orange);
+    }
+
+    :global(html.menu-open) {
+      overflow: hidden;
     }
   }
 </style>
