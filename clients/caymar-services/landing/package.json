@@ -1,0 +1,10 @@
+{
+  "name": "caymar-services-offers",
+  "private": true,
+  "type": "module",
+  "description": "Ad landing pages, made by the studio (templates/landing). Leads go to /api/lead.",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}

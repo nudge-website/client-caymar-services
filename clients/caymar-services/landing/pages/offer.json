@@ -1,0 +1,28 @@
+{
+  "id": "offer",
+  "name": "offer",
+  "created": "2026-12-04T11:09:29Z",
+  "created_by": "kushal",
+  "brief": {
+    "platform": "",
+    "text": "As we discussed on the call, we’re running three angles:\n\n\nStorm damage\nGeneral roofing problems\nInsurance claims\n\n\nThe landing page should cover all three angles and match the messaging in the creatives, so the jump from ad to page feels seamless.\n\nMain requirement: people should be able to book an appointment directly with Caymar from the page, with no extra steps in between. We discussed linking Calendly for this, so please check with Karthik once on how to set that up for Caymar’s landing page.",
+    "creatives": [],
+    "action": {
+      "kind": "",
+      "label": "",
+      "url": ""
+    },
+    "fields": [],
+    "leads": {
+      "to": "",
+      "integration": "",
+      "notify": ""
+    },
+    "notes": ""
+  },
+  "content": null,
+  "staged": null,
+  "approved": null,
+  "live": null,
+  "history": []
+}

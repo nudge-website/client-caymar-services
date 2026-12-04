@@ -1,0 +1,32 @@
+/* Caymar Roofing: the tokens every landing page reads (lp.css).
+   Written by scripts/landing.mjs brand from the brand bible on 2026-12-04,
+   then tuned to the ad creative. Change a colour here and every page follows;
+   a page that follows a different creative overrides these in its page.css.
+   Fonts: self host them under /fonts/ with @font-face here, never Google Fonts. */
+
+:root {
+  --bg: #ffffff;
+  --bg-deep: #f0f2f3;
+  --surface: #ffffff;
+  --ink: #0b1f3a;
+  --ink-soft: #546275;
+  --brand: #2f3a4a;
+  --brand-deep: #262e3b;
+  --soft: #c1c4c9;
+  --soft-deep: #a4a8b0;
+  --focus: #2f3a4a;
+  --line: rgb(11 31 58 / 0.14);
+  --ok: #2f6b4f;
+  --err: #a2362b;
+  --ink-rgb: 11 31 58;
+  --surface-rgb: 255 255 255;
+  --brand-rgb: 47 58 74;
+
+  --display: "Oswald", Georgia, "Times New Roman", serif;
+  --text: "Archivo", "Helvetica Neue", Arial, sans-serif;
+
+  --wrap: 1180px;
+  --gutter: clamp(18px, 4vw, 40px);
+  --radius: 18px;
+  --pill: 999px;
+}

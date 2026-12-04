@@ -1,0 +1,18 @@
+{
+  "addresses": [
+    {
+      "host": "offers.caymarservices.com",
+      "current": true,
+      "added": "2026-12-04T11:05:24Z",
+      "dns": {
+        "provider": "GoDaddy",
+        "ours": false,
+        "nameservers": [
+          "ns57.domaincontrol.com",
+          "ns58.domaincontrol.com"
+        ]
+      },
+      "checked": "2026-12-04T11:05:24Z"
+    }
+  ]
+}
